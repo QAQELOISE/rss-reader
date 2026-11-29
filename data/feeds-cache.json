@@ -5,162 +5,162 @@
       "title": "Hacker News Front Page",
       "url": "https://hnrss.org/frontpage",
       "group": "科技",
-      "lastFetched": "2026-11-28T19:53:31.913Z"
+      "lastFetched": "2026-11-29T07:03:06.474Z"
     },
     {
       "id": "feed_2",
       "title": "Simon Willison's Blog",
       "url": "https://simonwillison.net/atom/everything/",
       "group": "科技",
-      "lastFetched": "2026-11-28T19:53:42.964Z"
+      "lastFetched": "2026-11-29T07:03:13.572Z"
     }
   ],
   "articles": {
     "https://hnrss.org/frontpage": [
       {
-        "title": "5.0 Earthquake West of LA",
+        "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+        "link": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+        "description": "<p>Article URL: <a href=\"http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf\">http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50685334\">https://news.ycombinator.com/item?id=50685334</a></p>\n<p>Points: 20</p>\n<p># Comments: 2</p>",
+        "pubDate": "Sun, 29 Nov 2026 05:43:28 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50685334"
+      },
+      {
+        "title": "An Update from Lapham's Quarterly",
+        "link": "https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next",
+        "description": "<p>Article URL: <a href=\"https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next\">https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50685172\">https://news.ycombinator.com/item?id=50685172</a></p>\n<p>Points: 21</p>\n<p># Comments: 0</p>",
+        "pubDate": "Sun, 29 Nov 2026 05:08:56 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50685172"
+      },
+      {
+        "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+        "link": "https://github.com/petabyt/clanker-rkqemu",
+        "description": "<p>Article URL: <a href=\"https://github.com/petabyt/clanker-rkqemu\">https://github.com/petabyt/clanker-rkqemu</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50685105\">https://news.ycombinator.com/item?id=50685105</a></p>\n<p>Points: 16</p>\n<p># Comments: 4</p>",
+        "pubDate": "Sun, 29 Nov 2026 04:52:21 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50685105"
+      },
+      {
+        "title": "Show HN: Interactive model benchmarks from routing real development work",
+        "link": "https://oreshkin-model-atlas.cybertest.workers.dev/",
+        "description": "<p>I bought Devin last month mainly to use the free model.<p>I built a usage-router skill that sends work to the cheapest suitable model so I could take full advantage of free tiers. SWE-2.1 is free, so it gets a large share of the routed work. This is a benchmark of some of the actual tasks I’ve been running through it and other models.<p>I’m impressed with SWE-2.1 so far.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50684905\">https://news.ycombinator.com/item?id=50684905</a></p>\n<p>Points: 6</p>\n<p># Comments: 0</p>",
+        "pubDate": "Sun, 29 Nov 2026 04:07:39 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50684905"
+      },
+      {
+        "title": "Hacker Laws",
+        "link": "https://github.com/dwmkerr/hacker-laws",
+        "description": "<p>Article URL: <a href=\"https://github.com/dwmkerr/hacker-laws\">https://github.com/dwmkerr/hacker-laws</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50684792\">https://news.ycombinator.com/item?id=50684792</a></p>\n<p>Points: 16</p>\n<p># Comments: 2</p>",
+        "pubDate": "Sun, 29 Nov 2026 03:42:13 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50684792"
+      },
+      {
+        "title": "Attention Kmart shoppers – music played over the store PA",
+        "link": "https://www.attentionshoppers.net/",
+        "description": "<p>Article URL: <a href=\"https://www.attentionshoppers.net/\">https://www.attentionshoppers.net/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50684400\">https://news.ycombinator.com/item?id=50684400</a></p>\n<p>Points: 192</p>\n<p># Comments: 53</p>",
+        "pubDate": "Sun, 29 Nov 2026 02:24:23 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50684400"
+      },
+      {
+        "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+        "link": "https://adamgreenough.net/blog/wordpress-php-versions/",
+        "description": "<p>Article URL: <a href=\"https://adamgreenough.net/blog/wordpress-php-versions/\">https://adamgreenough.net/blog/wordpress-php-versions/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50683972\">https://news.ycombinator.com/item?id=50683972</a></p>\n<p>Points: 57</p>\n<p># Comments: 17</p>",
+        "pubDate": "Sun, 29 Nov 2026 01:14:32 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50683972"
+      },
+      {
+        "title": "Cryptography Incident Review Group",
+        "link": "https://cirg.org/",
+        "description": "<p>Article URL: <a href=\"https://cirg.org/\">https://cirg.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50683945\">https://news.ycombinator.com/item?id=50683945</a></p>\n<p>Points: 52</p>\n<p># Comments: 17</p>",
+        "pubDate": "Sun, 29 Nov 2026 01:10:45 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50683945"
+      },
+      {
+        "title": "Lua as a Query Language",
+        "link": "https://remy.wang/blog/lua-ql.html",
+        "description": "<p>Article URL: <a href=\"https://remy.wang/blog/lua-ql.html\">https://remy.wang/blog/lua-ql.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50683565\">https://news.ycombinator.com/item?id=50683565</a></p>\n<p>Points: 58</p>\n<p># Comments: 17</p>",
+        "pubDate": "Sun, 29 Nov 2026 00:09:06 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50683565"
+      },
+      {
+        "title": "Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19",
+        "link": "https://github.com/Zabaca/peat",
+        "description": "<p>Article URL: <a href=\"https://github.com/Zabaca/peat\">https://github.com/Zabaca/peat</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50682897\">https://news.ycombinator.com/item?id=50682897</a></p>\n<p>Points: 68</p>\n<p># Comments: 13</p>",
+        "pubDate": "Sat, 28 Nov 2026 22:39:20 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50682897"
+      },
+      {
+        "title": "PocketBase has moved off GitHub",
+        "link": "https://github.com/pocketbase/pocketbase/issues/7872",
+        "description": "<p>Article URL: <a href=\"https://github.com/pocketbase/pocketbase/issues/7872\">https://github.com/pocketbase/pocketbase/issues/7872</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50682659\">https://news.ycombinator.com/item?id=50682659</a></p>\n<p>Points: 283</p>\n<p># Comments: 120</p>",
+        "pubDate": "Sat, 28 Nov 2026 22:12:15 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50682659"
+      },
+      {
+        "title": "The importance of understanding what the fuck is going on",
+        "link": "https://blog.jsbarretto.com/post/understanding",
+        "description": "<p>Article URL: <a href=\"https://blog.jsbarretto.com/post/understanding\">https://blog.jsbarretto.com/post/understanding</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50682381\">https://news.ycombinator.com/item?id=50682381</a></p>\n<p>Points: 295</p>\n<p># Comments: 178</p>",
+        "pubDate": "Sat, 28 Nov 2026 21:41:36 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50682381"
+      },
+      {
+        "title": "Show HN: Archive95, an independent archive of the early web",
+        "link": "https://archive95.net/",
+        "description": "<p>Hi, my name is Ian and I'm the creator and sole developer of Archive95, a web archive which has so far preserved nearly 270,000 pages and files from the early web.<p>While the Wayback Machine primarily derives its archive from automated crawls, Archive95 is an aggregation of painstakingly-restored data originally discovered in CD-ROMs, browser caches, and other obscure places. These alternative sources often provide fascinating glimpses into the web's formative years that were either overlooked by the Wayback Machine, or predate the collection entirely.<p>The website contains features such as a full-text search tool, a directory browser for archived domains, and the ability to see which pages link to a given URL. It also supports connections from extraordinarily early browsers, including Cello and (theoretically - I haven't managed to emulate it yet) the WorldWideWeb browser from 1991. As far as I know, <a href=\"http://www.floodgap.com/\" rel=\"nofollow\">http://www.floodgap.com/</a> is the only other website capable of this.<p>I have been continuously iterating upon Archive95 since 2021, and I feel like I've finally achieved a solid foundation this past year. My ultimate goals with this project are to improve our collective understanding of the web's early days (especially the pre-1996 era, which has historically suffered preservation-wise), and to function as a viable companion/backup option to the Wayback Machine.<p>More information about the project and its data sources can be found at the website. The web server is open-source on GitHub and the full dataset is freely available to download on the Internet Archive (it's only a few gigabytes).<p>I hope you all will find Archive95 to be an interesting and maybe even useful project. I plan on expanding the archive well into the future; I have a large enough backlog to push it past the million mark.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50682132\">https://news.ycombinator.com/item?id=50682132</a></p>\n<p>Points: 95</p>\n<p># Comments: 13</p>",
+        "pubDate": "Sat, 28 Nov 2026 21:17:51 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50682132"
+      },
+      {
+        "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+        "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+        "description": "<p>Article URL: <a href=\"https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html\">https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50681878\">https://news.ycombinator.com/item?id=50681878</a></p>\n<p>Points: 77</p>\n<p># Comments: 30</p>",
+        "pubDate": "Sat, 28 Nov 2026 20:47:38 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50681878"
+      },
+      {
+        "title": "Show HN: I made a tiny live replica of SFO",
+        "link": "https://tinysfo.com/",
+        "description": "<p>Hey all!<p>For the past few weeks, I've been working on a tiny replica of SFO that runs in the browser. It has live planes, real ATC, custom liveries, AirTrain, BART, and a TON of easter eggs! I grew up in the bay area and have spent a lot of time at this airport, so it felt like a good way to pay omage to a place that almost feels like a second home.<p>I welcome feedback, and hope you have fun exploring!!</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50681616\">https://news.ycombinator.com/item?id=50681616</a></p>\n<p>Points: 416</p>\n<p># Comments: 124</p>",
+        "pubDate": "Sat, 28 Nov 2026 20:19:37 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50681616"
+      },
+      {
+        "title": "Gmail \"Send as\" ends January 2027",
+        "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+        "description": "<p>Article URL: <a href=\"https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing\">https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50681509\">https://news.ycombinator.com/item?id=50681509</a></p>\n<p>Points: 376</p>\n<p># Comments: 216</p>",
+        "pubDate": "Sat, 28 Nov 2026 20:07:37 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50681509"
+      },
+      {
+        "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
         "link": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
-        "description": "<p>Article URL: <a href=\"https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive\">https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50680175\">https://news.ycombinator.com/item?id=50680175</a></p>\n<p>Points: 35</p>\n<p># Comments: 4</p>",
+        "description": "<p>Article URL: <a href=\"https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive\">https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50680175\">https://news.ycombinator.com/item?id=50680175</a></p>\n<p>Points: 186</p>\n<p># Comments: 119</p>",
         "pubDate": "Sat, 28 Nov 2026 17:53:53 +0000",
         "guid": "https://news.ycombinator.com/item?id=50680175"
       },
       {
-        "title": "Donald Knuth suspends error bounties due to an influx of AI-generated reports",
-        "link": "https://cs.stanford.edu/~knuth/moratorium.html",
-        "description": "<p>Article URL: <a href=\"https://cs.stanford.edu/~knuth/moratorium.html\">https://cs.stanford.edu/~knuth/moratorium.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50680168\">https://news.ycombinator.com/item?id=50680168</a></p>\n<p>Points: 236</p>\n<p># Comments: 40</p>",
-        "pubDate": "Sat, 28 Nov 2026 17:53:02 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50680168"
-      },
-      {
-        "title": "Patrick Collison you are WRONG about street furniture!!!",
-        "link": "https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture",
-        "description": "<p>Article URL: <a href=\"https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture\">https://www.lesswrong.com/posts/Lf49dFMfhWqj33zAJ/patrick-collison-you-are-wrong-about-street-furniture</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50680129\">https://news.ycombinator.com/item?id=50680129</a></p>\n<p>Points: 72</p>\n<p># Comments: 56</p>",
-        "pubDate": "Sat, 28 Nov 2026 17:49:13 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50680129"
-      },
-      {
-        "title": "The race is not inevitable",
-        "link": "https://ryo.lu/journal/the-race-is-not-inevitable",
-        "description": "<p>Article URL: <a href=\"https://ryo.lu/journal/the-race-is-not-inevitable\">https://ryo.lu/journal/the-race-is-not-inevitable</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50680085\">https://news.ycombinator.com/item?id=50680085</a></p>\n<p>Points: 92</p>\n<p># Comments: 50</p>",
-        "pubDate": "Sat, 28 Nov 2026 17:45:23 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50680085"
-      },
-      {
-        "title": "Computer Disease",
+        "title": "Computer Disease (2020)",
         "link": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-        "description": "<p>Article URL: <a href=\"https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/\">https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50679708\">https://news.ycombinator.com/item?id=50679708</a></p>\n<p>Points: 99</p>\n<p># Comments: 35</p>",
+        "description": "<p>Article URL: <a href=\"https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/\">https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50679708\">https://news.ycombinator.com/item?id=50679708</a></p>\n<p>Points: 231</p>\n<p># Comments: 88</p>",
         "pubDate": "Sat, 28 Nov 2026 17:12:25 +0000",
         "guid": "https://news.ycombinator.com/item?id=50679708"
       },
       {
-        "title": "1984 Hosting services are currently being brought back online",
-        "link": "https://1984.hosting/",
-        "description": "<p>Article URL: <a href=\"https://1984.hosting/\">https://1984.hosting/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50679698\">https://news.ycombinator.com/item?id=50679698</a></p>\n<p>Points: 14</p>\n<p># Comments: 4</p>",
-        "pubDate": "Sat, 28 Nov 2026 17:11:34 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50679698"
-      },
-      {
-        "title": "The Last Thing They Said",
-        "link": "https://socialhome.network/content/31594834",
-        "description": "<p>Article URL: <a href=\"https://socialhome.network/content/31594834\">https://socialhome.network/content/31594834</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50679130\">https://news.ycombinator.com/item?id=50679130</a></p>\n<p>Points: 31</p>\n<p># Comments: 8</p>",
-        "pubDate": "Sat, 28 Nov 2026 16:20:35 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50679130"
-      },
-      {
-        "title": "Silently degrading the model's capabilities IS sabotage",
+        "title": "Silently degrading the model's capabilities is sabotage",
         "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-        "description": "<p>Article URL: <a href=\"https://twitter.com/TimSweeneyEpic/status/2126682647862862063\">https://twitter.com/TimSweeneyEpic/status/2126682647862862063</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50678901\">https://news.ycombinator.com/item?id=50678901</a></p>\n<p>Points: 283</p>\n<p># Comments: 105</p>",
+        "description": "<p>Article URL: <a href=\"https://twitter.com/TimSweeneyEpic/status/2126682647862862063\">https://twitter.com/TimSweeneyEpic/status/2126682647862862063</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50678901\">https://news.ycombinator.com/item?id=50678901</a></p>\n<p>Points: 780</p>\n<p># Comments: 315</p>",
         "pubDate": "Sat, 28 Nov 2026 15:55:54 +0000",
         "guid": "https://news.ycombinator.com/item?id=50678901"
       },
       {
-        "title": "Physics Breakthrough Simulator",
-        "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-        "description": "<p>Article URL: <a href=\"https://pages.ethanmdavidson.com/ai-physics-breakthrough\">https://pages.ethanmdavidson.com/ai-physics-breakthrough</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50678273\">https://news.ycombinator.com/item?id=50678273</a></p>\n<p>Points: 116</p>\n<p># Comments: 36</p>",
-        "pubDate": "Sat, 28 Nov 2026 14:52:45 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50678273"
-      },
-      {
-        "title": "Google will soon share Android developers' addresses publicly",
-        "link": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
-        "description": "<p>Article URL: <a href=\"https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/\">https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50678026\">https://news.ycombinator.com/item?id=50678026</a></p>\n<p>Points: 103</p>\n<p># Comments: 67</p>",
-        "pubDate": "Sat, 28 Nov 2026 14:23:44 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50678026"
-      },
-      {
-        "title": "IBM MVS 3.8j Community Edition (52-year old OS)",
-        "link": "https://github.com/MVS-sysgen/sysgen",
-        "description": "<p>Article URL: <a href=\"https://github.com/MVS-sysgen/sysgen\">https://github.com/MVS-sysgen/sysgen</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50677302\">https://news.ycombinator.com/item?id=50677302</a></p>\n<p>Points: 34</p>\n<p># Comments: 13</p>",
-        "pubDate": "Sat, 28 Nov 2026 13:17:39 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50677302"
-      },
-      {
-        "title": "Show HN: Luciole Mono – terminal font designed for legibility",
-        "link": "https://scriptor-pro.github.io/luciole-mono/",
-        "description": "<p>TLDR : Atkinson Hyperlegible Mono alternative<p>Luciole Mono is a vibe-clauded derivative of Luciole.Luciole was designed for visually impaired readers by Laurent Bourcellier and Jonathan Perez, at the Centre Technique Régional pour la Déficience Visuelle (typographies.fr)<p>Please tell me what you think - thanks in advance</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50677091\">https://news.ycombinator.com/item?id=50677091</a></p>\n<p>Points: 120</p>\n<p># Comments: 46</p>",
-        "pubDate": "Sat, 28 Nov 2026 12:50:15 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50677091"
-      },
-      {
-        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-        "link": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-        "description": "<p>Article URL: <a href=\"https://malspark.com/blog/malicious-gguf-models-hugging-face/\">https://malspark.com/blog/malicious-gguf-models-hugging-face/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50676752\">https://news.ycombinator.com/item?id=50676752</a></p>\n<p>Points: 190</p>\n<p># Comments: 58</p>",
-        "pubDate": "Sat, 28 Nov 2026 11:57:04 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50676752"
-      },
-      {
         "title": "Audible removes download option for purchased audiobooks",
         "link": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
-        "description": "<p>Article URL: <a href=\"https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks\">https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50676723\">https://news.ycombinator.com/item?id=50676723</a></p>\n<p>Points: 725</p>\n<p># Comments: 301</p>",
+        "description": "<p>Article URL: <a href=\"https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks\">https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50676723\">https://news.ycombinator.com/item?id=50676723</a></p>\n<p>Points: 1279</p>\n<p># Comments: 477</p>",
         "pubDate": "Sat, 28 Nov 2026 11:51:27 +0000",
         "guid": "https://news.ycombinator.com/item?id=50676723"
-      },
-      {
-        "title": "Farewell",
-        "link": "https://github.com/p-e-w/heretic/issues/601",
-        "description": "<p>Article URL: <a href=\"https://github.com/p-e-w/heretic/issues/601\">https://github.com/p-e-w/heretic/issues/601</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50676672\">https://news.ycombinator.com/item?id=50676672</a></p>\n<p>Points: 882</p>\n<p># Comments: 368</p>",
-        "pubDate": "Sat, 28 Nov 2026 11:42:26 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50676672"
-      },
-      {
-        "title": "Claude Code sabotage: preliminary benchmarking",
-        "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "description": "<p>Article URL: <a href=\"https://xinyadu.github.io/blog/claude-code-sabotage.html\">https://xinyadu.github.io/blog/claude-code-sabotage.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50676390\">https://news.ycombinator.com/item?id=50676390</a></p>\n<p>Points: 719</p>\n<p># Comments: 240</p>",
-        "pubDate": "Sat, 28 Nov 2026 10:37:40 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50676390"
-      },
-      {
-        "title": "Diablo II",
-        "link": "https://www.filfre.net/2026/11/diablo-ii/",
-        "description": "<p>Article URL: <a href=\"https://www.filfre.net/2026/11/diablo-ii/\">https://www.filfre.net/2026/11/diablo-ii/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50676199\">https://news.ycombinator.com/item?id=50676199</a></p>\n<p>Points: 181</p>\n<p># Comments: 72</p>",
-        "pubDate": "Sat, 28 Nov 2026 09:54:19 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50676199"
-      },
-      {
-        "title": "Knuth: Moratorium on Error Reports",
-        "link": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-        "description": "<p>Article URL: <a href=\"https://www-cs-faculty.stanford.edu/~knuth/moratorium.html\">https://www-cs-faculty.stanford.edu/~knuth/moratorium.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50674452\">https://news.ycombinator.com/item?id=50674452</a></p>\n<p>Points: 463</p>\n<p># Comments: 227</p>",
-        "pubDate": "Sat, 28 Nov 2026 03:49:21 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50674452"
-      },
-      {
-        "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-        "link": "https://unkernel.dev",
-        "description": "<p>Article URL: <a href=\"https://unkernel.dev\">https://unkernel.dev</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50674218\">https://news.ycombinator.com/item?id=50674218</a></p>\n<p>Points: 531</p>\n<p># Comments: 139</p>",
-        "pubDate": "Sat, 28 Nov 2026 03:19:20 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50674218"
-      },
-      {
-        "title": "Civet: TypeScript superset that favors more types and less typing",
-        "link": "https://github.com/DanielXMoore/Civet",
-        "description": "<p>Article URL: <a href=\"https://github.com/DanielXMoore/Civet\">https://github.com/DanielXMoore/Civet</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50672992\">https://news.ycombinator.com/item?id=50672992</a></p>\n<p>Points: 26</p>\n<p># Comments: 12</p>",
-        "pubDate": "Sat, 28 Nov 2026 00:12:12 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50672992"
       }
     ],
     "https://simonwillison.net/atom/everything/": []
   },
-  "lastUpdated": "2026-11-28T19:53:42.964Z",
+  "lastUpdated": "2026-11-29T07:03:13.572Z",
   "stats": {
     "feeds": 2,
     "articles": 20
