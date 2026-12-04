@@ -5,162 +5,162 @@
       "title": "Hacker News Front Page",
       "url": "https://hnrss.org/frontpage",
       "group": "科技",
-      "lastFetched": "2026-12-04T07:44:01.512Z"
+      "lastFetched": "2026-12-04T20:40:10.170Z"
     },
     {
       "id": "feed_2",
       "title": "Simon Willison's Blog",
       "url": "https://simonwillison.net/atom/everything/",
       "group": "科技",
-      "lastFetched": "2026-12-04T07:44:21.624Z"
+      "lastFetched": "2026-12-04T20:40:29.903Z"
     }
   ],
   "articles": {
     "https://hnrss.org/frontpage": [
       {
-        "title": "Future of Software Is Open Source",
-        "link": "https://bexx.io/post/future-of-software-is-open-source/",
-        "description": "<p>Article URL: <a href=\"https://bexx.io/post/future-of-software-is-open-source/\">https://bexx.io/post/future-of-software-is-open-source/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50757204\">https://news.ycombinator.com/item?id=50757204</a></p>\n<p>Points: 8</p>\n<p># Comments: 3</p>",
-        "pubDate": "Fri, 04 Dec 2026 06:34:56 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50757204"
+        "title": "C64 3D first person game written in assembly by an LLM",
+        "link": "https://github.com/needlestack/lest-c64",
+        "description": "<p>Article URL: <a href=\"https://github.com/needlestack/lest-c64\">https://github.com/needlestack/lest-c64</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50765708\">https://news.ycombinator.com/item?id=50765708</a></p>\n<p>Points: 27</p>\n<p># Comments: 2</p>",
+        "pubDate": "Fri, 04 Dec 2026 19:33:25 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50765708"
       },
       {
-        "title": "Keeping HTTPS Connections Safe in Chrome",
-        "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
-        "description": "<p>Article URL: <a href=\"https://blog.google/security/keeping-https-connections-safe-in-chrome/\">https://blog.google/security/keeping-https-connections-safe-in-chrome/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50756729\">https://news.ycombinator.com/item?id=50756729</a></p>\n<p>Points: 117</p>\n<p># Comments: 65</p>",
-        "pubDate": "Fri, 04 Dec 2026 05:16:56 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50756729"
+        "title": "Measuring model capabilities for pacing the frontier",
+        "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+        "description": "<p>Article URL: <a href=\"https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\">https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50765700\">https://news.ycombinator.com/item?id=50765700</a></p>\n<p>Points: 32</p>\n<p># Comments: 8</p>",
+        "pubDate": "Fri, 04 Dec 2026 19:32:35 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50765700"
       },
       {
-        "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
-        "link": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-        "description": "<p>Article URL: <a href=\"https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10\">https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50756380\">https://news.ycombinator.com/item?id=50756380</a></p>\n<p>Points: 69</p>\n<p># Comments: 2</p>",
-        "pubDate": "Fri, 04 Dec 2026 04:17:06 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50756380"
+        "title": "Hafenbaron – an economic simulation in the style of 'Ports of Call'",
+        "link": "https://amiga-news.de/en/news/AN-2026-12-00023-EN.html",
+        "description": "<p>Article URL: <a href=\"https://amiga-news.de/en/news/AN-2026-12-00023-EN.html\">https://amiga-news.de/en/news/AN-2026-12-00023-EN.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50765576\">https://news.ycombinator.com/item?id=50765576</a></p>\n<p>Points: 9</p>\n<p># Comments: 0</p>",
+        "pubDate": "Fri, 04 Dec 2026 19:23:31 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50765576"
       },
       {
-        "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-        "link": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-        "description": "<p>Article URL: <a href=\"https://futurism.com/artificial-intelligence/openai-financial-trouble\">https://futurism.com/artificial-intelligence/openai-financial-trouble</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50756365\">https://news.ycombinator.com/item?id=50756365</a></p>\n<p>Points: 137</p>\n<p># Comments: 113</p>",
-        "pubDate": "Fri, 04 Dec 2026 04:14:12 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50756365"
+        "title": "Show HN: Plastic disk force chain simulator",
+        "link": "https://forcechains.jkool.dev/",
+        "description": "<p>I watched a video from Steve Mould about how stresses in plastic disk can be visualized with a polarizer filter and decided to work with codex and gemini to create a webapp that shows the process.<p>You can add disks or increase pressure and see how the force redistibutes itself through the pile.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50765469\">https://news.ycombinator.com/item?id=50765469</a></p>\n<p>Points: 7</p>\n<p># Comments: 1</p>",
+        "pubDate": "Fri, 04 Dec 2026 19:15:57 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50765469"
       },
       {
-        "title": "Qwen4-35B-A3B",
-        "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-        "description": "<p><a href=\"https://artificialanalysis.ai/models/qwen4-35b-a3b\" rel=\"nofollow\">https://artificialanalysis.ai/models/qwen4-35b-a3b</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50755448\">https://news.ycombinator.com/item?id=50755448</a></p>\n<p>Points: 563</p>\n<p># Comments: 125</p>",
-        "pubDate": "Fri, 04 Dec 2026 02:12:12 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50755448"
+        "title": "Rust is being rewritten in C#",
+        "link": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+        "description": "<p>Article URL: <a href=\"https://rust.facepunch.com/news/skin-deep#RustEngine\">https://rust.facepunch.com/news/skin-deep#RustEngine</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50765213\">https://news.ycombinator.com/item?id=50765213</a></p>\n<p>Points: 21</p>\n<p># Comments: 14</p>",
+        "pubDate": "Fri, 04 Dec 2026 18:57:46 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50765213"
       },
       {
-        "title": "Am I a developer or just a good Googler? (2013)",
-        "link": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
-        "description": "<p>Article URL: <a href=\"https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler\">https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50755297\">https://news.ycombinator.com/item?id=50755297</a></p>\n<p>Points: 48</p>\n<p># Comments: 20</p>",
-        "pubDate": "Fri, 04 Dec 2026 01:49:01 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50755297"
+        "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+        "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+        "description": "<p>Article URL: <a href=\"https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/\">https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50764816\">https://news.ycombinator.com/item?id=50764816</a></p>\n<p>Points: 64</p>\n<p># Comments: 11</p>",
+        "pubDate": "Fri, 04 Dec 2026 18:28:08 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50764816"
       },
       {
-        "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
-        "link": "https://ctlogs.dev/",
-        "description": "<p>Article URL: <a href=\"https://ctlogs.dev/\">https://ctlogs.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50754944\">https://news.ycombinator.com/item?id=50754944</a></p>\n<p>Points: 32</p>\n<p># Comments: 2</p>",
-        "pubDate": "Fri, 04 Dec 2026 01:05:36 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50754944"
+        "title": "Our next chapter: Thunderbird Technologies Corporation",
+        "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+        "description": "<p>Article URL: <a href=\"https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/\">https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50764602\">https://news.ycombinator.com/item?id=50764602</a></p>\n<p>Points: 84</p>\n<p># Comments: 26</p>",
+        "pubDate": "Fri, 04 Dec 2026 18:12:51 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50764602"
       },
       {
-        "title": "I quit big tech to build with AI",
-        "link": "https://drawsolve.com/blog/building-with-ai",
-        "description": "<p>Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.<p>Across 1,000+ sessions, ~300k LOC, and a test suite ~75% the size of the product, the most surprising part was Week 2: newer frontier models obsoleted most of my 5-month, 89-step stateless pipeline, letting me refactor down to 15 steps and delete ~100k LOC while making the engine stronger across new domains.<p>Happy to answer technical questions on preventing architectural drift across 1,000+ agent sessions, solver/LLM boundaries, or the 89→15 step rebuild.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50754860\">https://news.ycombinator.com/item?id=50754860</a></p>\n<p>Points: 467</p>\n<p># Comments: 246</p>",
-        "pubDate": "Fri, 04 Dec 2026 00:55:48 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50754860"
+        "title": "Claude still falls for old jailbreak exploits",
+        "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+        "description": "<p>Article URL: <a href=\"https://spectrum.ieee.org/anthropic-ipo-security\">https://spectrum.ieee.org/anthropic-ipo-security</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50764475\">https://news.ycombinator.com/item?id=50764475</a></p>\n<p>Points: 158</p>\n<p># Comments: 71</p>",
+        "pubDate": "Fri, 04 Dec 2026 18:03:19 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50764475"
       },
       {
-        "title": "The post-quantum right answers for December 2026",
-        "link": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
-        "description": "<p>Article URL: <a href=\"https://www.latacora.com/blog/post-quantum-right-answers-december-2026/\">https://www.latacora.com/blog/post-quantum-right-answers-december-2026/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50754649\">https://news.ycombinator.com/item?id=50754649</a></p>\n<p>Points: 31</p>\n<p># Comments: 12</p>",
-        "pubDate": "Fri, 04 Dec 2026 00:33:40 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50754649"
+        "title": "Open Source Volumetric Capture",
+        "link": "https://ritmps.github.io/chumps/",
+        "description": "<p>Article URL: <a href=\"https://ritmps.github.io/chumps/\">https://ritmps.github.io/chumps/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50764457\">https://news.ycombinator.com/item?id=50764457</a></p>\n<p>Points: 37</p>\n<p># Comments: 0</p>",
+        "pubDate": "Fri, 04 Dec 2026 18:01:59 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50764457"
       },
       {
-        "title": "Personal Finance in Claude",
-        "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
-        "description": "<p>Article URL: <a href=\"https://claude.com/resources/articles/introducing-personal-finance-in-claude\">https://claude.com/resources/articles/introducing-personal-finance-in-claude</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50754549\">https://news.ycombinator.com/item?id=50754549</a></p>\n<p>Points: 149</p>\n<p># Comments: 141</p>",
-        "pubDate": "Fri, 04 Dec 2026 00:23:05 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50754549"
+        "title": "Rare books destroyed in freakish truck crash, upending Oakland man's future",
+        "link": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+        "description": "<p><a href=\"https://oaklandside.org/2026/06/15/pratum-eviction-occult-books-for-sale-oakland/\" rel=\"nofollow\">https://oaklandside.org/2026/06/15/pratum-eviction-occult-bo...</a><p><a href=\"https://oaklandside.org/2026/07/29/sold-oakland-bookseller-eviction-los-angeles-wuum/\" rel=\"nofollow\">https://oaklandside.org/2026/07/29/sold-oakland-bookseller-e...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50764364\">https://news.ycombinator.com/item?id=50764364</a></p>\n<p>Points: 109</p>\n<p># Comments: 28</p>",
+        "pubDate": "Fri, 04 Dec 2026 17:56:12 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50764364"
       },
       {
-        "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
-        "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
-        "description": "<p><a href=\"https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/\" rel=\"nofollow\">https://www.reuters.com/world/china/us-senators-grill-nvidia...</a><p><a href=\"https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html\" rel=\"nofollow\">https://www.nytimes.com/2026/12/03/business/jensen-huang-sec...</a>, <a href=\"https://archive.ph/6Yopp\" rel=\"nofollow\">https://archive.ph/6Yopp</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50753804\">https://news.ycombinator.com/item?id=50753804</a></p>\n<p>Points: 196</p>\n<p># Comments: 556</p>",
-        "pubDate": "Thu, 03 Dec 2026 23:09:47 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50753804"
+        "title": "Into which trinitarian heresy hath ye fallen?",
+        "link": "https://blesswrong.com",
+        "description": "<p>Article URL: <a href=\"https://blesswrong.com\">https://blesswrong.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50764235\">https://news.ycombinator.com/item?id=50764235</a></p>\n<p>Points: 154</p>\n<p># Comments: 94</p>",
+        "pubDate": "Fri, 04 Dec 2026 17:48:54 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50764235"
       },
       {
-        "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
-        "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
-        "description": "<p>Article URL: <a href=\"https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/\">https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50752861\">https://news.ycombinator.com/item?id=50752861</a></p>\n<p>Points: 281</p>\n<p># Comments: 203</p>",
-        "pubDate": "Thu, 03 Dec 2026 21:41:18 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50752861"
+        "title": "Acute Effects of Fasting on Cognitive Performance: A Systematic Review",
+        "link": "https://psycnet.apa.org/fulltext/2026-76741-001.html",
+        "description": "<p>Article URL: <a href=\"https://psycnet.apa.org/fulltext/2026-76741-001.html\">https://psycnet.apa.org/fulltext/2026-76741-001.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50763966\">https://news.ycombinator.com/item?id=50763966</a></p>\n<p>Points: 34</p>\n<p># Comments: 22</p>",
+        "pubDate": "Fri, 04 Dec 2026 17:31:39 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50763966"
       },
       {
-        "title": "Honeypots that hack the hacking agent back",
-        "link": "https://github.com/NebuSec/ArtexPot",
-        "description": "<p>Article URL: <a href=\"https://github.com/NebuSec/ArtexPot\">https://github.com/NebuSec/ArtexPot</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50752625\">https://news.ycombinator.com/item?id=50752625</a></p>\n<p>Points: 77</p>\n<p># Comments: 22</p>",
-        "pubDate": "Thu, 03 Dec 2026 21:20:34 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50752625"
+        "title": "Icewind Dale",
+        "link": "https://www.filfre.net/2026/12/icewind-dale/",
+        "description": "<p>Article URL: <a href=\"https://www.filfre.net/2026/12/icewind-dale/\">https://www.filfre.net/2026/12/icewind-dale/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50763626\">https://news.ycombinator.com/item?id=50763626</a></p>\n<p>Points: 122</p>\n<p># Comments: 74</p>",
+        "pubDate": "Fri, 04 Dec 2026 17:08:25 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50763626"
       },
       {
-        "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-        "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-        "description": "<p>Article URL: <a href=\"https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090\">https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50751970\">https://news.ycombinator.com/item?id=50751970</a></p>\n<p>Points: 301</p>\n<p># Comments: 61</p>",
-        "pubDate": "Thu, 03 Dec 2026 20:30:54 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50751970"
+        "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+        "link": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+        "description": "<p>Article URL: <a href=\"https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve\">https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50763308\">https://news.ycombinator.com/item?id=50763308</a></p>\n<p>Points: 118</p>\n<p># Comments: 36</p>",
+        "pubDate": "Fri, 04 Dec 2026 16:47:29 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50763308"
       },
       {
-        "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
-        "link": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
-        "description": "<p>Article URL: <a href=\"https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901\">https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50751763\">https://news.ycombinator.com/item?id=50751763</a></p>\n<p>Points: 155</p>\n<p># Comments: 55</p>",
-        "pubDate": "Thu, 03 Dec 2026 20:15:19 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50751763"
+        "title": "The spectrum between coding and vibe coding",
+        "link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+        "description": "<p>Article URL: <a href=\"https://dmitryfrank.com/articles/ai_for_coding_in_2026\">https://dmitryfrank.com/articles/ai_for_coding_in_2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50763084\">https://news.ycombinator.com/item?id=50763084</a></p>\n<p>Points: 75</p>\n<p># Comments: 52</p>",
+        "pubDate": "Fri, 04 Dec 2026 16:33:53 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50763084"
       },
       {
-        "title": "Flux 3.1 Image",
-        "link": "https://bfl.ai/blog/flux-3-1",
-        "description": "<p>Article URL: <a href=\"https://bfl.ai/blog/flux-3-1\">https://bfl.ai/blog/flux-3-1</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50750293\">https://news.ycombinator.com/item?id=50750293</a></p>\n<p>Points: 143</p>\n<p># Comments: 45</p>",
-        "pubDate": "Thu, 03 Dec 2026 18:30:20 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50750293"
+        "title": "Where does the Fourier transform come from?",
+        "link": "https://fasterik.net/blog/where-does-the-fourier-transform-come-from/",
+        "description": "<p>Article URL: <a href=\"https://fasterik.net/blog/where-does-the-fourier-transform-come-from/\">https://fasterik.net/blog/where-does-the-fourier-transform-come-from/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762626\">https://news.ycombinator.com/item?id=50762626</a></p>\n<p>Points: 37</p>\n<p># Comments: 17</p>",
+        "pubDate": "Fri, 04 Dec 2026 16:03:22 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50762626"
       },
       {
-        "title": "Post-quantum key exchange in Tailscale v1.106",
-        "link": "https://tailscale.com/blog/pqc-key-exchange",
-        "description": "<p>Article URL: <a href=\"https://tailscale.com/blog/pqc-key-exchange\">https://tailscale.com/blog/pqc-key-exchange</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50750276\">https://news.ycombinator.com/item?id=50750276</a></p>\n<p>Points: 402</p>\n<p># Comments: 70</p>",
-        "pubDate": "Thu, 03 Dec 2026 18:29:02 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50750276"
+        "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+        "link": "https://github.com/weavon/weavon",
+        "description": "<p>Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.<p>Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, including Lua 5.4.8, LPeg, citeproc, and 194 syntax highlighting languages. Across 65,937 Pandoc 3.13 baseline tests, Weavon matches 65,891 units, or 99.93%, and the remaining 46 differ on purpose. On 1 MB benchmarks on Apple Silicon, it runs 15.3x to 49.7x faster than Pandoc 3.13 with 5.6x to 19.2x lower peak memory.<p>Beyond drop-in Pandoc mode, v0.2.0 includes a pure-Rust embedded PDF engine with Unicode font subsetting, TeX math, SVG rendering, and PDF/A and PDF/UA tags so you don't need TeX Live. It also adds lossless DOCX and PPTX round-trips, sandboxed WebAssembly filters, built-in LSP and MCP servers, live preview, a git diff driver for Office and PDF files, and Python and Node bindings.<p>You can test it locally in your browser at <a href=\"https://weavon.org/playground\" rel=\"nofollow\">https://weavon.org/playground</a> or install the CLI with `curl -fsSL <a href=\"https://weavon.org/install.sh\" rel=\"nofollow\">https://weavon.org/install.sh</a> | sh`. Benchmarks and docs are at <a href=\"https://weavon.org\" rel=\"nofollow\">https://weavon.org</a>.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762625\">https://news.ycombinator.com/item?id=50762625</a></p>\n<p>Points: 148</p>\n<p># Comments: 66</p>",
+        "pubDate": "Fri, 04 Dec 2026 16:03:19 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50762625"
       },
       {
-        "title": "Prelude 9B open European model",
-        "link": "https://openeurollm.eu/blog/prelude-announcement",
-        "description": "<p>Article URL: <a href=\"https://openeurollm.eu/blog/prelude-announcement\">https://openeurollm.eu/blog/prelude-announcement</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50749376\">https://news.ycombinator.com/item?id=50749376</a></p>\n<p>Points: 866</p>\n<p># Comments: 219</p>",
-        "pubDate": "Thu, 03 Dec 2026 17:32:51 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50749376"
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "link": "https://an.dywa.ng/ecc.html",
+        "description": "<p>Article URL: <a href=\"https://an.dywa.ng/ecc.html\">https://an.dywa.ng/ecc.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762585\">https://news.ycombinator.com/item?id=50762585</a></p>\n<p>Points: 525</p>\n<p># Comments: 347</p>",
+        "pubDate": "Fri, 04 Dec 2026 16:00:11 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50762585"
       },
       {
-        "title": "Rex is now available to everyone",
-        "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
-        "description": "<p>Article URL: <a href=\"https://www.superlogical.com/updates/rex-available-to-everyone\">https://www.superlogical.com/updates/rex-available-to-everyone</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50749139\">https://news.ycombinator.com/item?id=50749139</a></p>\n<p>Points: 819</p>\n<p># Comments: 273</p>",
-        "pubDate": "Thu, 03 Dec 2026 17:20:53 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50749139"
+        "title": "HN Jobs Trends",
+        "link": "https://hnjobs.mathieularose.com/",
+        "description": "<p>Article URL: <a href=\"https://hnjobs.mathieularose.com/\">https://hnjobs.mathieularose.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762554\">https://news.ycombinator.com/item?id=50762554</a></p>\n<p>Points: 226</p>\n<p># Comments: 138</p>",
+        "pubDate": "Fri, 04 Dec 2026 15:57:57 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50762554"
       },
       {
-        "title": "Laravel for COBOL",
-        "link": "https://github.com/pihedy/laravel-cobol",
-        "description": "<p>Article URL: <a href=\"https://github.com/pihedy/laravel-cobol\">https://github.com/pihedy/laravel-cobol</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50748433\">https://news.ycombinator.com/item?id=50748433</a></p>\n<p>Points: 422</p>\n<p># Comments: 131</p>",
-        "pubDate": "Thu, 03 Dec 2026 16:37:44 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50748433"
+        "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+        "link": "https://cleanyour.tv",
+        "description": "<p>Article URL: <a href=\"https://cleanyour.tv\">https://cleanyour.tv</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762368\">https://news.ycombinator.com/item?id=50762368</a></p>\n<p>Points: 243</p>\n<p># Comments: 100</p>",
+        "pubDate": "Fri, 04 Dec 2026 15:44:29 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50762368"
       }
     ],
     "https://simonwillison.net/atom/everything/": []
   },
-  "lastUpdated": "2026-12-04T07:44:21.624Z",
+  "lastUpdated": "2026-12-04T20:40:29.903Z",
   "stats": {
     "feeds": 2,
     "articles": 20
