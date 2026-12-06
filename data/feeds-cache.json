@@ -5,162 +5,162 @@
       "title": "Hacker News Front Page",
       "url": "https://hnrss.org/frontpage",
       "group": "科技",
-      "lastFetched": "2026-12-05T20:17:45.074Z"
+      "lastFetched": "2026-12-06T07:10:12.270Z"
     },
     {
       "id": "feed_2",
       "title": "Simon Willison's Blog",
       "url": "https://simonwillison.net/atom/everything/",
       "group": "科技",
-      "lastFetched": "2026-12-05T20:18:04.783Z"
+      "lastFetched": "2026-12-06T07:10:32.301Z"
     }
   ],
   "articles": {
     "https://hnrss.org/frontpage": [
       {
+        "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+        "link": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+        "description": "<p>Article URL: <a href=\"https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94\">https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781297\">https://news.ycombinator.com/item?id=50781297</a></p>\n<p>Points: 36</p>\n<p># Comments: 5</p>",
+        "pubDate": "Sun, 06 Dec 2026 05:37:18 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50781297"
+      },
+      {
+        "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
+        "link": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
+        "description": "<p>Article URL: <a href=\"https://polyproto.org/blog/2026/12/04/pqc-situation/\">https://polyproto.org/blog/2026/12/04/pqc-situation/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781274\">https://news.ycombinator.com/item?id=50781274</a></p>\n<p>Points: 6</p>\n<p># Comments: 2</p>",
+        "pubDate": "Sun, 06 Dec 2026 05:32:56 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50781274"
+      },
+      {
+        "title": "Show HN: A2a-gateway – Rust A2A v1.0 and MCP 2.0 gateway (973 RPS, 13.5 MB RAM)",
+        "link": "https://github.com/csa7mdm/a2a-gateway",
+        "description": "<p>Article URL: <a href=\"https://github.com/csa7mdm/a2a-gateway\">https://github.com/csa7mdm/a2a-gateway</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781207\">https://news.ycombinator.com/item?id=50781207</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+        "pubDate": "Sun, 06 Dec 2026 05:17:00 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50781207"
+      },
+      {
+        "title": "Pioneer Head Unit Animations",
+        "link": "https://github.com/youxufkhan/carozerra",
+        "description": "<p>Article URL: <a href=\"https://github.com/youxufkhan/carozerra\">https://github.com/youxufkhan/carozerra</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781172\">https://news.ycombinator.com/item?id=50781172</a></p>\n<p>Points: 11</p>\n<p># Comments: 3</p>",
+        "pubDate": "Sun, 06 Dec 2026 05:08:43 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50781172"
+      },
+      {
+        "title": "New York court bars Kalshi from offering sports bets to users under 21",
+        "link": "https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/",
+        "description": "<p>Article URL: <a href=\"https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/\">https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50781026\">https://news.ycombinator.com/item?id=50781026</a></p>\n<p>Points: 47</p>\n<p># Comments: 5</p>",
+        "pubDate": "Sun, 06 Dec 2026 04:38:39 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50781026"
+      },
+      {
+        "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "description": "<p>Article URL: <a href=\"https://microsoft.ai/news/mai-transcribe-2-5/\">https://microsoft.ai/news/mai-transcribe-2-5/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780836\">https://news.ycombinator.com/item?id=50780836</a></p>\n<p>Points: 140</p>\n<p># Comments: 32</p>",
+        "pubDate": "Sun, 06 Dec 2026 04:03:56 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50780836"
+      },
+      {
+        "title": "Time to Replace the Managers with AI?",
+        "link": "https://openexecutive.ai",
+        "description": "<p>Article URL: <a href=\"https://openexecutive.ai\">https://openexecutive.ai</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780803\">https://news.ycombinator.com/item?id=50780803</a></p>\n<p>Points: 11</p>\n<p># Comments: 14</p>",
+        "pubDate": "Sun, 06 Dec 2026 03:58:28 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50780803"
+      },
+      {
+        "title": "Practical Quantum Safe Bitcoin",
+        "link": "https://github.com/EspressoSystems/PQSB",
+        "description": "<p>Article URL: <a href=\"https://github.com/EspressoSystems/PQSB\">https://github.com/EspressoSystems/PQSB</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780464\">https://news.ycombinator.com/item?id=50780464</a></p>\n<p>Points: 28</p>\n<p># Comments: 17</p>",
+        "pubDate": "Sun, 06 Dec 2026 03:01:19 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50780464"
+      },
+      {
+        "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+        "link": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+        "description": "<p>Article URL: <a href=\"https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key\">https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780294\">https://news.ycombinator.com/item?id=50780294</a></p>\n<p>Points: 51</p>\n<p># Comments: 4</p>",
+        "pubDate": "Sun, 06 Dec 2026 02:30:00 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50780294"
+      },
+      {
+        "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+        "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+        "description": "<p>Article URL: <a href=\"https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond\">https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780204\">https://news.ycombinator.com/item?id=50780204</a></p>\n<p>Points: 93</p>\n<p># Comments: 32</p>",
+        "pubDate": "Sun, 06 Dec 2026 02:14:12 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50780204"
+      },
+      {
+        "title": "Open Music Theory",
+        "link": "https://viva.pressbooks.pub/openmusictheory/",
+        "description": "<p>Article URL: <a href=\"https://viva.pressbooks.pub/openmusictheory/\">https://viva.pressbooks.pub/openmusictheory/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50780145\">https://news.ycombinator.com/item?id=50780145</a></p>\n<p>Points: 107</p>\n<p># Comments: 20</p>",
+        "pubDate": "Sun, 06 Dec 2026 02:03:12 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50780145"
+      },
+      {
+        "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+        "link": "https://github.com/ActionRetro/nugget-linux",
+        "description": "<p>Article URL: <a href=\"https://github.com/ActionRetro/nugget-linux\">https://github.com/ActionRetro/nugget-linux</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50779630\">https://news.ycombinator.com/item?id=50779630</a></p>\n<p>Points: 106</p>\n<p># Comments: 30</p>",
+        "pubDate": "Sun, 06 Dec 2026 00:37:45 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50779630"
+      },
+      {
+        "title": "The bitter lesson for agent memory",
+        "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "description": "<p>Article URL: <a href=\"https://hatchery.build/blog/the-bitter-lesson-for-agent-memory\">https://hatchery.build/blog/the-bitter-lesson-for-agent-memory</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50779419\">https://news.ycombinator.com/item?id=50779419</a></p>\n<p>Points: 246</p>\n<p># Comments: 81</p>",
+        "pubDate": "Sun, 06 Dec 2026 00:06:28 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50779419"
+      },
+      {
+        "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+        "link": "https://ghollbeck.github.io/claude-coke-blog/",
+        "description": "<p>Article URL: <a href=\"https://ghollbeck.github.io/claude-coke-blog/\">https://ghollbeck.github.io/claude-coke-blog/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50779417\">https://news.ycombinator.com/item?id=50779417</a></p>\n<p>Points: 54</p>\n<p># Comments: 28</p>",
+        "pubDate": "Sun, 06 Dec 2026 00:06:27 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50779417"
+      },
+      {
+        "title": "I gave Claude a $100 drone and some instructions",
+        "link": "https://oleksgorpynich.com/blog/claude-drone",
+        "description": "<p>Article URL: <a href=\"https://oleksgorpynich.com/blog/claude-drone\">https://oleksgorpynich.com/blog/claude-drone</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50778976\">https://news.ycombinator.com/item?id=50778976</a></p>\n<p>Points: 146</p>\n<p># Comments: 47</p>",
+        "pubDate": "Sat, 05 Dec 2026 23:13:03 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50778976"
+      },
+      {
+        "title": "OpenBridge, a modern standard for industrial UIs",
+        "link": "https://www.openbridge.no",
+        "description": "<p>Article URL: <a href=\"https://www.openbridge.no\">https://www.openbridge.no</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50778049\">https://news.ycombinator.com/item?id=50778049</a></p>\n<p>Points: 266</p>\n<p># Comments: 49</p>",
+        "pubDate": "Sat, 05 Dec 2026 21:31:51 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50778049"
+      },
+      {
+        "title": "Science fiction for people who hate science fiction",
+        "link": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+        "description": "<p>Article URL: <a href=\"https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/\">https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50777858\">https://news.ycombinator.com/item?id=50777858</a></p>\n<p>Points: 107</p>\n<p># Comments: 165</p>",
+        "pubDate": "Sat, 05 Dec 2026 21:10:19 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50777858"
+      },
+      {
+        "title": "Cryptography rumors are getting more specific",
+        "link": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+        "description": "<p>Article URL: <a href=\"https://www.johndcook.com/blog/2026/12/05/dlp-attack/\">https://www.johndcook.com/blog/2026/12/05/dlp-attack/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50777765\">https://news.ycombinator.com/item?id=50777765</a></p>\n<p>Points: 173</p>\n<p># Comments: 121</p>",
+        "pubDate": "Sat, 05 Dec 2026 20:59:58 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50777765"
+      },
+      {
+        "title": "The need for at least a third mobile OS option",
+        "link": "https://blog.ovalerio.net/archives/3359",
+        "description": "<p>Article URL: <a href=\"https://blog.ovalerio.net/archives/3359\">https://blog.ovalerio.net/archives/3359</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50776982\">https://news.ycombinator.com/item?id=50776982</a></p>\n<p>Points: 211</p>\n<p># Comments: 149</p>",
+        "pubDate": "Sat, 05 Dec 2026 19:30:07 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50776982"
+      },
+      {
         "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
         "link": "https://dreamstation.systems/personal/dkimdebian.html",
-        "description": "<p>Article URL: <a href=\"https://dreamstation.systems/personal/dkimdebian.html\">https://dreamstation.systems/personal/dkimdebian.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50776787\">https://news.ycombinator.com/item?id=50776787</a></p>\n<p>Points: 57</p>\n<p># Comments: 1</p>",
+        "description": "<p>Article URL: <a href=\"https://dreamstation.systems/personal/dkimdebian.html\">https://dreamstation.systems/personal/dkimdebian.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50776787\">https://news.ycombinator.com/item?id=50776787</a></p>\n<p>Points: 203</p>\n<p># Comments: 35</p>",
         "pubDate": "Sat, 05 Dec 2026 19:12:56 +0000",
         "guid": "https://news.ycombinator.com/item?id=50776787"
-      },
-      {
-        "title": "Show HN: Ibex a C++ engine for Polars and standalone DSL",
-        "link": "https://ibexlang.org/polars.html",
-        "description": "<p>IbexEngine is an alternative execution engine for Polars, using an approach similar to cuDF's. Write a lazy Polars pipeline, collect() them with the IbexEngine() and get a Polars DataFrame:<p><pre><code>    from ibex_polars import IbexEngine\n\n    df = query.collect(engine=IbexEngine())  # df: pl.DataFrame\n</code></pre>\nThe results below are against Polars 2.2 streaming:<p>- h2o groupby: 2.2x faster on 1 core, 1.6x on 8<p>- PDS-H SF-10: 5–8% faster (total 6.53s vs 6.83s on 8 cores)<p>- h2o joins: 27% faster on 1 core, 13% slower on 8<p>Of 3,519 queries from Polars' test suite, 2,320 match Polars exactly. The remaining 1,199 are rejected. Ibex doesn't support columns containing lists and supports a smaller number of int types, forcing most of the refusals. In practice, this shouldn't matter too much. Unsupported plans raise NotImplementedError before query execution so you don't waste time with late runtime errors. For a quick start:<p><pre><code>    try:\n\n        df = query.collect(engine=IbexEngine())\n\n    except NotImplementedError:\n\n        df = query.collect(engine=\"streaming\")\n</code></pre>\nCaveats: experimental, single person, LLM's, and pinned to exactly Polars 2.2.0 because it uses Polars' internal plan format. Wheels for Linux, Windows and macOS:<p><pre><code>    pip install ibex-polars --find-links https://github.com/bobjansen/Ibex/releases/expanded_assets/v0.6.0\n</code></pre>\nThe Ibex DSL itself is a statically typed DataFrame language (without loops) written in C++, with a REPL and C++23 code generation. I think Ibex itself is amazing but the Polars engine is the quickets way to try it on your existing projects.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50776426\">https://news.ycombinator.com/item?id=50776426</a></p>\n<p>Points: 9</p>\n<p># Comments: 3</p>",
-        "pubDate": "Sat, 05 Dec 2026 18:37:56 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50776426"
-      },
-      {
-        "title": "Yes, P-256 is probably cooked",
-        "link": "https://www.int08h.com/post/how-cooked-are-your-keys/",
-        "description": "<p>Article URL: <a href=\"https://www.int08h.com/post/how-cooked-are-your-keys/\">https://www.int08h.com/post/how-cooked-are-your-keys/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50775795\">https://news.ycombinator.com/item?id=50775795</a></p>\n<p>Points: 41</p>\n<p># Comments: 8</p>",
-        "pubDate": "Sat, 05 Dec 2026 17:37:21 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50775795"
-      },
-      {
-        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-        "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-        "description": "<p><a href=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\" rel=\"nofollow\">https://openai.com/index/joint-statement-recent-advances-cry...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50775641\">https://news.ycombinator.com/item?id=50775641</a></p>\n<p>Points: 467</p>\n<p># Comments: 392</p>",
-        "pubDate": "Sat, 05 Dec 2026 17:22:31 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50775641"
-      },
-      {
-        "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
-        "link": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
-        "description": "<p>Article URL: <a href=\"https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote\">https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50775540\">https://news.ycombinator.com/item?id=50775540</a></p>\n<p>Points: 107</p>\n<p># Comments: 20</p>",
-        "pubDate": "Sat, 05 Dec 2026 17:09:04 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50775540"
-      },
-      {
-        "title": "Mistral Vibe: The coding agent for chonky codebases",
-        "link": "https://mistral.ai/products/vibe/",
-        "description": "<p>Article URL: <a href=\"https://mistral.ai/products/vibe/\">https://mistral.ai/products/vibe/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50774578\">https://news.ycombinator.com/item?id=50774578</a></p>\n<p>Points: 192</p>\n<p># Comments: 65</p>",
-        "pubDate": "Sat, 05 Dec 2026 15:38:36 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50774578"
-      },
-      {
-        "title": "Exercise may increase muscle size primarily by reducing protein breakdown",
-        "link": "https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1",
-        "description": "<p>Article URL: <a href=\"https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1\">https://www.cell.com/iscience/fulltext/S2589-0042(26)03807-1</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773964\">https://news.ycombinator.com/item?id=50773964</a></p>\n<p>Points: 128</p>\n<p># Comments: 35</p>",
-        "pubDate": "Sat, 05 Dec 2026 14:34:08 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50773964"
-      },
-      {
-        "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
-        "link": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-        "description": "<p>Article URL: <a href=\"https://journals.sagepub.com/doi/10.1177/10949968261487442\">https://journals.sagepub.com/doi/10.1177/10949968261487442</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773867\">https://news.ycombinator.com/item?id=50773867</a></p>\n<p>Points: 73</p>\n<p># Comments: 25</p>",
-        "pubDate": "Sat, 05 Dec 2026 14:23:49 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50773867"
-      },
-      {
-        "title": "Reinforcement Learning from Verifiable Rewards (eBook)",
-        "link": "https://rlvrbook.com/",
-        "description": "<p>Article URL: <a href=\"https://rlvrbook.com/\">https://rlvrbook.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773827\">https://news.ycombinator.com/item?id=50773827</a></p>\n<p>Points: 78</p>\n<p># Comments: 3</p>",
-        "pubDate": "Sat, 05 Dec 2026 14:18:04 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50773827"
-      },
-      {
-        "title": "Are Your Hardware Keys Still Safe? Steelmanning the NSA Panic",
-        "link": "https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/",
-        "description": "<p>Article URL: <a href=\"https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/\">https://vpetersson.com/2026/12/05/are-your-hardware-keys-still-safe/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773634\">https://news.ycombinator.com/item?id=50773634</a></p>\n<p>Points: 55</p>\n<p># Comments: 28</p>",
-        "pubDate": "Sat, 05 Dec 2026 14:00:02 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50773634"
-      },
-      {
-        "title": "Website where an animated cat generates your password",
-        "link": "https://www.catpassword.com",
-        "description": "<p>Article URL: <a href=\"https://www.catpassword.com\">https://www.catpassword.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773516\">https://news.ycombinator.com/item?id=50773516</a></p>\n<p>Points: 184</p>\n<p># Comments: 63</p>",
-        "pubDate": "Sat, 05 Dec 2026 13:49:49 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50773516"
-      },
-      {
-        "title": "A growing number of heists target cargoes of kit for data centres",
-        "link": "https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme",
-        "description": "<p>Article URL: <a href=\"https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme\">https://www.economist.com/united-states/2026/12/03/the-other-tech-smuggling-scheme</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773480\">https://news.ycombinator.com/item?id=50773480</a></p>\n<p>Points: 33</p>\n<p># Comments: 4</p>",
-        "pubDate": "Sat, 05 Dec 2026 13:46:02 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50773480"
-      },
-      {
-        "title": "Just know stuff, or how to achieve success in a machine learning Ph.D (2023)",
-        "link": "https://kidger.site/thoughts/just-know-stuff/",
-        "description": "<p>Article URL: <a href=\"https://kidger.site/thoughts/just-know-stuff/\">https://kidger.site/thoughts/just-know-stuff/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773386\">https://news.ycombinator.com/item?id=50773386</a></p>\n<p>Points: 55</p>\n<p># Comments: 16</p>",
-        "pubDate": "Sat, 05 Dec 2026 13:36:57 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50773386"
-      },
-      {
-        "title": "Why not rewrite ESLint in Rust?",
-        "link": "https://github.com/eslint/eslint/discussions/21626",
-        "description": "<p>Article URL: <a href=\"https://github.com/eslint/eslint/discussions/21626\">https://github.com/eslint/eslint/discussions/21626</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773224\">https://news.ycombinator.com/item?id=50773224</a></p>\n<p>Points: 168</p>\n<p># Comments: 169</p>",
-        "pubDate": "Sat, 05 Dec 2026 13:19:55 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50773224"
-      },
-      {
-        "title": "OpenAI mcpfs: MCP Filesystem Tools",
-        "link": "https://github.com/openai/mcpfs",
-        "description": "<p>Article URL: <a href=\"https://github.com/openai/mcpfs\">https://github.com/openai/mcpfs</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50773105\">https://news.ycombinator.com/item?id=50773105</a></p>\n<p>Points: 89</p>\n<p># Comments: 46</p>",
-        "pubDate": "Sat, 05 Dec 2026 13:06:08 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50773105"
-      },
-      {
-        "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
-        "link": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
-        "description": "<p><a href=\"https://www.undeadly.org/cgi?action=article;sid=20261205121940\" rel=\"nofollow\">https://www.undeadly.org/cgi?action=article;sid=202612051219...</a><p><a href=\"https://web.archive.org/web/20261205154533/https://www.undeadly.org/cgi?action=article;sid=20261205121940\" rel=\"nofollow\">https://web.archive.org/web/20261205154533/https://www.undea...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50772977\">https://news.ycombinator.com/item?id=50772977</a></p>\n<p>Points: 439</p>\n<p># Comments: 217</p>",
-        "pubDate": "Sat, 05 Dec 2026 12:51:07 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50772977"
-      },
-      {
-        "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
-        "link": "https://github.com/microtun/microtun-boot",
-        "description": "<p>Article URL: <a href=\"https://github.com/microtun/microtun-boot\">https://github.com/microtun/microtun-boot</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50772972\">https://news.ycombinator.com/item?id=50772972</a></p>\n<p>Points: 70</p>\n<p># Comments: 21</p>",
-        "pubDate": "Sat, 05 Dec 2026 12:50:49 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50772972"
-      },
-      {
-        "title": "OpenEMR Electronic Health Record Platform Under Siege",
-        "link": "https://www.vulncheck.com/blog/openemr-under-siege",
-        "description": "<p>Article URL: <a href=\"https://www.vulncheck.com/blog/openemr-under-siege\">https://www.vulncheck.com/blog/openemr-under-siege</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50772881\">https://news.ycombinator.com/item?id=50772881</a></p>\n<p>Points: 102</p>\n<p># Comments: 32</p>",
-        "pubDate": "Sat, 05 Dec 2026 12:37:21 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50772881"
-      },
-      {
-        "title": "Your Attention Costs $100k",
-        "link": "https://tornikeo.com/your-attention-costs-100k/",
-        "description": "<p>Article URL: <a href=\"https://tornikeo.com/your-attention-costs-100k/\">https://tornikeo.com/your-attention-costs-100k/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50772169\">https://news.ycombinator.com/item?id=50772169</a></p>\n<p>Points: 909</p>\n<p># Comments: 408</p>",
-        "pubDate": "Sat, 05 Dec 2026 10:41:53 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50772169"
-      },
-      {
-        "title": "California to require businesses to provide customers with human support",
-        "link": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-        "description": "<p>Article URL: <a href=\"https://calmatters.digitaldemocracy.org/bills/b-29278\">https://calmatters.digitaldemocracy.org/bills/b-29278</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50771319\">https://news.ycombinator.com/item?id=50771319</a></p>\n<p>Points: 563</p>\n<p># Comments: 338</p>",
-        "pubDate": "Sat, 05 Dec 2026 08:00:58 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50771319"
       }
     ],
     "https://simonwillison.net/atom/everything/": []
   },
-  "lastUpdated": "2026-12-05T20:18:04.783Z",
+  "lastUpdated": "2026-12-06T07:10:32.302Z",
   "stats": {
     "feeds": 2,
     "articles": 20
