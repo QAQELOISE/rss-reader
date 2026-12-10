@@ -5,162 +5,162 @@
       "title": "Hacker News Front Page",
       "url": "https://hnrss.org/frontpage",
       "group": "科技",
-      "lastFetched": "2026-12-09T10:59:42.388Z"
+      "lastFetched": "2026-12-10T02:50:25.697Z"
     },
     {
       "id": "feed_2",
       "title": "Simon Willison's Blog",
       "url": "https://simonwillison.net/atom/everything/",
       "group": "科技",
-      "lastFetched": "2026-12-09T10:59:48.078Z"
+      "lastFetched": "2026-12-10T02:50:45.413Z"
     }
   ],
   "articles": {
     "https://hnrss.org/frontpage": [
       {
-        "title": "We Are All Playable Characters",
-        "link": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
-        "description": "<p>Article URL: <a href=\"https://asteriskmag.com/issues/16/we-are-all-playable-characters\">https://asteriskmag.com/issues/16/we-are-all-playable-characters</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50820041\">https://news.ycombinator.com/item?id=50820041</a></p>\n<p>Points: 11</p>\n<p># Comments: 2</p>",
-        "pubDate": "Wed, 09 Dec 2026 08:25:08 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50820041"
+        "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+        "link": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+        "description": "<p>Article URL: <a href=\"https://www.fortiguard.com/psirt/FG-IR-26-290\">https://www.fortiguard.com/psirt/FG-IR-26-290</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50831882\">https://news.ycombinator.com/item?id=50831882</a></p>\n<p>Points: 35</p>\n<p># Comments: 5</p>",
+        "pubDate": "Thu, 10 Dec 2026 01:10:32 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50831882"
       },
       {
-        "title": "The Intel 8087 chip: logarithm algorithms",
-        "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
-        "description": "<p>Article URL: <a href=\"http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html\">http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50819142\">https://news.ycombinator.com/item?id=50819142</a></p>\n<p>Points: 68</p>\n<p># Comments: 12</p>",
-        "pubDate": "Wed, 09 Dec 2026 06:28:47 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50819142"
+        "title": "Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease",
+        "link": "https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds",
+        "description": "<p>Article URL: <a href=\"https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds\">https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50831834\">https://news.ycombinator.com/item?id=50831834</a></p>\n<p>Points: 42</p>\n<p># Comments: 15</p>",
+        "pubDate": "Thu, 10 Dec 2026 01:02:39 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50831834"
       },
       {
-        "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-        "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-        "description": "<p>Article URL: <a href=\"https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/\">https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50818663\">https://news.ycombinator.com/item?id=50818663</a></p>\n<p>Points: 140</p>\n<p># Comments: 69</p>",
-        "pubDate": "Wed, 09 Dec 2026 05:08:06 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50818663"
+        "title": "Show HN: Canaryfile. Post-quantum E2EE file sending",
+        "link": "https://canaryfile.com",
+        "description": "<p>For the curious and the paranoid.\nEncrypted on your device with AES-256-GCM.\nHybrid ML-KEM + X25519 protects the file key.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50831784\">https://news.ycombinator.com/item?id=50831784</a></p>\n<p>Points: 10</p>\n<p># Comments: 3</p>",
+        "pubDate": "Thu, 10 Dec 2026 00:56:54 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50831784"
       },
       {
-        "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
-        "link": "https://daemonless.io/",
-        "description": "<p>Article URL: <a href=\"https://daemonless.io/\">https://daemonless.io/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50818260\">https://news.ycombinator.com/item?id=50818260</a></p>\n<p>Points: 61</p>\n<p># Comments: 5</p>",
-        "pubDate": "Wed, 09 Dec 2026 04:05:02 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50818260"
+        "title": "Nvidia Just Issued a Slew of New Warnings About Problems with Its Business",
+        "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+        "description": "<p>Article URL: <a href=\"https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/\">https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50831621\">https://news.ycombinator.com/item?id=50831621</a></p>\n<p>Points: 37</p>\n<p># Comments: 12</p>",
+        "pubDate": "Thu, 10 Dec 2026 00:38:34 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50831621"
       },
       {
-        "title": "Building a networking switch ASIC chip",
-        "link": "https://essenceia.github.io/projects/expresso/",
-        "description": "<p>Article URL: <a href=\"https://essenceia.github.io/projects/expresso/\">https://essenceia.github.io/projects/expresso/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50818230\">https://news.ycombinator.com/item?id=50818230</a></p>\n<p>Points: 70</p>\n<p># Comments: 4</p>",
-        "pubDate": "Wed, 09 Dec 2026 03:59:54 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50818230"
+        "title": "Free Domainsproject.org Tool – Domain Overview",
+        "link": "https://domainsproject.org/tools/overview",
+        "description": "<p>Article URL: <a href=\"https://domainsproject.org/tools/overview\">https://domainsproject.org/tools/overview</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50831613\">https://news.ycombinator.com/item?id=50831613</a></p>\n<p>Points: 8</p>\n<p># Comments: 1</p>",
+        "pubDate": "Thu, 10 Dec 2026 00:38:07 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50831613"
       },
       {
-        "title": "Anneal – Formal verification for Rust programs in Lean 4",
-        "link": "https://github.com/google/anneal",
-        "description": "<p>Article URL: <a href=\"https://github.com/google/anneal\">https://github.com/google/anneal</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50818064\">https://news.ycombinator.com/item?id=50818064</a></p>\n<p>Points: 354</p>\n<p># Comments: 111</p>",
-        "pubDate": "Wed, 09 Dec 2026 03:30:24 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50818064"
+        "title": "Oil Wells Hidden in Plain Sight in L.A",
+        "link": "https://lamag.com/technology/hidden-oil-wells/",
+        "description": "<p>Article URL: <a href=\"https://lamag.com/technology/hidden-oil-wells/\">https://lamag.com/technology/hidden-oil-wells/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50831582\">https://news.ycombinator.com/item?id=50831582</a></p>\n<p>Points: 7</p>\n<p># Comments: 0</p>",
+        "pubDate": "Thu, 10 Dec 2026 00:34:37 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50831582"
       },
       {
-        "title": "Cloudflare CLI (cf) 1.0 is now generally available",
-        "link": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
-        "description": "<p>Article URL: <a href=\"https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/\">https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50814250\">https://news.ycombinator.com/item?id=50814250</a></p>\n<p>Points: 194</p>\n<p># Comments: 56</p>",
-        "pubDate": "Tue, 08 Dec 2026 20:39:37 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50814250"
+        "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+        "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+        "description": "<p>Article URL: <a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50831338\">https://news.ycombinator.com/item?id=50831338</a></p>\n<p>Points: 73</p>\n<p># Comments: 37</p>",
+        "pubDate": "Thu, 10 Dec 2026 00:10:33 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50831338"
       },
       {
-        "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-        "link": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-        "description": "<p>Article URL: <a href=\"https://web.eecs.umich.edu/~paulgrub/essay.html\">https://web.eecs.umich.edu/~paulgrub/essay.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50813672\">https://news.ycombinator.com/item?id=50813672</a></p>\n<p>Points: 357</p>\n<p># Comments: 144</p>",
-        "pubDate": "Tue, 08 Dec 2026 19:57:30 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50813672"
+        "title": "Zerostack Client SDK – the Unix-like library for building agents",
+        "link": "https://crates.io/crates/zerostack-client-sdk",
+        "description": "<p>Article URL: <a href=\"https://crates.io/crates/zerostack-client-sdk\">https://crates.io/crates/zerostack-client-sdk</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50829799\">https://news.ycombinator.com/item?id=50829799</a></p>\n<p>Points: 21</p>\n<p># Comments: 2</p>",
+        "pubDate": "Wed, 09 Dec 2026 22:15:10 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50829799"
       },
       {
-        "title": "Vega",
-        "link": "https://www.nianticspatial.com/blog/vega",
-        "description": "<p>Article URL: <a href=\"https://www.nianticspatial.com/blog/vega\">https://www.nianticspatial.com/blog/vega</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50813095\">https://news.ycombinator.com/item?id=50813095</a></p>\n<p>Points: 419</p>\n<p># Comments: 97</p>",
-        "pubDate": "Tue, 08 Dec 2026 19:19:10 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50813095"
+        "title": "Anthropic announces Explore, a Claude artifacts app store",
+        "link": "https://claude.com/resources/articles/explore-artifacts",
+        "description": "<p>Article URL: <a href=\"https://claude.com/resources/articles/explore-artifacts\">https://claude.com/resources/articles/explore-artifacts</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50829443\">https://news.ycombinator.com/item?id=50829443</a></p>\n<p>Points: 55</p>\n<p># Comments: 37</p>",
+        "pubDate": "Wed, 09 Dec 2026 21:50:25 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50829443"
       },
       {
-        "title": "I am curious about the anti-AI motivations",
-        "link": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-        "description": "<p>Article URL: <a href=\"https://twitter.com/ID_AA_Carmack/status/2130364067005251907\">https://twitter.com/ID_AA_Carmack/status/2130364067005251907</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50812260\">https://news.ycombinator.com/item?id=50812260</a></p>\n<p>Points: 171</p>\n<p># Comments: 373</p>",
-        "pubDate": "Tue, 08 Dec 2026 18:25:27 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50812260"
+        "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+        "link": "https://olo-desktop.com/",
+        "description": "<p>Article URL: <a href=\"https://olo-desktop.com/\">https://olo-desktop.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50829167\">https://news.ycombinator.com/item?id=50829167</a></p>\n<p>Points: 236</p>\n<p># Comments: 139</p>",
+        "pubDate": "Wed, 09 Dec 2026 21:29:44 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50829167"
       },
       {
-        "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
-        "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
-        "description": "<p>Article URL: <a href=\"https://claude.com/changelog/cyber-safeguards-cryptanalysis\">https://claude.com/changelog/cyber-safeguards-cryptanalysis</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50811208\">https://news.ycombinator.com/item?id=50811208</a></p>\n<p>Points: 179</p>\n<p># Comments: 172</p>",
-        "pubDate": "Tue, 08 Dec 2026 17:19:39 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50811208"
+        "title": "After Oakland installed classroom air purifiers, kids missed less school",
+        "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+        "description": "<p>Article URL: <a href=\"https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/\">https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50828982\">https://news.ycombinator.com/item?id=50828982</a></p>\n<p>Points: 397</p>\n<p># Comments: 209</p>",
+        "pubDate": "Wed, 09 Dec 2026 21:16:45 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50828982"
       },
       {
-        "title": "Nano Banana 3",
-        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-        "description": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50810966\">https://news.ycombinator.com/item?id=50810966</a></p>\n<p>Points: 1085</p>\n<p># Comments: 513</p>",
-        "pubDate": "Tue, 08 Dec 2026 17:03:55 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50810966"
+        "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+        "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+        "description": "<p>Article URL: <a href=\"https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/\">https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50828924\">https://news.ycombinator.com/item?id=50828924</a></p>\n<p>Points: 184</p>\n<p># Comments: 48</p>",
+        "pubDate": "Wed, 09 Dec 2026 21:12:15 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50828924"
       },
       {
-        "title": "State of AI, 2026",
-        "link": "https://openrouter.ai/state-of-ai/2026",
-        "description": "<p>Article URL: <a href=\"https://openrouter.ai/state-of-ai/2026\">https://openrouter.ai/state-of-ai/2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50810899\">https://news.ycombinator.com/item?id=50810899</a></p>\n<p>Points: 476</p>\n<p># Comments: 163</p>",
-        "pubDate": "Tue, 08 Dec 2026 17:00:16 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50810899"
+        "title": ".NET Framework flaw lets unauthenticated attackers run code",
+        "link": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+        "description": "<p>Article URL: <a href=\"https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce\">https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50828804\">https://news.ycombinator.com/item?id=50828804</a></p>\n<p>Points: 104</p>\n<p># Comments: 42</p>",
+        "pubDate": "Wed, 09 Dec 2026 21:03:04 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50828804"
       },
       {
-        "title": "The EU is sneaking Chat Control through the backdoor",
-        "link": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-        "description": "<p>Article URL: <a href=\"https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance\">https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50810882\">https://news.ycombinator.com/item?id=50810882</a></p>\n<p>Points: 908</p>\n<p># Comments: 369</p>",
-        "pubDate": "Tue, 08 Dec 2026 16:59:41 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50810882"
+        "title": "How much water and electricity does AI use?",
+        "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+        "description": "<p>Article URL: <a href=\"https://openai.com/index/how-much-water-and-electricity-does-ai-use/\">https://openai.com/index/how-much-water-and-electricity-does-ai-use/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50828791\">https://news.ycombinator.com/item?id=50828791</a></p>\n<p>Points: 182</p>\n<p># Comments: 230</p>",
+        "pubDate": "Wed, 09 Dec 2026 21:02:22 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50828791"
       },
       {
-        "title": "Life has seven secrets but I can only remember one at a time",
-        "link": "https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can",
-        "description": "<p>Article URL: <a href=\"https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can\">https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50810573\">https://news.ycombinator.com/item?id=50810573</a></p>\n<p>Points: 276</p>\n<p># Comments: 97</p>",
-        "pubDate": "Tue, 08 Dec 2026 16:36:12 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50810573"
+        "title": "Microsoft Patches 1,300 Flaws, Warns of Exchange Zero-Day",
+        "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+        "description": "<p>Article URL: <a href=\"https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/\">https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50828392\">https://news.ycombinator.com/item?id=50828392</a></p>\n<p>Points: 94</p>\n<p># Comments: 34</p>",
+        "pubDate": "Wed, 09 Dec 2026 20:34:25 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50828392"
       },
       {
-        "title": "Plasma physics progress towards fusion energy",
-        "link": "https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria",
-        "description": "<p>Article URL: <a href=\"https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria\">https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50810109\">https://news.ycombinator.com/item?id=50810109</a></p>\n<p>Points: 159</p>\n<p># Comments: 125</p>",
-        "pubDate": "Tue, 08 Dec 2026 16:04:57 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50810109"
+        "title": "Plants That Live Off Fungi",
+        "link": "https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html",
+        "description": "<p>Article URL: <a href=\"https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html\">https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50828344\">https://news.ycombinator.com/item?id=50828344</a></p>\n<p>Points: 71</p>\n<p># Comments: 4</p>",
+        "pubDate": "Wed, 09 Dec 2026 20:29:36 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50828344"
       },
       {
-        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-        "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-        "description": "<p>Article URL: <a href=\"https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end\">https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50809071\">https://news.ycombinator.com/item?id=50809071</a></p>\n<p>Points: 894</p>\n<p># Comments: 581</p>",
-        "pubDate": "Tue, 08 Dec 2026 14:48:53 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50809071"
+        "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+        "link": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+        "description": "<p>Article URL: <a href=\"https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394\">https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50827884\">https://news.ycombinator.com/item?id=50827884</a></p>\n<p>Points: 420</p>\n<p># Comments: 148</p>",
+        "pubDate": "Wed, 09 Dec 2026 19:55:07 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50827884"
       },
       {
-        "title": "Ask HN: I'm burned out",
-        "link": "https://news.ycombinator.com/item?id=50808749",
-        "description": "<p>I don't think I'm alone, or at least I don't want to think that I am, when I say that I'm equally excited about all the things that AI, agentic coding, and frontier models are allowing us to do. Yet at the same time, I don't think I've been this burnt out in my entire career.<p>It feels that I can't keep up. There is too much to do, too much changing, too many ideas that I want to explore and work out. Attention feels so incredibly dispersed, and at the same time, it feels that my ability to create things has gone up.<p>I can bring ideas to life with a lot more ease, but getting those ideas to people, to get any attention, get distribution, it feels like harder than ever before.<p>So, I don't know, it feels pointless. What's the point of me being able to create amazing software solutions, solve problems if no one wants it, if no one is really paying attention because everyone is so incredibly saturated with so much stuff that is coming, good and bad.<p>How's everyone else coping with this? Any strategies, anything that you're doing differently? And anyone that can relate to what I'm saying?</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50808749\">https://news.ycombinator.com/item?id=50808749</a></p>\n<p>Points: 909</p>\n<p># Comments: 496</p>",
-        "pubDate": "Tue, 08 Dec 2026 14:25:02 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50808749"
+        "title": "GPUI Has Its Own Repository",
+        "link": "https://zed.dev/blog/gpui-own-repository",
+        "description": "<p>Article URL: <a href=\"https://zed.dev/blog/gpui-own-repository\">https://zed.dev/blog/gpui-own-repository</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50827147\">https://news.ycombinator.com/item?id=50827147</a></p>\n<p>Points: 155</p>\n<p># Comments: 37</p>",
+        "pubDate": "Wed, 09 Dec 2026 19:05:35 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50827147"
       },
       {
-        "title": "Security Update Regarding HashiCorp CI Systems",
-        "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-        "description": "<p>Article URL: <a href=\"https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844\">https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50807594\">https://news.ycombinator.com/item?id=50807594</a></p>\n<p>Points: 785</p>\n<p># Comments: 337</p>",
-        "pubDate": "Tue, 08 Dec 2026 12:57:15 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50807594"
+        "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+        "link": "https://twitter.com/i/trending/2130681329087906197",
+        "description": "<p>Article URL: <a href=\"https://twitter.com/i/trending/2130681329087906197\">https://twitter.com/i/trending/2130681329087906197</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50826766\">https://news.ycombinator.com/item?id=50826766</a></p>\n<p>Points: 690</p>\n<p># Comments: 375</p>",
+        "pubDate": "Wed, 09 Dec 2026 18:43:50 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50826766"
       },
       {
-        "title": "Local LLM development is here?",
-        "link": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-        "description": "<p>Article URL: <a href=\"https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/\">https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50806994\">https://news.ycombinator.com/item?id=50806994</a></p>\n<p>Points: 384</p>\n<p># Comments: 339</p>",
-        "pubDate": "Tue, 08 Dec 2026 11:43:29 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50806994"
+        "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+        "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+        "description": "<p>Article URL: <a href=\"https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges\">https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50826435\">https://news.ycombinator.com/item?id=50826435</a></p>\n<p>Points: 336</p>\n<p># Comments: 117</p>",
+        "pubDate": "Wed, 09 Dec 2026 18:24:12 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50826435"
       }
     ],
     "https://simonwillison.net/atom/everything/": []
   },
-  "lastUpdated": "2026-12-09T10:59:48.078Z",
+  "lastUpdated": "2026-12-10T02:50:45.413Z",
   "stats": {
     "feeds": 2,
     "articles": 20
