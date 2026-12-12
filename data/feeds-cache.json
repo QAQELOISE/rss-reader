@@ -5,162 +5,162 @@
       "title": "Hacker News Front Page",
       "url": "https://hnrss.org/frontpage",
       "group": "科技",
-      "lastFetched": "2026-12-11T14:49:07.583Z"
+      "lastFetched": "2026-12-12T09:20:52.372Z"
     },
     {
       "id": "feed_2",
       "title": "Simon Willison's Blog",
       "url": "https://simonwillison.net/atom/everything/",
       "group": "科技",
-      "lastFetched": "2026-12-11T14:49:07.873Z"
+      "lastFetched": "2026-12-12T09:21:11.764Z"
     }
   ],
   "articles": {
     "https://hnrss.org/frontpage": [
       {
-        "title": "HashiCorp hasn't updated about the breach since 44 hours",
-        "link": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
-        "description": "<p>Article URL: <a href=\"https://twitter.com/GergelyOrosz/status/2131369752366821563\">https://twitter.com/GergelyOrosz/status/2131369752366821563</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50852885\">https://news.ycombinator.com/item?id=50852885</a></p>\n<p>Points: 21</p>\n<p># Comments: 3</p>",
-        "pubDate": "Fri, 11 Dec 2026 13:44:03 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50852885"
+        "title": "Humans Have Rights. Machines Do Not",
+        "link": "https://spectrum.ieee.org/human-vs-machine-rights",
+        "description": "<p>Article URL: <a href=\"https://spectrum.ieee.org/human-vs-machine-rights\">https://spectrum.ieee.org/human-vs-machine-rights</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50863491\">https://news.ycombinator.com/item?id=50863491</a></p>\n<p>Points: 102</p>\n<p># Comments: 39</p>",
+        "pubDate": "Sat, 12 Dec 2026 07:46:51 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50863491"
       },
       {
-        "title": "Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act",
-        "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-        "description": "<p>Article URL: <a href=\"https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants\">https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50852005\">https://news.ycombinator.com/item?id=50852005</a></p>\n<p>Points: 752</p>\n<p># Comments: 312</p>",
-        "pubDate": "Fri, 11 Dec 2026 12:28:05 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50852005"
+        "title": "Is AI killing Advent of Code? It's half the size it used to be",
+        "link": "https://blog.peng.ly/advent-of-code-is-shrinking/",
+        "description": "<p>Article URL: <a href=\"https://blog.peng.ly/advent-of-code-is-shrinking/\">https://blog.peng.ly/advent-of-code-is-shrinking/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50863489\">https://news.ycombinator.com/item?id=50863489</a></p>\n<p>Points: 12</p>\n<p># Comments: 19</p>",
+        "pubDate": "Sat, 12 Dec 2026 07:46:04 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50863489"
       },
       {
-        "title": "Whoops We All Relied on Microsoft and Got Burned Again",
-        "link": "https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/",
-        "description": "<p>Article URL: <a href=\"https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/\">https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50851912\">https://news.ycombinator.com/item?id=50851912</a></p>\n<p>Points: 217</p>\n<p># Comments: 82</p>",
-        "pubDate": "Fri, 11 Dec 2026 12:16:48 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50851912"
+        "title": "Show HN: Turning an old iPad into an always-on wall dashboard",
+        "link": "https://hzqtc.github.io/2026/11/turn-an-old-ipad-into-a-wall-dashboard-with-glance.html",
+        "description": "<p>Hi HN! I built this because I had an old 2013 iPad mini 2 stuck on iOS 12.5.7 that still had a great Retina screen.<p>The blog post walks through the open-source web version (Glance — Preact compiled down to ~127 KB ES5 with Safari 12-safe CSS so it runs 24/7 on 1 GB RAM without reloading tabs). It's designed as a PWA so works full screen by \"Adding to home screen\" from Safari. Nothing too crazy but gave a 2nd life to my old iPad - I just plug it to power, mount it to the wall and open this PWA 24/7.<p>A friend saw this and asked for a zero-setup version that connects natively to Apple Photos and Apple Calendar without self-hosting or public Google Photos links, I also built a native iPadOS 15+ app (*Solari: Always-On Display*, linked at the top of the post).</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50863119\">https://news.ycombinator.com/item?id=50863119</a></p>\n<p>Points: 8</p>\n<p># Comments: 1</p>",
+        "pubDate": "Sat, 12 Dec 2026 06:23:05 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50863119"
       },
       {
-        "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
-        "link": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/",
-        "description": "<p>Article URL: <a href=\"https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/\">https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50850750\">https://news.ycombinator.com/item?id=50850750</a></p>\n<p>Points: 167</p>\n<p># Comments: 86</p>",
-        "pubDate": "Fri, 11 Dec 2026 09:42:28 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50850750"
+        "title": "Search smuggling: AI rigs its research to prove its point",
+        "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+        "description": "<p>Article URL: <a href=\"https://www.danshapiro.com/blog/2026/12/search-smuggling/\">https://www.danshapiro.com/blog/2026/12/search-smuggling/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50863065\">https://news.ycombinator.com/item?id=50863065</a></p>\n<p>Points: 72</p>\n<p># Comments: 19</p>",
+        "pubDate": "Sat, 12 Dec 2026 06:09:21 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50863065"
       },
       {
-        "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-        "link": "https://www.anthropic.com/news/risk-report-updates",
-        "description": "<p>Article URL: <a href=\"https://www.anthropic.com/news/risk-report-updates\">https://www.anthropic.com/news/risk-report-updates</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50850547\">https://news.ycombinator.com/item?id=50850547</a></p>\n<p>Points: 101</p>\n<p># Comments: 77</p>",
-        "pubDate": "Fri, 11 Dec 2026 09:13:04 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50850547"
+        "title": "Notes on the TRACE Act",
+        "link": "https://neilmacintyre.com/posts/trace-act/",
+        "description": "<p>Article URL: <a href=\"https://neilmacintyre.com/posts/trace-act/\">https://neilmacintyre.com/posts/trace-act/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50862859\">https://news.ycombinator.com/item?id=50862859</a></p>\n<p>Points: 93</p>\n<p># Comments: 23</p>",
+        "pubDate": "Sat, 12 Dec 2026 05:16:54 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50862859"
       },
       {
-        "title": "OpenFace – a permanent archive for open-source AI models",
-        "link": "https://openface.co/",
-        "description": "<p>Article URL: <a href=\"https://openface.co/\">https://openface.co/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50850418\">https://news.ycombinator.com/item?id=50850418</a></p>\n<p>Points: 165</p>\n<p># Comments: 43</p>",
-        "pubDate": "Fri, 11 Dec 2026 08:57:01 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50850418"
+        "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+        "link": "https://eraofai.org/",
+        "description": "<p>Article URL: <a href=\"https://eraofai.org/\">https://eraofai.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50861666\">https://news.ycombinator.com/item?id=50861666</a></p>\n<p>Points: 62</p>\n<p># Comments: 21</p>",
+        "pubDate": "Sat, 12 Dec 2026 01:34:36 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50861666"
       },
       {
-        "title": "Compromising Global Passport, Visa and Immigration Systems",
-        "link": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
-        "description": "<p>Article URL: <a href=\"https://eaton-works.com/2026/12/10/god-mode-at-the-border/\">https://eaton-works.com/2026/12/10/god-mode-at-the-border/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50850084\">https://news.ycombinator.com/item?id=50850084</a></p>\n<p>Points: 219</p>\n<p># Comments: 69</p>",
-        "pubDate": "Fri, 11 Dec 2026 08:17:03 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50850084"
+        "title": "How Diplomats See the World",
+        "link": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+        "description": "<p>Article URL: <a href=\"https://asteriskmag.com/issues/15/how-diplomats-see-the-world\">https://asteriskmag.com/issues/15/how-diplomats-see-the-world</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50861500\">https://news.ycombinator.com/item?id=50861500</a></p>\n<p>Points: 217</p>\n<p># Comments: 58</p>",
+        "pubDate": "Sat, 12 Dec 2026 01:09:04 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50861500"
       },
       {
-        "title": "How to Make Real Pixel Art Games with AI",
-        "link": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-        "description": "<p>Article URL: <a href=\"https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai\">https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50849320\">https://news.ycombinator.com/item?id=50849320</a></p>\n<p>Points: 215</p>\n<p># Comments: 115</p>",
-        "pubDate": "Fri, 11 Dec 2026 06:19:26 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50849320"
+        "title": "TensorFlow Enters Maintenance Mode",
+        "link": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+        "description": "<p>Article URL: <a href=\"https://developers.googleblog.com/whats-new-in-tensorflow-222/\">https://developers.googleblog.com/whats-new-in-tensorflow-222/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50860741\">https://news.ycombinator.com/item?id=50860741</a></p>\n<p>Points: 110</p>\n<p># Comments: 26</p>",
+        "pubDate": "Fri, 11 Dec 2026 23:26:07 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50860741"
       },
       {
-        "title": "Is your son an open source AI hacker?",
-        "link": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-        "description": "<p><a href=\"https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbons-isyoursonacomputerhacker.html\" rel=\"nofollow\">https://gwern.net/doc/cs/security/2001-12-02-treginaldgibbon...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50848787\">https://news.ycombinator.com/item?id=50848787</a></p>\n<p>Points: 738</p>\n<p># Comments: 136</p>",
-        "pubDate": "Fri, 11 Dec 2026 05:00:21 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50848787"
+        "title": "Cosmopolitan v5.0",
+        "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+        "description": "<p>Article URL: <a href=\"https://github.com/jart/cosmopolitan/releases/tag/5.0.0\">https://github.com/jart/cosmopolitan/releases/tag/5.0.0</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50860580\">https://news.ycombinator.com/item?id=50860580</a></p>\n<p>Points: 270</p>\n<p># Comments: 63</p>",
+        "pubDate": "Fri, 11 Dec 2026 23:10:41 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50860580"
       },
       {
-        "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-        "link": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-        "description": "<p>Article URL: <a href=\"https://twitter.com/franzbruckhoff/status/2130839147124519241\">https://twitter.com/franzbruckhoff/status/2130839147124519241</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50847856\">https://news.ycombinator.com/item?id=50847856</a></p>\n<p>Points: 790</p>\n<p># Comments: 410</p>",
-        "pubDate": "Fri, 11 Dec 2026 02:39:54 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50847856"
+        "title": "Detecting unreported random number generation in scientific papers",
+        "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+        "description": "<p>Article URL: <a href=\"https://moreisdifferent.blog/p/detecting-random-number-generator\">https://moreisdifferent.blog/p/detecting-random-number-generator</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50859662\">https://news.ycombinator.com/item?id=50859662</a></p>\n<p>Points: 306</p>\n<p># Comments: 60</p>",
+        "pubDate": "Fri, 11 Dec 2026 21:40:53 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50859662"
       },
       {
-        "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-        "link": "https://twitter.com/echinaceous/status/2130878499208724658",
-        "description": "<p><a href=\"https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained\" rel=\"nofollow\">https://applescoop.org/story/anthropic-model-4-gaberil-secre...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50847550\">https://news.ycombinator.com/item?id=50847550</a></p>\n<p>Points: 358</p>\n<p># Comments: 204</p>",
-        "pubDate": "Fri, 11 Dec 2026 01:58:35 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50847550"
+        "title": "Portable Markdown – A PDF Alternative",
+        "link": "https://portablemarkdown.com",
+        "description": "<p>Article URL: <a href=\"https://portablemarkdown.com\">https://portablemarkdown.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50859578\">https://news.ycombinator.com/item?id=50859578</a></p>\n<p>Points: 387</p>\n<p># Comments: 161</p>",
+        "pubDate": "Fri, 11 Dec 2026 21:32:56 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50859578"
       },
       {
-        "title": "Pretraining data can play a large role in misalignment",
-        "link": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
-        "description": "<p>Article URL: <a href=\"https://alignment.anthropic.com/2026/pretraining-misalignment/\">https://alignment.anthropic.com/2026/pretraining-misalignment/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50847451\">https://news.ycombinator.com/item?id=50847451</a></p>\n<p>Points: 217</p>\n<p># Comments: 163</p>",
-        "pubDate": "Fri, 11 Dec 2026 01:42:06 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50847451"
+        "title": "A kind thing more people should do",
+        "link": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/",
+        "description": "<p>Article URL: <a href=\"https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/\">https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50859459\">https://news.ycombinator.com/item?id=50859459</a></p>\n<p>Points: 192</p>\n<p># Comments: 50</p>",
+        "pubDate": "Fri, 11 Dec 2026 21:23:24 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50859459"
       },
       {
-        "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
-        "link": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
-        "description": "<p>Article URL: <a href=\"https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html\">https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50846306\">https://news.ycombinator.com/item?id=50846306</a></p>\n<p>Points: 222</p>\n<p># Comments: 87</p>",
-        "pubDate": "Thu, 10 Dec 2026 23:32:35 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50846306"
+        "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+        "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+        "description": "<p>Article URL: <a href=\"https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence\">https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50859326\">https://news.ycombinator.com/item?id=50859326</a></p>\n<p>Points: 405</p>\n<p># Comments: 178</p>",
+        "pubDate": "Fri, 11 Dec 2026 21:12:51 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50859326"
       },
       {
-        "title": "Bring back netbooks please",
-        "link": "https://jetgirl.art/bring-back-netbooks-please/",
-        "description": "<p>Article URL: <a href=\"https://jetgirl.art/bring-back-netbooks-please/\">https://jetgirl.art/bring-back-netbooks-please/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50844197\">https://news.ycombinator.com/item?id=50844197</a></p>\n<p>Points: 506</p>\n<p># Comments: 480</p>",
-        "pubDate": "Thu, 10 Dec 2026 20:48:43 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50844197"
+        "title": "GPT-6.3 Astra",
+        "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+        "description": "<p><a href=\"https://x.com/ArtificialAnlys/status/2131467792155312418\" rel=\"nofollow\">https://x.com/ArtificialAnlys/status/2131467792155312418</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50857431\">https://news.ycombinator.com/item?id=50857431</a></p>\n<p>Points: 1415</p>\n<p># Comments: 777</p>",
+        "pubDate": "Fri, 11 Dec 2026 18:57:48 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50857431"
       },
       {
-        "title": "Visualizing code helps a lot",
-        "link": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-        "description": "<p>Article URL: <a href=\"https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot\">https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50843876\">https://news.ycombinator.com/item?id=50843876</a></p>\n<p>Points: 322</p>\n<p># Comments: 102</p>",
-        "pubDate": "Thu, 10 Dec 2026 20:24:57 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50843876"
+        "title": "Jank is being renamed to ClojureNative",
+        "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+        "description": "<p>Article URL: <a href=\"https://jank-lang.org/blog/2026-12-11-clojurenative/\">https://jank-lang.org/blog/2026-12-11-clojurenative/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50857365\">https://news.ycombinator.com/item?id=50857365</a></p>\n<p>Points: 372</p>\n<p># Comments: 67</p>",
+        "pubDate": "Fri, 11 Dec 2026 18:53:40 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50857365"
       },
       {
-        "title": "GitLab pushes a prompt injection to every instance",
-        "link": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-        "description": "<p>Article URL: <a href=\"https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/\">https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50843712\">https://news.ycombinator.com/item?id=50843712</a></p>\n<p>Points: 706</p>\n<p># Comments: 384</p>",
-        "pubDate": "Thu, 10 Dec 2026 20:13:06 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50843712"
+        "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+        "link": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+        "description": "<p><a href=\"https://x.com/0x0SojalSec/status/2131363096803586440\" rel=\"nofollow\">https://x.com/0x0SojalSec/status/2131363096803586440</a><p><a href=\"https://x.com/frenlick/status/2131201312100688370\" rel=\"nofollow\">https://x.com/frenlick/status/2131201312100688370</a><p><a href=\"https://cybernews.com/security/nightmare-eclipse-abdelhamid-naceri-microsoft-researcher/\" rel=\"nofollow\">https://cybernews.com/security/nightmare-eclipse-abdelhamid-...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50856761\">https://news.ycombinator.com/item?id=50856761</a></p>\n<p>Points: 571</p>\n<p># Comments: 341</p>",
+        "pubDate": "Fri, 11 Dec 2026 18:09:45 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50856761"
       },
       {
-        "title": "Attention really is all you need",
-        "link": "https://nickalexander.org/attention-really-is-all-you-need.html",
-        "description": "<p>Article URL: <a href=\"https://nickalexander.org/attention-really-is-all-you-need.html\">https://nickalexander.org/attention-really-is-all-you-need.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50843521\">https://news.ycombinator.com/item?id=50843521</a></p>\n<p>Points: 704</p>\n<p># Comments: 232</p>",
-        "pubDate": "Thu, 10 Dec 2026 20:01:47 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50843521"
+        "title": "Crush v1.0",
+        "link": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+        "description": "<p><a href=\"https://github.com/charmbracelet/crush\" rel=\"nofollow\">https://github.com/charmbracelet/crush</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50856699\">https://news.ycombinator.com/item?id=50856699</a></p>\n<p>Points: 226</p>\n<p># Comments: 134</p>",
+        "pubDate": "Fri, 11 Dec 2026 18:05:42 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50856699"
       },
       {
-        "title": "Grafana introduces open-weight models for Observability",
-        "link": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
-        "description": "<p>Article URL: <a href=\"https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/\">https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50843120\">https://news.ycombinator.com/item?id=50843120</a></p>\n<p>Points: 326</p>\n<p># Comments: 27</p>",
-        "pubDate": "Thu, 10 Dec 2026 19:37:37 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50843120"
+        "title": "Lean is cool, but have you heard of Dafny?",
+        "link": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+        "description": "<p>Article URL: <a href=\"https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny\">https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50856392\">https://news.ycombinator.com/item?id=50856392</a></p>\n<p>Points: 211</p>\n<p># Comments: 61</p>",
+        "pubDate": "Fri, 11 Dec 2026 17:42:32 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50856392"
       },
       {
-        "title": "Evangelion UI",
-        "link": "https://www.ff.bio/ui/evangelion",
-        "description": "<p>Article URL: <a href=\"https://www.ff.bio/ui/evangelion\">https://www.ff.bio/ui/evangelion</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50842081\">https://news.ycombinator.com/item?id=50842081</a></p>\n<p>Points: 903</p>\n<p># Comments: 156</p>",
-        "pubDate": "Thu, 10 Dec 2026 18:28:53 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50842081"
+        "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+        "link": "https://arxiv.org/abs/2509.24372",
+        "description": "<p>Article URL: <a href=\"https://arxiv.org/abs/2509.24372\">https://arxiv.org/abs/2509.24372</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50855968\">https://news.ycombinator.com/item?id=50855968</a></p>\n<p>Points: 205</p>\n<p># Comments: 39</p>",
+        "pubDate": "Fri, 11 Dec 2026 17:12:56 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50855968"
       },
       {
-        "title": "IPLisp: A Lisp 1.5 written in IPL-V",
-        "link": "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp",
-        "description": "<p>Article URL: <a href=\"https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp\">https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50841857\">https://news.ycombinator.com/item?id=50841857</a></p>\n<p>Points: 9</p>\n<p># Comments: 2</p>",
-        "pubDate": "Thu, 10 Dec 2026 18:15:05 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50841857"
+        "title": "Ask HN: Technical books for learning AI?",
+        "link": "https://news.ycombinator.com/item?id=50854831",
+        "description": "<p>Basically the title. I am just curious and wanted to see if anyone has any recommendations for books to learn about AI. A book (or paper) that goes into the nitty gritty mathematical details would be perfect!</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50854831\">https://news.ycombinator.com/item?id=50854831</a></p>\n<p>Points: 216</p>\n<p># Comments: 102</p>",
+        "pubDate": "Fri, 11 Dec 2026 15:57:15 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50854831"
       }
     ],
     "https://simonwillison.net/atom/everything/": []
   },
-  "lastUpdated": "2026-12-11T14:49:07.873Z",
+  "lastUpdated": "2026-12-12T09:21:11.764Z",
   "stats": {
     "feeds": 2,
     "articles": 20
