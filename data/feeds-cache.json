@@ -5,162 +5,162 @@
       "title": "Hacker News Front Page",
       "url": "https://hnrss.org/frontpage",
       "group": "科技",
-      "lastFetched": "2026-12-13T21:17:11.979Z"
+      "lastFetched": "2026-12-14T13:47:00.215Z"
     },
     {
       "id": "feed_2",
       "title": "Simon Willison's Blog",
       "url": "https://simonwillison.net/atom/everything/",
       "group": "科技",
-      "lastFetched": "2026-12-13T21:17:20.076Z"
+      "lastFetched": "2026-12-14T13:47:11.461Z"
     }
   ],
   "articles": {
     "https://hnrss.org/frontpage": [
       {
+        "title": "DeepSeek-v4.1-Flash-1214",
+        "link": "https://api-docs.deepseek.com/zh-cn/updates/",
+        "description": "<p>Article URL: <a href=\"https://api-docs.deepseek.com/zh-cn/updates/\">https://api-docs.deepseek.com/zh-cn/updates/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50889013\">https://news.ycombinator.com/item?id=50889013</a></p>\n<p>Points: 295</p>\n<p># Comments: 118</p>",
+        "pubDate": "Mon, 14 Dec 2026 12:40:17 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50889013"
+      },
+      {
+        "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
+        "link": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+        "description": "<p>Article URL: <a href=\"https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/\">https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50888828\">https://news.ycombinator.com/item?id=50888828</a></p>\n<p>Points: 12</p>\n<p># Comments: 11</p>",
+        "pubDate": "Mon, 14 Dec 2026 12:20:10 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50888828"
+      },
+      {
+        "title": "Show HN: Clackety – Mechanical keyboard sounds for the web",
+        "link": "https://clackety.hunvreus.workers.dev/",
+        "description": "<p>I used this in <a href=\"https://classy.md\" rel=\"nofollow\">https://classy.md</a> initially and thought I'd reuse it in other places.<p>Kind of silly, but it helps me get in the zone when I'm writing.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50888820\">https://news.ycombinator.com/item?id=50888820</a></p>\n<p>Points: 16</p>\n<p># Comments: 6</p>",
+        "pubDate": "Mon, 14 Dec 2026 12:19:32 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50888820"
+      },
+      {
+        "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+        "link": "https://tadhglewis.dev/github-sponsors-not-paid/",
+        "description": "<p>Article URL: <a href=\"https://tadhglewis.dev/github-sponsors-not-paid/\">https://tadhglewis.dev/github-sponsors-not-paid/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50888574\">https://news.ycombinator.com/item?id=50888574</a></p>\n<p>Points: 503</p>\n<p># Comments: 60</p>",
+        "pubDate": "Mon, 14 Dec 2026 11:52:31 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50888574"
+      },
+      {
+        "title": "Advent of NT4",
+        "link": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+        "description": "<p>Article URL: <a href=\"https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html\">https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50888384\">https://news.ycombinator.com/item?id=50888384</a></p>\n<p>Points: 49</p>\n<p># Comments: 10</p>",
+        "pubDate": "Mon, 14 Dec 2026 11:23:15 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50888384"
+      },
+      {
+        "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+        "link": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+        "description": "<p>Article URL: <a href=\"https://github.com/google-antigravity/antigravity-cli/issues/1641\">https://github.com/google-antigravity/antigravity-cli/issues/1641</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50888073\">https://news.ycombinator.com/item?id=50888073</a></p>\n<p>Points: 140</p>\n<p># Comments: 71</p>",
+        "pubDate": "Mon, 14 Dec 2026 10:40:24 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50888073"
+      },
+      {
+        "title": "TortillaGit: TortoiseGit for Everyone!",
+        "link": "https://tortillagit.org",
+        "description": "<p>Article URL: <a href=\"https://tortillagit.org\">https://tortillagit.org</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50885546\">https://news.ycombinator.com/item?id=50885546</a></p>\n<p>Points: 58</p>\n<p># Comments: 71</p>",
+        "pubDate": "Mon, 14 Dec 2026 05:10:43 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50885546"
+      },
+      {
+        "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+        "link": "https://colo.to/vtv.html",
+        "description": "<p>Article URL: <a href=\"https://colo.to/vtv.html\">https://colo.to/vtv.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50883499\">https://news.ycombinator.com/item?id=50883499</a></p>\n<p>Points: 100</p>\n<p># Comments: 14</p>",
+        "pubDate": "Mon, 14 Dec 2026 00:45:48 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50883499"
+      },
+      {
+        "title": "Be sure to clean up your SPF records when moving hosts",
+        "link": "https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/",
+        "description": "<p>Article URL: <a href=\"https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/\">https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50883376\">https://news.ycombinator.com/item?id=50883376</a></p>\n<p>Points: 125</p>\n<p># Comments: 36</p>",
+        "pubDate": "Mon, 14 Dec 2026 00:33:06 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50883376"
+      },
+      {
+        "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+        "link": "https://vurt.org/articles/leaving-canonical/",
+        "description": "<p>Article URL: <a href=\"https://vurt.org/articles/leaving-canonical/\">https://vurt.org/articles/leaving-canonical/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50882876\">https://news.ycombinator.com/item?id=50882876</a></p>\n<p>Points: 529</p>\n<p># Comments: 136</p>",
+        "pubDate": "Sun, 13 Dec 2026 23:31:19 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50882876"
+      },
+      {
         "title": "Native macOS on OnePlus Pad 2 Pro",
         "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
-        "description": "<p>Article URL: <a href=\"https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md\">https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50881180\">https://news.ycombinator.com/item?id=50881180</a></p>\n<p>Points: 7</p>\n<p># Comments: 0</p>",
+        "description": "<p>Article URL: <a href=\"https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md\">https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50881180\">https://news.ycombinator.com/item?id=50881180</a></p>\n<p>Points: 206</p>\n<p># Comments: 93</p>",
         "pubDate": "Sun, 13 Dec 2026 21:00:41 +0000",
         "guid": "https://news.ycombinator.com/item?id=50881180"
       },
       {
-        "title": "Bild AI (YC W25) Is a Founding Product Engineer",
-        "link": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
-        "description": "<p>Article URL: <a href=\"https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036\">https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50881178\">https://news.ycombinator.com/item?id=50881178</a></p>\n<p>Points: 0</p>\n<p># Comments: 0</p>",
-        "pubDate": "Sun, 13 Dec 2026 21:00:31 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50881178"
-      },
-      {
-        "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
-        "link": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
-        "description": "<p>Article URL: <a href=\"https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/\">https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50880582\">https://news.ycombinator.com/item?id=50880582</a></p>\n<p>Points: 5</p>\n<p># Comments: 2</p>",
-        "pubDate": "Sun, 13 Dec 2026 20:14:45 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50880582"
-      },
-      {
         "title": "Ask HN: What are you working on? (December 2026)",
         "link": "https://news.ycombinator.com/item?id=50880426",
-        "description": "<p>What are you working on? What have you been curious about lately?</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50880426\">https://news.ycombinator.com/item?id=50880426</a></p>\n<p>Points: 49</p>\n<p># Comments: 132</p>",
+        "description": "<p>What are you working on? What have you been curious about lately?</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50880426\">https://news.ycombinator.com/item?id=50880426</a></p>\n<p>Points: 330</p>\n<p># Comments: 1079</p>",
         "pubDate": "Sun, 13 Dec 2026 19:58:37 +0000",
         "guid": "https://news.ycombinator.com/item?id=50880426"
       },
       {
-        "title": "Global Azure Outage",
-        "link": "https://azure.status.microsoft/en-us/status",
-        "description": "<p>Article URL: <a href=\"https://azure.status.microsoft/en-us/status\">https://azure.status.microsoft/en-us/status</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50880412\">https://news.ycombinator.com/item?id=50880412</a></p>\n<p>Points: 38</p>\n<p># Comments: 5</p>",
-        "pubDate": "Sun, 13 Dec 2026 19:57:19 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50880412"
-      },
-      {
         "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
         "link": "https://gravitylinux.org/blog/m4-release/",
-        "description": "<p>Article URL: <a href=\"https://gravitylinux.org/blog/m4-release/\">https://gravitylinux.org/blog/m4-release/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50880229\">https://news.ycombinator.com/item?id=50880229</a></p>\n<p>Points: 105</p>\n<p># Comments: 32</p>",
+        "description": "<p>Article URL: <a href=\"https://gravitylinux.org/blog/m4-release/\">https://gravitylinux.org/blog/m4-release/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50880229\">https://news.ycombinator.com/item?id=50880229</a></p>\n<p>Points: 614</p>\n<p># Comments: 295</p>",
         "pubDate": "Sun, 13 Dec 2026 19:39:58 +0000",
         "guid": "https://news.ycombinator.com/item?id=50880229"
       },
       {
-        "title": "AI is writing the equivalent of the public internet every 15 days",
-        "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-        "description": "<p>Article URL: <a href=\"https://www.sid.ai/research/llm-output-vs-human-text\">https://www.sid.ai/research/llm-output-vs-human-text</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50879862\">https://news.ycombinator.com/item?id=50879862</a></p>\n<p>Points: 173</p>\n<p># Comments: 151</p>",
-        "pubDate": "Sun, 13 Dec 2026 19:06:06 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50879862"
-      },
-      {
         "title": "Google Fi adds Verizon as a second 5G network",
         "link": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
-        "description": "<p><a href=\"https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_network_is_verizon/\" rel=\"nofollow\">https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n...</a><p><a href=\"https://arstechnica.com/google/2026/11/google-fi-adds-support-for-a-second-5g-network-wont-say-which-one/\" rel=\"nofollow\">https://arstechnica.com/google/2026/11/google-fi-adds-suppor...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50879762\">https://news.ycombinator.com/item?id=50879762</a></p>\n<p>Points: 84</p>\n<p># Comments: 55</p>",
+        "description": "<p><a href=\"https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_network_is_verizon/\" rel=\"nofollow\">https://www.reddit.com/r/GoogleFi/comments/1xt0uqi/fis_new_n...</a><p><a href=\"https://arstechnica.com/google/2026/11/google-fi-adds-support-for-a-second-5g-network-wont-say-which-one/\" rel=\"nofollow\">https://arstechnica.com/google/2026/11/google-fi-adds-suppor...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50879762\">https://news.ycombinator.com/item?id=50879762</a></p>\n<p>Points: 258</p>\n<p># Comments: 181</p>",
         "pubDate": "Sun, 13 Dec 2026 18:56:23 +0000",
         "guid": "https://news.ycombinator.com/item?id=50879762"
       },
       {
-        "title": "Consider the Lobster (2004) [pdf]",
-        "link": "https://www.columbia.edu/~col8/lobsterarticle.pdf",
-        "description": "<p>Article URL: <a href=\"https://www.columbia.edu/~col8/lobsterarticle.pdf\">https://www.columbia.edu/~col8/lobsterarticle.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50879699\">https://news.ycombinator.com/item?id=50879699</a></p>\n<p>Points: 54</p>\n<p># Comments: 12</p>",
-        "pubDate": "Sun, 13 Dec 2026 18:50:14 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50879699"
-      },
-      {
-        "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-        "link": "https://www.air.security/blog-posts/ai-hulud",
-        "description": "<p>Article URL: <a href=\"https://www.air.security/blog-posts/ai-hulud\">https://www.air.security/blog-posts/ai-hulud</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50879674\">https://news.ycombinator.com/item?id=50879674</a></p>\n<p>Points: 70</p>\n<p># Comments: 31</p>",
-        "pubDate": "Sun, 13 Dec 2026 18:47:49 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50879674"
-      },
-      {
-        "title": "A Language for Nobody",
-        "link": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
-        "description": "<p>Article URL: <a href=\"https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/\">https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50878383\">https://news.ycombinator.com/item?id=50878383</a></p>\n<p>Points: 33</p>\n<p># Comments: 11</p>",
-        "pubDate": "Sun, 13 Dec 2026 16:38:05 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50878383"
-      },
-      {
-        "title": "Rust Needs to Decentralize",
-        "link": "https://jyn.dev/rust-needs-to-decentralize/",
-        "description": "<p>Article URL: <a href=\"https://jyn.dev/rust-needs-to-decentralize/\">https://jyn.dev/rust-needs-to-decentralize/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50877748\">https://news.ycombinator.com/item?id=50877748</a></p>\n<p>Points: 97</p>\n<p># Comments: 52</p>",
-        "pubDate": "Sun, 13 Dec 2026 15:46:35 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50877748"
-      },
-      {
         "title": "First steps on a new server",
         "link": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-        "description": "<p>Article URL: <a href=\"https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/\">https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50876802\">https://news.ycombinator.com/item?id=50876802</a></p>\n<p>Points: 287</p>\n<p># Comments: 145</p>",
+        "description": "<p>Article URL: <a href=\"https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/\">https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50876802\">https://news.ycombinator.com/item?id=50876802</a></p>\n<p>Points: 576</p>\n<p># Comments: 273</p>",
         "pubDate": "Sun, 13 Dec 2026 14:28:14 +0000",
         "guid": "https://news.ycombinator.com/item?id=50876802"
       },
       {
-        "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-        "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-        "description": "<p>Article URL: <a href=\"https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md\">https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50876782\">https://news.ycombinator.com/item?id=50876782</a></p>\n<p>Points: 195</p>\n<p># Comments: 33</p>",
-        "pubDate": "Sun, 13 Dec 2026 14:26:20 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50876782"
-      },
-      {
         "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
         "link": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-        "description": "<p>Article URL: <a href=\"https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/\">https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50876644\">https://news.ycombinator.com/item?id=50876644</a></p>\n<p>Points: 247</p>\n<p># Comments: 122</p>",
+        "description": "<p>Article URL: <a href=\"https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/\">https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50876644\">https://news.ycombinator.com/item?id=50876644</a></p>\n<p>Points: 396</p>\n<p># Comments: 156</p>",
         "pubDate": "Sun, 13 Dec 2026 14:14:38 +0000",
         "guid": "https://news.ycombinator.com/item?id=50876644"
       },
       {
-        "title": "Ask HN: Best Podcasts of 2026?",
+        "title": "Ask HN: Best podcasts of 2026?",
         "link": "https://news.ycombinator.com/item?id=50876124",
-        "description": "<p>For me:\n- TBPN\n- World War II with Tom Hanks\n- Bear Hunt\n- Prof G Markets\n- Philosphize This!\n- Stratechery\n- Sean Carroll’s Mindscape\n- Cheeky Pint</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50876124\">https://news.ycombinator.com/item?id=50876124</a></p>\n<p>Points: 101</p>\n<p># Comments: 159</p>",
+        "description": "<p>For me: - TBPN - World War II with Tom Hanks - Bear Hunt - Prof G Markets - Philosphize This! - Stratechery - Sean Carroll’s Mindscape - Cheeky Pint</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50876124\">https://news.ycombinator.com/item?id=50876124</a></p>\n<p>Points: 403</p>\n<p># Comments: 460</p>",
         "pubDate": "Sun, 13 Dec 2026 13:22:22 +0000",
         "guid": "https://news.ycombinator.com/item?id=50876124"
       },
       {
-        "title": "Apple's password reset is offline with error 503",
-        "link": "https://iforgot.apple.com/",
-        "description": "<p>Article URL: <a href=\"https://iforgot.apple.com/\">https://iforgot.apple.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50875702\">https://news.ycombinator.com/item?id=50875702</a></p>\n<p>Points: 345</p>\n<p># Comments: 194</p>",
-        "pubDate": "Sun, 13 Dec 2026 12:37:27 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50875702"
+        "title": "A guide through civil court for people who show up alone",
+        "link": "https://free.law/justice-initiatives/litigant-portal/",
+        "description": "<p>Article URL: <a href=\"https://free.law/justice-initiatives/litigant-portal/\">https://free.law/justice-initiatives/litigant-portal/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50872748\">https://news.ycombinator.com/item?id=50872748</a></p>\n<p>Points: 198</p>\n<p># Comments: 59</p>",
+        "pubDate": "Sun, 13 Dec 2026 04:08:35 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50872748"
       },
       {
-        "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-        "link": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-        "description": "<p>Article URL: <a href=\"https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat\">https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50875205\">https://news.ycombinator.com/item?id=50875205</a></p>\n<p>Points: 210</p>\n<p># Comments: 100</p>",
-        "pubDate": "Sun, 13 Dec 2026 11:30:43 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50875205"
+        "title": "Opus and Sonnet keep breaking written rules in skills",
+        "link": "https://ajaychavda.com/blog/turn-off-superpowers-frontier-models",
+        "description": "<p>Article URL: <a href=\"https://ajaychavda.com/blog/turn-off-superpowers-frontier-models\">https://ajaychavda.com/blog/turn-off-superpowers-frontier-models</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50872677\">https://news.ycombinator.com/item?id=50872677</a></p>\n<p>Points: 250</p>\n<p># Comments: 183</p>",
+        "pubDate": "Sun, 13 Dec 2026 03:53:26 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50872677"
       },
       {
-        "title": "Disappearing White Christmas",
-        "link": "https://www.adriankrebs.ch/blog/white-christmas/",
-        "description": "<p>Article URL: <a href=\"https://www.adriankrebs.ch/blog/white-christmas/\">https://www.adriankrebs.ch/blog/white-christmas/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50874752\">https://news.ycombinator.com/item?id=50874752</a></p>\n<p>Points: 335</p>\n<p># Comments: 179</p>",
-        "pubDate": "Sun, 13 Dec 2026 10:33:27 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50874752"
-      },
-      {
-        "title": "Memory safe C and C++, checked at compile time",
-        "link": "https://safe-c-project.github.io/",
-        "description": "<p>Article URL: <a href=\"https://safe-c-project.github.io/\">https://safe-c-project.github.io/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50873078\">https://news.ycombinator.com/item?id=50873078</a></p>\n<p>Points: 321</p>\n<p># Comments: 224</p>",
-        "pubDate": "Sun, 13 Dec 2026 05:21:47 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50873078"
+        "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+        "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+        "description": "<p>Article URL: <a href=\"https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/\">https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50869724\">https://news.ycombinator.com/item?id=50869724</a></p>\n<p>Points: 657</p>\n<p># Comments: 215</p>",
+        "pubDate": "Sat, 12 Dec 2026 21:18:38 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50869724"
       }
     ],
     "https://simonwillison.net/atom/everything/": []
   },
-  "lastUpdated": "2026-12-13T21:17:20.076Z",
+  "lastUpdated": "2026-12-14T13:47:11.461Z",
   "stats": {
     "feeds": 2,
     "articles": 20
