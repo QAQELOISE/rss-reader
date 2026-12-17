@@ -5,162 +5,162 @@
       "title": "Hacker News Front Page",
       "url": "https://hnrss.org/frontpage",
       "group": "科技",
-      "lastFetched": "2026-12-17T12:48:50.435Z"
+      "lastFetched": "2026-12-17T21:57:23.436Z"
     },
     {
       "id": "feed_2",
       "title": "Simon Willison's Blog",
       "url": "https://simonwillison.net/atom/everything/",
       "group": "科技",
-      "lastFetched": "2026-12-17T12:48:58.996Z"
+      "lastFetched": "2026-12-17T21:57:30.162Z"
     }
   ],
   "articles": {
     "https://hnrss.org/frontpage": [
       {
-        "title": "Do you notice any change in the quality of software around you?",
-        "link": "https://news.ycombinator.com/item?id=50934336",
-        "description": "<p>With such growth of AI tooling which, according to Jevons paradox advocates, shall increase the demand for the software and start resolve longstanding issues with average quality of software around us, do you notice any substantial improvement in 2026?<p>Like your banking, insurance company, government portals, software inside your car, enterprise software, etc. becomes substantially better and “pain free” to use?</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50934336\">https://news.ycombinator.com/item?id=50934336</a></p>\n<p>Points: 8</p>\n<p># Comments: 8</p>",
-        "pubDate": "Thu, 17 Dec 2026 11:44:23 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50934336"
+        "title": "AI companies said the quiet part out loud",
+        "link": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+        "description": "<p>Article URL: <a href=\"https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud\">https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50943084\">https://news.ycombinator.com/item?id=50943084</a></p>\n<p>Points: 18</p>\n<p># Comments: 1</p>",
+        "pubDate": "Thu, 17 Dec 2026 21:33:07 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50943084"
       },
       {
-        "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
-        "link": "https://news.ycombinator.com/item?id=50933620",
-        "description": "<p>It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I'm wondering if nation states or regular cybercriminals will use the break to see how much they can get away with.<p>Anyone else nervous for the period? I'm dreading the inevitable page during Christmas lunch but also quietly nervous that the usual \"see you in the new year\" might be optimistic this time</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50933620\">https://news.ycombinator.com/item?id=50933620</a></p>\n<p>Points: 82</p>\n<p># Comments: 103</p>",
-        "pubDate": "Thu, 17 Dec 2026 10:19:50 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50933620"
+        "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+        "link": "https://www.workatastartup.com/jobs/131519",
+        "description": "<p>Article URL: <a href=\"https://www.workatastartup.com/jobs/131519\">https://www.workatastartup.com/jobs/131519</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50942629\">https://news.ycombinator.com/item?id=50942629</a></p>\n<p>Points: 0</p>\n<p># Comments: 0</p>",
+        "pubDate": "Thu, 17 Dec 2026 21:00:10 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50942629"
       },
       {
-        "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+        "title": "9.6 CVE in RedHat's Keycloak actively being exploited",
+        "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+        "description": "<p>Article URL: <a href=\"https://nvd.nist.gov/vuln/detail/cve-2026-127227\">https://nvd.nist.gov/vuln/detail/cve-2026-127227</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50942394\">https://news.ycombinator.com/item?id=50942394</a></p>\n<p>Points: 88</p>\n<p># Comments: 16</p>",
+        "pubDate": "Thu, 17 Dec 2026 20:44:55 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50942394"
+      },
+      {
+        "title": "Magnolia, a free post-quantum CA operated in Europe",
+        "link": "https://blog.magnolia-ca.eu/hello/",
+        "description": "<p>Article URL: <a href=\"https://blog.magnolia-ca.eu/hello/\">https://blog.magnolia-ca.eu/hello/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50942178\">https://news.ycombinator.com/item?id=50942178</a></p>\n<p>Points: 22</p>\n<p># Comments: 3</p>",
+        "pubDate": "Thu, 17 Dec 2026 20:30:57 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50942178"
+      },
+      {
+        "title": "Mojo v1.3.0",
+        "link": "https://mojolang.org/releases/v1.3.0/",
+        "description": "<p>Article URL: <a href=\"https://mojolang.org/releases/v1.3.0/\">https://mojolang.org/releases/v1.3.0/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50940786\">https://news.ycombinator.com/item?id=50940786</a></p>\n<p>Points: 62</p>\n<p># Comments: 19</p>",
+        "pubDate": "Thu, 17 Dec 2026 19:02:31 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50940786"
+      },
+      {
+        "title": "Mistral 5 Nano and Flash",
+        "link": "https://mistral.ai/news/mistral-5/",
+        "description": "<p>Article URL: <a href=\"https://mistral.ai/news/mistral-5/\">https://mistral.ai/news/mistral-5/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50940325\">https://news.ycombinator.com/item?id=50940325</a></p>\n<p>Points: 583</p>\n<p># Comments: 187</p>",
+        "pubDate": "Thu, 17 Dec 2026 18:33:57 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50940325"
+      },
+      {
+        "title": "1Password autofill leaked name, email and partial card numbers",
+        "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+        "description": "<p>Article URL: <a href=\"https://www.terra.security/blog/1leak-1password-autofill-leak\">https://www.terra.security/blog/1leak-1password-autofill-leak</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50939439\">https://news.ycombinator.com/item?id=50939439</a></p>\n<p>Points: 187</p>\n<p># Comments: 94</p>",
+        "pubDate": "Thu, 17 Dec 2026 17:43:42 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50939439"
+      },
+      {
+        "title": "Go 1.28 Release Candidate is released",
+        "link": "https://go.dev/doc/go1.28",
+        "description": "<p>Article URL: <a href=\"https://go.dev/doc/go1.28\">https://go.dev/doc/go1.28</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50938897\">https://news.ycombinator.com/item?id=50938897</a></p>\n<p>Points: 127</p>\n<p># Comments: 56</p>",
+        "pubDate": "Thu, 17 Dec 2026 17:08:18 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50938897"
+      },
+      {
+        "title": "Claude Conjectures",
+        "link": "https://www.anthropic.com/conjectures",
+        "description": "<p>Article URL: <a href=\"https://www.anthropic.com/conjectures\">https://www.anthropic.com/conjectures</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50938868\">https://news.ycombinator.com/item?id=50938868</a></p>\n<p>Points: 379</p>\n<p># Comments: 213</p>",
+        "pubDate": "Thu, 17 Dec 2026 17:05:34 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50938868"
+      },
+      {
+        "title": "WebKit Features for Safari 27.3",
+        "link": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/",
+        "description": "<p>Article URL: <a href=\"https://webkit.org/blog/18661/webkit-features-for-safari-27-3/\">https://webkit.org/blog/18661/webkit-features-for-safari-27-3/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50938459\">https://news.ycombinator.com/item?id=50938459</a></p>\n<p>Points: 75</p>\n<p># Comments: 51</p>",
+        "pubDate": "Thu, 17 Dec 2026 16:40:27 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50938459"
+      },
+      {
+        "title": "USB Lidar",
+        "link": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
+        "description": "<p>Article URL: <a href=\"https://github.com/RemiFM/USB-LiDAR-VL53L9\">https://github.com/RemiFM/USB-LiDAR-VL53L9</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50937027\">https://news.ycombinator.com/item?id=50937027</a></p>\n<p>Points: 154</p>\n<p># Comments: 46</p>",
+        "pubDate": "Thu, 17 Dec 2026 15:17:25 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50937027"
+      },
+      {
+        "title": "Goodbye Electron: Native desktop and web on Rune",
+        "link": "https://opencode.ai/changelog/v2.6.0",
+        "description": "<p>Article URL: <a href=\"https://opencode.ai/changelog/v2.6.0\">https://opencode.ai/changelog/v2.6.0</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50936753\">https://news.ycombinator.com/item?id=50936753</a></p>\n<p>Points: 713</p>\n<p># Comments: 396</p>",
+        "pubDate": "Thu, 17 Dec 2026 15:01:06 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50936753"
+      },
+      {
+        "title": "Show HN: 99% compatible MIT-licensed cleanroom implementation of Apple IIe ROM",
+        "link": "https://openii.gs/",
+        "description": "<p>This is something that only 3 or 4 companies did before, because the 8-bit Apple II ROM is expected to handle entry at over 250 addresses, many of which aren't documented or even intended to be used as ROM entry points. The general estimation is that you'd need about a million 1984 dollars, a dozen humans, and two years to get a highly compatible clone. Licensing BASIC from Microsoft (as VTech/Laser did) gave you a leg up on the effort. Fortunately Microsoft 6502 BASIC is MIT-licensed as of 2025, so this effort certainly benefits from it.<p>Anyway, this was about one week of work, with two properly siloed Claude instances (Implementor and Lab), using a couple resets. The (intentionally Clauddish) website allows you to trace the provenance of ROM bytes, and even explains how \"convergence\" (the same byte at the same position in both ROMs) emerges when you pin routines at addresses and specify timings as part of your lab measurements. The result is currently 99.7% compatible (measured by booting nearly 2000 disks in 10 minutes and comparing screenshots at a few intervals), exceeding other Apple II family members and clones by a few percentage points.<p>The Lab accepts JSON \"tickets\" (requests for lab measurements) from the Implementor (which is on a different machine and is not permitted to see a single byte of the \"reference\" ROM, only a curated list of public documentation) and replies with the measured behavior, including any timing information requested. The Implementor then writes any necessary code or fixes and runs through its build process which includes \"packing\" all the routines and entry points into the ROM space.<p>Because of this, you're free to publicly share your neat Apple IIe tweaked ROM (take our 'netboot' branch, for example), sell your clone on Aliexpress (kidding, but I'd buy one), or just enjoy the knowledge that emulating the IIe does not require piracy to get the ROM image. One of our goals is also to be a complete-enough specification for any LLM to generate a whole new compatible ROM in a reasonable amount of time, ideally a day or less.<p>Github issues and PRs are always welcome.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50936289\">https://news.ycombinator.com/item?id=50936289</a></p>\n<p>Points: 21</p>\n<p># Comments: 5</p>",
+        "pubDate": "Thu, 17 Dec 2026 14:31:16 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50936289"
+      },
+      {
+        "title": "Bill C-22's passage is a generational mistake",
+        "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+        "description": "<p>See also <a href=\"https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-security-how-bill-c-22-creates-the-data-target-the-governments-own-threat-assessment-warns-about/\" rel=\"nofollow\">https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s...</a><p>Related ongoing threads:<p><i>Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</i> - <a href=\"https://news.ycombinator.com/item?id=50927980\">https://news.ycombinator.com/item?id=50927980</a><p><i>Windscribe Is Leaving Canada</i> - <a href=\"https://news.ycombinator.com/item?id=50926931\">https://news.ycombinator.com/item?id=50926931</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50936183\">https://news.ycombinator.com/item?id=50936183</a></p>\n<p>Points: 1073</p>\n<p># Comments: 290</p>",
+        "pubDate": "Thu, 17 Dec 2026 14:24:52 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50936183"
+      },
+      {
+        "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+        "link": "https://news.ycombinator.com/item?id=50936177",
+        "description": "<p>Hey,<p>Long time lurker here.<p>I simply don't know where to ask for advice.\nMy company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't work. Already filed a BBB complaint but they give me copy paste answers to use the recovery tool.<p>I cannot access multiple accounts that I accessed through oauth (foolish, I know, but I never expected a ban), can't cancel some very expensive subscription and can't receive any bills per mail.<p>This account was subscribed to Gemini (google one or whatever they call it).<p>Words can't describe in how difficult of a spot I'm now in. There are multiple accounts I can't reach, with subscriptions that keep charging me, etc.<p>Does anyone have any advice? I'm honestly baffled that this is even possible and that this is still happening even after the recent high profile case on X<p>Is google taking any measures to prevent this from happening to people? Why is it linked to Gemini accounts?<p>Edit: before you ask me why I used a standart account for business; I was broke when I started this. I have workspace accounts for everything else now, but kept this out of handyness</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50936177\">https://news.ycombinator.com/item?id=50936177</a></p>\n<p>Points: 552</p>\n<p># Comments: 217</p>",
+        "pubDate": "Thu, 17 Dec 2026 14:24:41 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50936177"
+      },
+      {
+        "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
+        "link": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
+        "description": "<p>Article URL: <a href=\"https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp\">https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50936130\">https://news.ycombinator.com/item?id=50936130</a></p>\n<p>Points: 204</p>\n<p># Comments: 76</p>",
+        "pubDate": "Thu, 17 Dec 2026 14:22:02 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50936130"
+      },
+      {
+        "title": "BX3D Engine for NES",
+        "link": "https://www.bxfoundry.com/bx3d/",
+        "description": "<p><a href=\"https://x.com/benjedwards/status/2133306912720486587\" rel=\"nofollow\">https://x.com/benjedwards/status/2133306912720486587</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50935913\">https://news.ycombinator.com/item?id=50935913</a></p>\n<p>Points: 47</p>\n<p># Comments: 3</p>",
+        "pubDate": "Thu, 17 Dec 2026 14:05:39 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50935913"
+      },
+      {
+        "title": "UK House of Lords to be replaced with elected Senate",
+        "link": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+        "description": "<p>Article URL: <a href=\"https://www.bbc.co.uk/news/live/c6n4e8gd77yrt\">https://www.bbc.co.uk/news/live/c6n4e8gd77yrt</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50934614\">https://news.ycombinator.com/item?id=50934614</a></p>\n<p>Points: 143</p>\n<p># Comments: 124</p>",
+        "pubDate": "Thu, 17 Dec 2026 12:12:01 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50934614"
+      },
+      {
+        "title": "Sergey Brin's remaking of Google",
+        "link": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0",
+        "description": "<p><a href=\"https://archive.ph/2jPQK\" rel=\"nofollow\">https://archive.ph/2jPQK</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50933214\">https://news.ycombinator.com/item?id=50933214</a></p>\n<p>Points: 90</p>\n<p># Comments: 41</p>",
+        "pubDate": "Thu, 17 Dec 2026 09:30:01 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50933214"
+      },
+      {
+        "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
         "link": "https://news.ycombinator.com/item?id=50933107",
-        "description": "<p>My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\"<p>it flagged due to \"Frontier AI\" and sent me to opus5</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50933107\">https://news.ycombinator.com/item?id=50933107</a></p>\n<p>Points: 214</p>\n<p># Comments: 95</p>",
+        "description": "<p>My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\"<p>it flagged due to \"Frontier AI\" and sent me to opus5</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50933107\">https://news.ycombinator.com/item?id=50933107</a></p>\n<p>Points: 654</p>\n<p># Comments: 308</p>",
         "pubDate": "Thu, 17 Dec 2026 09:18:12 +0000",
         "guid": "https://news.ycombinator.com/item?id=50933107"
-      },
-      {
-        "title": "Our buildings have grown uglier",
-        "link": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
-        "description": "<p>Article URL: <a href=\"https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture\">https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50932572\">https://news.ycombinator.com/item?id=50932572</a></p>\n<p>Points: 84</p>\n<p># Comments: 93</p>",
-        "pubDate": "Thu, 17 Dec 2026 08:09:41 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50932572"
-      },
-      {
-        "title": "A woman buried in France 23k years ago carried Siberian DNA",
-        "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
-        "description": "<p>Article URL: <a href=\"https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635\">https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50929378\">https://news.ycombinator.com/item?id=50929378</a></p>\n<p>Points: 98</p>\n<p># Comments: 36</p>",
-        "pubDate": "Thu, 17 Dec 2026 01:49:38 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50929378"
-      },
-      {
-        "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
-        "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
-        "description": "<p>Article URL: <a href=\"https://www.pgbouncer.org/changelog.html#pgbouncer-126x\">https://www.pgbouncer.org/changelog.html#pgbouncer-126x</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50928992\">https://news.ycombinator.com/item?id=50928992</a></p>\n<p>Points: 221</p>\n<p># Comments: 57</p>",
-        "pubDate": "Thu, 17 Dec 2026 01:12:08 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50928992"
-      },
-      {
-        "title": "Linux privilege escalation on every kernel from v4.20",
-        "link": "https://seclists.org/oss-sec/2026/q4/1214",
-        "description": "<p><a href=\"https://agus.red/DirtyWrap\" rel=\"nofollow\">https://agus.red/DirtyWrap</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50928210\">https://news.ycombinator.com/item?id=50928210</a></p>\n<p>Points: 483</p>\n<p># Comments: 186</p>",
-        "pubDate": "Thu, 17 Dec 2026 00:04:32 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50928210"
-      },
-      {
-        "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-        "link": "https://news.ycombinator.com/item?id=50927980",
-        "description": "<p>According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for up to 6 months. No judicial authorization is required, and these obligations can be imposed in secret.<p>This comes on the same day the government advises citizens to keep cash and supplies on hand in case AI-driven cyberattacks infiltrate and take out critical businesses and infrastructure. As a response, Canadian VPN provider Windscribe announced they are not complying and pulling out of Canada.<p>The bill was opposed by all opposing parties in Canada’s legislature.<p><a href=\"https://ccla.org/take-action/civil-liberties-alerts/bill-c-22-lawful-access-threatens-your-privacy-and-security/\" rel=\"nofollow\">https://ccla.org/take-action/civil-liberties-alerts/bill-c-2...</a><p><a href=\"https://windscribe.com/blog/windscribe-is-leaving-canada/\" rel=\"nofollow\">https://windscribe.com/blog/windscribe-is-leaving-canada/</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50927980\">https://news.ycombinator.com/item?id=50927980</a></p>\n<p>Points: 1803</p>\n<p># Comments: 694</p>",
-        "pubDate": "Wed, 16 Dec 2026 23:44:46 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50927980"
-      },
-      {
-        "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-        "link": "https://wisdomtable.ai/",
-        "description": "<p>Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude.<p>The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite, and they answer together, nodding to or gently differing with each other. You can ask a follow-up, have one voice \"tell me more,\" or sum up the table: where the voices agree, where they differ, and one thing to carry with you.<p>The replies are imagined by AI from each person's real teachings and way of speaking. They're not quotes, and the site says so. I think of it as an invitation to go and read the real words.<p>Under the hood it's one HTML page on GitHub Pages, with a small Cloudflare Worker that calls Claude. There are no accounts, no ads and nothing stored. It's free; I cover the AI costs as a gift.<p>The few people I've shown it to have found it fun, and sometimes moving. I'd love to hear what you'd ask it, who's missing from the table, and where it falls short.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50927560\">https://news.ycombinator.com/item?id=50927560</a></p>\n<p>Points: 343</p>\n<p># Comments: 89</p>",
-        "pubDate": "Wed, 16 Dec 2026 23:02:25 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50927560"
-      },
-      {
-        "title": "Windscribe Is Leaving Canada",
-        "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
-        "description": "<p>Article URL: <a href=\"https://windscribe.com/blog/windscribe-is-leaving-canada/\">https://windscribe.com/blog/windscribe-is-leaving-canada/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50926931\">https://news.ycombinator.com/item?id=50926931</a></p>\n<p>Points: 527</p>\n<p># Comments: 106</p>",
-        "pubDate": "Wed, 16 Dec 2026 22:05:48 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50926931"
-      },
-      {
-        "title": "Muse Ember 1.1",
-        "link": "https://dev.meta.ai/models/muse-ember",
-        "description": "<p>Article URL: <a href=\"https://dev.meta.ai/models/muse-ember\">https://dev.meta.ai/models/muse-ember</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50925648\">https://news.ycombinator.com/item?id=50925648</a></p>\n<p>Points: 200</p>\n<p># Comments: 83</p>",
-        "pubDate": "Wed, 16 Dec 2026 20:31:53 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50925648"
-      },
-      {
-        "title": "Gemini Live 1 and Gemini Live Duplex 1",
-        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-        "description": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50925298\">https://news.ycombinator.com/item?id=50925298</a></p>\n<p>Points: 328</p>\n<p># Comments: 121</p>",
-        "pubDate": "Wed, 16 Dec 2026 20:07:25 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50925298"
-      },
-      {
-        "title": "Own Your Phone",
-        "link": "https://www.ownyourphone.org/",
-        "description": "<p>Article URL: <a href=\"https://www.ownyourphone.org/\">https://www.ownyourphone.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50925154\">https://news.ycombinator.com/item?id=50925154</a></p>\n<p>Points: 1367</p>\n<p># Comments: 371</p>",
-        "pubDate": "Wed, 16 Dec 2026 19:58:25 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50925154"
-      },
-      {
-        "title": "Upcoming Critical PHP Security Release",
-        "link": "https://www.php.net/archive/2026.php",
-        "description": "<p>Article URL: <a href=\"https://www.php.net/archive/2026.php\">https://www.php.net/archive/2026.php</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50925121\">https://news.ycombinator.com/item?id=50925121</a></p>\n<p>Points: 307</p>\n<p># Comments: 187</p>",
-        "pubDate": "Wed, 16 Dec 2026 19:56:01 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50925121"
-      },
-      {
-        "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
-        "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
-        "description": "<p>Article URL: <a href=\"https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/\">https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50924548\">https://news.ycombinator.com/item?id=50924548</a></p>\n<p>Points: 497</p>\n<p># Comments: 136</p>",
-        "pubDate": "Wed, 16 Dec 2026 19:19:40 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50924548"
-      },
-      {
-        "title": "The end of Anna's Archive",
-        "link": "https://annas-archive.gl/",
-        "description": "<p>Article URL: <a href=\"https://annas-archive.gl/\">https://annas-archive.gl/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50924202\">https://news.ycombinator.com/item?id=50924202</a></p>\n<p>Points: 3406</p>\n<p># Comments: 823</p>",
-        "pubDate": "Wed, 16 Dec 2026 18:58:40 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50924202"
-      },
-      {
-        "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
-        "link": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
-        "description": "<p>Article URL: <a href=\"https://redis.io/blog/security-incident-redis-development-systems-122026/\">https://redis.io/blog/security-incident-redis-development-systems-122026/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50923985\">https://news.ycombinator.com/item?id=50923985</a></p>\n<p>Points: 382</p>\n<p># Comments: 96</p>",
-        "pubDate": "Wed, 16 Dec 2026 18:45:47 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50923985"
-      },
-      {
-        "title": "AI undermines decades of research on effective problem solving",
-        "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-        "description": "<p>Article URL: <a href=\"https://www.fast.ai/posts/2026-12-09-problem-finding/\">https://www.fast.ai/posts/2026-12-09-problem-finding/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50921804\">https://news.ycombinator.com/item?id=50921804</a></p>\n<p>Points: 533</p>\n<p># Comments: 221</p>",
-        "pubDate": "Wed, 16 Dec 2026 16:23:17 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50921804"
-      },
-      {
-        "title": "Allstate has been attacked almost continuously by AI tools",
-        "link": "https://www.allstate.com/serviceupdate",
-        "description": "<p>Article URL: <a href=\"https://www.allstate.com/serviceupdate\">https://www.allstate.com/serviceupdate</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50921788\">https://news.ycombinator.com/item?id=50921788</a></p>\n<p>Points: 511</p>\n<p># Comments: 382</p>",
-        "pubDate": "Wed, 16 Dec 2026 16:22:03 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50921788"
-      },
-      {
-        "title": "Gemini Titanium",
-        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-        "description": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50921547\">https://news.ycombinator.com/item?id=50921547</a></p>\n<p>Points: 715</p>\n<p># Comments: 328</p>",
-        "pubDate": "Wed, 16 Dec 2026 16:03:28 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50921547"
       }
     ],
     "https://simonwillison.net/atom/everything/": []
   },
-  "lastUpdated": "2026-12-17T12:48:58.996Z",
+  "lastUpdated": "2026-12-17T21:57:30.162Z",
   "stats": {
     "feeds": 2,
     "articles": 20
