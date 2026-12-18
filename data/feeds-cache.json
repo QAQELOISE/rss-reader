@@ -5,162 +5,162 @@
       "title": "Hacker News Front Page",
       "url": "https://hnrss.org/frontpage",
       "group": "科技",
-      "lastFetched": "2026-12-18T12:27:14.236Z"
+      "lastFetched": "2026-12-18T21:49:58.915Z"
     },
     {
       "id": "feed_2",
       "title": "Simon Willison's Blog",
       "url": "https://simonwillison.net/atom/everything/",
       "group": "科技",
-      "lastFetched": "2026-12-18T12:27:29.130Z"
+      "lastFetched": "2026-12-18T21:50:08.448Z"
     }
   ],
   "articles": {
     "https://hnrss.org/frontpage": [
       {
-        "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
-        "link": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
-        "description": "<p>Article URL: <a href=\"https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm\">https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50950255\">https://news.ycombinator.com/item?id=50950255</a></p>\n<p>Points: 0</p>\n<p># Comments: 0</p>",
-        "pubDate": "Fri, 18 Dec 2026 12:01:11 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50950255"
+        "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+        "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+        "description": "<p>Article URL: <a href=\"https://knoxcall.com/blog/article/redis-github-breach-package-signing-key\">https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50957204\">https://news.ycombinator.com/item?id=50957204</a></p>\n<p>Points: 38</p>\n<p># Comments: 3</p>",
+        "pubDate": "Fri, 18 Dec 2026 20:56:56 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50957204"
       },
       {
-        "title": "IP address retention by ISPs approved in Germany",
-        "link": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
-        "description": "<p>Article URL: <a href=\"https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328\">https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50950000\">https://news.ycombinator.com/item?id=50950000</a></p>\n<p>Points: 101</p>\n<p># Comments: 57</p>",
-        "pubDate": "Fri, 18 Dec 2026 11:30:32 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50950000"
+        "title": "New versions of CockroachDB are going to be closed source",
+        "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
+        "description": "<p>Article URL: <a href=\"https://www.cockroachlabs.com/blog/source-code-protection/\">https://www.cockroachlabs.com/blog/source-code-protection/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50957123\">https://news.ycombinator.com/item?id=50957123</a></p>\n<p>Points: 43</p>\n<p># Comments: 33</p>",
+        "pubDate": "Fri, 18 Dec 2026 20:50:26 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50957123"
       },
       {
-        "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
-        "link": "https://www.fredrin.com",
-        "description": "<p>Article URL: <a href=\"https://www.fredrin.com\">https://www.fredrin.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948678\">https://news.ycombinator.com/item?id=50948678</a></p>\n<p>Points: 27</p>\n<p># Comments: 17</p>",
-        "pubDate": "Fri, 18 Dec 2026 08:48:20 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50948678"
+        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+        "link": "https://github.com/V3sr/chonk.cpp",
+        "description": "<p>Article URL: <a href=\"https://github.com/V3sr/chonk.cpp\">https://github.com/V3sr/chonk.cpp</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50956530\">https://news.ycombinator.com/item?id=50956530</a></p>\n<p>Points: 84</p>\n<p># Comments: 27</p>",
+        "pubDate": "Fri, 18 Dec 2026 19:57:18 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50956530"
       },
       {
-        "title": "Lies, Damned Lies, and AI Benchmarks",
-        "link": "https://hamel.dev/blog/posts/benchmarks/",
-        "description": "<p>Article URL: <a href=\"https://hamel.dev/blog/posts/benchmarks/\">https://hamel.dev/blog/posts/benchmarks/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50948647\">https://news.ycombinator.com/item?id=50948647</a></p>\n<p>Points: 128</p>\n<p># Comments: 44</p>",
-        "pubDate": "Fri, 18 Dec 2026 08:44:07 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50948647"
+        "title": "M 7.1 – East of Hokkaido, Japan",
+        "link": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+        "description": "<p>Article URL: <a href=\"https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive\">https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50955630\">https://news.ycombinator.com/item?id=50955630</a></p>\n<p>Points: 127</p>\n<p># Comments: 22</p>",
+        "pubDate": "Fri, 18 Dec 2026 18:48:12 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50955630"
       },
       {
-        "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-        "link": "https://github.com/jonathanmuller/NoModem",
-        "description": "<p>Article URL: <a href=\"https://github.com/jonathanmuller/NoModem\">https://github.com/jonathanmuller/NoModem</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50947421\">https://news.ycombinator.com/item?id=50947421</a></p>\n<p>Points: 322</p>\n<p># Comments: 86</p>",
-        "pubDate": "Fri, 18 Dec 2026 05:40:48 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50947421"
+        "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+        "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+        "description": "<p>Article URL: <a href=\"https://therecord.media/british-tax-agency-hacked-and-never-told-victims\">https://therecord.media/british-tax-agency-hacked-and-never-told-victims</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50955223\">https://news.ycombinator.com/item?id=50955223</a></p>\n<p>Points: 234</p>\n<p># Comments: 50</p>",
+        "pubDate": "Fri, 18 Dec 2026 18:20:59 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50955223"
       },
       {
-        "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-        "link": "https://github.com/web-casa/divemakeup",
-        "description": "<p>Article URL: <a href=\"https://github.com/web-casa/divemakeup\">https://github.com/web-casa/divemakeup</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50947359\">https://news.ycombinator.com/item?id=50947359</a></p>\n<p>Points: 151</p>\n<p># Comments: 73</p>",
-        "pubDate": "Fri, 18 Dec 2026 05:30:04 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50947359"
+        "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+        "link": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+        "description": "<p>Article URL: <a href=\"https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc\">https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50955160\">https://news.ycombinator.com/item?id=50955160</a></p>\n<p>Points: 83</p>\n<p># Comments: 46</p>",
+        "pubDate": "Fri, 18 Dec 2026 18:16:57 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50955160"
       },
       {
-        "title": "The Hacker News community in your city",
-        "link": "https://meet.hn",
-        "description": "<p>Previously: <i>Show HN: Meet.hn – Meet the Hacker News community in your city</i> - <a href=\"https://news.ycombinator.com/item?id=41539125\">https://news.ycombinator.com/item?id=41539125</a> - Sept 2024 (372 comments)</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50947153\">https://news.ycombinator.com/item?id=50947153</a></p>\n<p>Points: 498</p>\n<p># Comments: 170</p>",
-        "pubDate": "Fri, 18 Dec 2026 04:55:30 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50947153"
+        "title": "Anna's Archive Torrent Swarm Triage",
+        "link": "https://project-elyx.github.io/ATor/",
+        "description": "<p>Article URL: <a href=\"https://project-elyx.github.io/ATor/\">https://project-elyx.github.io/ATor/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50955002\">https://news.ycombinator.com/item?id=50955002</a></p>\n<p>Points: 619</p>\n<p># Comments: 200</p>",
+        "pubDate": "Fri, 18 Dec 2026 18:06:01 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50955002"
       },
       {
-        "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
-        "link": "https://www.gr.inc/releases/relic",
-        "description": "<p>Article URL: <a href=\"https://www.gr.inc/releases/relic\">https://www.gr.inc/releases/relic</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50946994\">https://news.ycombinator.com/item?id=50946994</a></p>\n<p>Points: 73</p>\n<p># Comments: 30</p>",
-        "pubDate": "Fri, 18 Dec 2026 04:32:10 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50946994"
+        "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+        "link": "https://github.com/emberian/swarmholler",
+        "description": "<p><i>\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal.<p>When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\"</i></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50954980\">https://news.ycombinator.com/item?id=50954980</a></p>\n<p>Points: 128</p>\n<p># Comments: 7</p>",
+        "pubDate": "Fri, 18 Dec 2026 18:04:36 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50954980"
       },
       {
-        "title": "My first hardware project in Shenzhen",
-        "link": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
-        "description": "<p>Article URL: <a href=\"https://livingmechanisms.com/blog/piaf-in-shenzhen/\">https://livingmechanisms.com/blog/piaf-in-shenzhen/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50946561\">https://news.ycombinator.com/item?id=50946561</a></p>\n<p>Points: 119</p>\n<p># Comments: 53</p>",
-        "pubDate": "Fri, 18 Dec 2026 03:26:32 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50946561"
+        "title": "Ask HN: What is the point of LICENCE in the AI age?",
+        "link": "https://news.ycombinator.com/item?id=50954030",
+        "description": "<p>If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding.<p>From a society and legal standpoint, why should anyone respect any licence any more?</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50954030\">https://news.ycombinator.com/item?id=50954030</a></p>\n<p>Points: 98</p>\n<p># Comments: 141</p>",
+        "pubDate": "Fri, 18 Dec 2026 16:59:32 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50954030"
       },
       {
-        "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-        "link": "https://arxiv.org/abs/2612.26424",
-        "description": "<p>Article URL: <a href=\"https://arxiv.org/abs/2612.26424\">https://arxiv.org/abs/2612.26424</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50946331\">https://news.ycombinator.com/item?id=50946331</a></p>\n<p>Points: 127</p>\n<p># Comments: 26</p>",
-        "pubDate": "Fri, 18 Dec 2026 02:53:49 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50946331"
+        "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+        "link": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+        "description": "<p>Article URL: <a href=\"https://rohan.padhye.org/posts/peer-review-is-broken.html\">https://rohan.padhye.org/posts/peer-review-is-broken.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953837\">https://news.ycombinator.com/item?id=50953837</a></p>\n<p>Points: 49</p>\n<p># Comments: 36</p>",
+        "pubDate": "Fri, 18 Dec 2026 16:48:29 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50953837"
       },
       {
-        "title": "GCC, Clang and Rust string sorting is quadratically slow",
-        "link": "https://github.com/tczajka/slow-sort",
-        "description": "<p>Article URL: <a href=\"https://github.com/tczajka/slow-sort\">https://github.com/tczajka/slow-sort</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50946046\">https://news.ycombinator.com/item?id=50946046</a></p>\n<p>Points: 82</p>\n<p># Comments: 37</p>",
-        "pubDate": "Fri, 18 Dec 2026 02:14:33 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50946046"
+        "title": "Gemini Helium",
+        "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "description": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/\">https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953587\">https://news.ycombinator.com/item?id=50953587</a></p>\n<p>Points: 488</p>\n<p># Comments: 417</p>",
+        "pubDate": "Fri, 18 Dec 2026 16:33:12 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50953587"
       },
       {
-        "title": "Mathocalypse Tracker",
-        "link": "https://defensesindepth.bio/mathocalypse-tracker/",
-        "description": "<p>Article URL: <a href=\"https://defensesindepth.bio/mathocalypse-tracker/\">https://defensesindepth.bio/mathocalypse-tracker/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50945279\">https://news.ycombinator.com/item?id=50945279</a></p>\n<p>Points: 172</p>\n<p># Comments: 133</p>",
-        "pubDate": "Fri, 18 Dec 2026 00:33:39 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50945279"
+        "title": "Ask HN: Intentional Typos on HN?",
+        "link": "https://news.ycombinator.com/item?id=50953555",
+        "description": "<p>Is anyone noticing an uptick of odd typos? I'm used to slang (tech slang or otherwise) and commonly misspelled words. Common mistakes could be misspelled English words, especially for non-native English speakers, or errors due to adjacent letters on a QWERTY keyboard.<p>Recently, I've come across typos where the first letter is missing, a doubling of the first letter, or a doubling of the second letter with the first letter missing. Which to me are odd spelling mistakes.<p>Perhaps there are a non-trivial number of users that are intentionally placing a typo in their comment to prove authenticity. This in theory could be the result of prompting the llm to include a spelling error (and the llm is bad at making 'good' typos), a manual edit after taking an output from an llm, or a comment that was not llm output but the commenter deliberately put a typo to show authenticity.<p>This is completely unscientific and I could be totally wrong. Also, I don't mean to be accusatory at all. The only issue would be if there are bots posting which means the comment isn't an idea connected to a real person at all.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953555\">https://news.ycombinator.com/item?id=50953555</a></p>\n<p>Points: 28</p>\n<p># Comments: 60</p>",
+        "pubDate": "Fri, 18 Dec 2026 16:31:04 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50953555"
       },
       {
-        "title": "Π1: Expanding the Horizon of Physical Autonomy",
-        "link": "https://www.pi.website/blog/pi1",
-        "description": "<p>Article URL: <a href=\"https://www.pi.website/blog/pi1\">https://www.pi.website/blog/pi1</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50945268\">https://news.ycombinator.com/item?id=50945268</a></p>\n<p>Points: 126</p>\n<p># Comments: 48</p>",
-        "pubDate": "Fri, 18 Dec 2026 00:32:18 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50945268"
+        "title": "Anthropic's Rattle Language",
+        "link": "https://github.com/anthropics/rattle",
+        "description": "<p>Article URL: <a href=\"https://github.com/anthropics/rattle\">https://github.com/anthropics/rattle</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953345\">https://news.ycombinator.com/item?id=50953345</a></p>\n<p>Points: 457</p>\n<p># Comments: 318</p>",
+        "pubDate": "Fri, 18 Dec 2026 16:15:01 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50953345"
       },
       {
-        "title": "Pangram Bounty Claimed",
-        "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
-        "description": "<p>Article URL: <a href=\"https://www.pangram.com/blog/false-positive-bounty-update-2026\">https://www.pangram.com/blog/false-positive-bounty-update-2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50944080\">https://news.ycombinator.com/item?id=50944080</a></p>\n<p>Points: 243</p>\n<p># Comments: 186</p>",
-        "pubDate": "Thu, 17 Dec 2026 22:46:08 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50944080"
+        "title": "GPT‑Live‑1.2 with full-duplex video",
+        "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+        "description": "<p>Article URL: <a href=\"https://openai.com/index/introducing-gpt-live-1-2/\">https://openai.com/index/introducing-gpt-live-1-2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50953208\">https://news.ycombinator.com/item?id=50953208</a></p>\n<p>Points: 340</p>\n<p># Comments: 152</p>",
+        "pubDate": "Fri, 18 Dec 2026 16:04:39 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50953208"
       },
       {
-        "title": "Keycloak authentication bypass/account takeover vulnerability",
-        "link": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-        "description": "<p><a href=\"https://cert.europa.eu/publications/security-advisories/2026-029\" rel=\"nofollow\">https://cert.europa.eu/publications/security-advisories/2026...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50942394\">https://news.ycombinator.com/item?id=50942394</a></p>\n<p>Points: 395</p>\n<p># Comments: 124</p>",
-        "pubDate": "Thu, 17 Dec 2026 20:44:55 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50942394"
+        "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+        "link": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
+        "description": "<p>Article URL: <a href=\"https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/\">https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50952346\">https://news.ycombinator.com/item?id=50952346</a></p>\n<p>Points: 128</p>\n<p># Comments: 34</p>",
+        "pubDate": "Fri, 18 Dec 2026 14:57:47 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50952346"
       },
       {
-        "title": "Magnolia, a free post-quantum CA operated in Europe",
-        "link": "https://blog.magnolia-ca.eu/hello/",
-        "description": "<p>Article URL: <a href=\"https://blog.magnolia-ca.eu/hello/\">https://blog.magnolia-ca.eu/hello/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50942178\">https://news.ycombinator.com/item?id=50942178</a></p>\n<p>Points: 396</p>\n<p># Comments: 50</p>",
-        "pubDate": "Thu, 17 Dec 2026 20:30:57 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50942178"
+        "title": "The Future of Libjpeg-Turbo",
+        "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+        "description": "<p>Article URL: <a href=\"https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959\">https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50951802\">https://news.ycombinator.com/item?id=50951802</a></p>\n<p>Points: 203</p>\n<p># Comments: 98</p>",
+        "pubDate": "Fri, 18 Dec 2026 14:18:32 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50951802"
       },
       {
-        "title": "Mistral 5 Nano and Flash",
-        "link": "https://mistral.ai/news/mistral-5/",
-        "description": "<p>Article URL: <a href=\"https://mistral.ai/news/mistral-5/\">https://mistral.ai/news/mistral-5/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50940325\">https://news.ycombinator.com/item?id=50940325</a></p>\n<p>Points: 1444</p>\n<p># Comments: 354</p>",
-        "pubDate": "Thu, 17 Dec 2026 18:33:57 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50940325"
+        "title": "Contabo got pwned. How bad is it? They'd like to know too",
+        "link": "https://chalmovsky.com/posts/contabo",
+        "description": "<p>Article URL: <a href=\"https://chalmovsky.com/posts/contabo\">https://chalmovsky.com/posts/contabo</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50951711\">https://news.ycombinator.com/item?id=50951711</a></p>\n<p>Points: 294</p>\n<p># Comments: 73</p>",
+        "pubDate": "Fri, 18 Dec 2026 14:10:45 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50951711"
       },
       {
-        "title": "1Password autofill leaked name, email and partial card numbers",
-        "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-        "description": "<p>Article URL: <a href=\"https://www.terra.security/blog/1leak-1password-autofill-leak\">https://www.terra.security/blog/1leak-1password-autofill-leak</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50939439\">https://news.ycombinator.com/item?id=50939439</a></p>\n<p>Points: 494</p>\n<p># Comments: 244</p>",
-        "pubDate": "Thu, 17 Dec 2026 17:43:42 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50939439"
+        "title": "Using Apple's foundation models in Wolfram Language sessions",
+        "link": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
+        "description": "<p>Article URL: <a href=\"https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659\">https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50951473\">https://news.ycombinator.com/item?id=50951473</a></p>\n<p>Points: 78</p>\n<p># Comments: 22</p>",
+        "pubDate": "Fri, 18 Dec 2026 13:52:56 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50951473"
       },
       {
-        "title": "Claude Conjectures",
-        "link": "https://www.anthropic.com/conjectures",
-        "description": "<p>Article URL: <a href=\"https://www.anthropic.com/conjectures\">https://www.anthropic.com/conjectures</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50938868\">https://news.ycombinator.com/item?id=50938868</a></p>\n<p>Points: 612</p>\n<p># Comments: 361</p>",
-        "pubDate": "Thu, 17 Dec 2026 17:05:34 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50938868"
+        "title": "Long Live Anna's Archive",
+        "link": "https://murugappan.com/long-live-annas-archive/",
+        "description": "<p>Article URL: <a href=\"https://murugappan.com/long-live-annas-archive/\">https://murugappan.com/long-live-annas-archive/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50951237\">https://news.ycombinator.com/item?id=50951237</a></p>\n<p>Points: 1055</p>\n<p># Comments: 284</p>",
+        "pubDate": "Fri, 18 Dec 2026 13:33:32 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50951237"
       },
       {
-        "title": "Goodbye Electron: Native desktop and web on Rune",
-        "link": "https://opencode.ai/changelog/v2.6.0",
-        "description": "<p>Article URL: <a href=\"https://opencode.ai/changelog/v2.6.0\">https://opencode.ai/changelog/v2.6.0</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50936753\">https://news.ycombinator.com/item?id=50936753</a></p>\n<p>Points: 958</p>\n<p># Comments: 555</p>",
-        "pubDate": "Thu, 17 Dec 2026 15:01:06 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50936753"
+        "title": "Ask HN: Should HN have its own /meet page?",
+        "link": "https://news.ycombinator.com/item?id=50950472",
+        "description": "<p>meet.hn creator here.<p>With meet.hn trending again (<a href=\"https://news.ycombinator.com/item?id=50947153\">https://news.ycombinator.com/item?id=50947153</a>), I'd like to discuss adding /meet to HN itself again.<p>When I reached out to dang back in September 2024, he said that he was \"open to the idea long-term\".<p>This was important to me then and it's even more important now imho.<p>With the AI boom, ideas matter more than ever and the stimulation that comes from interacting with others is key to finding good ones. Meeting new, interesting people is part of that.<p>I seriously think the world is missing out just because HN doesn't have /meet.<p>For example, here is a comment where Zapier co-founders mention meeting through a website similar to meet.hn: <a href=\"https://news.ycombinator.com/item?id=41544105\">https://news.ycombinator.com/item?id=41544105</a><p>I'm not aware of every meetup but I'm sure there are plenty more examples.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50950472\">https://news.ycombinator.com/item?id=50950472</a></p>\n<p>Points: 289</p>\n<p># Comments: 129</p>",
+        "pubDate": "Fri, 18 Dec 2026 12:25:18 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50950472"
       }
     ],
     "https://simonwillison.net/atom/everything/": []
   },
-  "lastUpdated": "2026-12-18T12:27:29.130Z",
+  "lastUpdated": "2026-12-18T21:50:08.448Z",
   "stats": {
     "feeds": 2,
     "articles": 20
