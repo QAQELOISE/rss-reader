@@ -5,22 +5,164 @@
       "title": "Hacker News Front Page",
       "url": "https://hnrss.org/frontpage",
       "group": "科技",
-      "lastFetched": "2026-12-19T11:50:00.073Z"
+      "lastFetched": "2026-12-19T21:08:18.782Z"
     },
     {
       "id": "feed_2",
       "title": "Simon Willison's Blog",
       "url": "https://simonwillison.net/atom/everything/",
       "group": "科技",
-      "lastFetched": "2026-12-19T16:54:33.434Z"
+      "lastFetched": "2026-12-19T21:08:26.108Z"
     }
   ],
   "articles": {
+    "https://hnrss.org/frontpage": [
+      {
+        "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
+        "link": "https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/",
+        "description": "<p>Article URL: <a href=\"https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/\">https://www.mcall.com/2026/12/17/get-the-flock-out-license-plate-cameras-appear-to-violate-pa-law-against-surveillance/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50969015\">https://news.ycombinator.com/item?id=50969015</a></p>\n<p>Points: 62</p>\n<p># Comments: 16</p>",
+        "pubDate": "Sat, 19 Dec 2026 19:26:41 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50969015"
+      },
+      {
+        "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+        "link": "https://news.ycombinator.com/item?id=50968901",
+        "description": "<p>I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a request queue that you can view.<p>Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notifications with the name of the person and what service they requested from you. Once this person sends a request for a service, you no longer can contact them directly and need a premium subscription to do so. All this makes sense from their POV to prevent people from bypassing a premium subscription.<p>However, I took the bait after I had received a number of requests in the last 1 week alone, some connections looked genuinely useful and lived in my area. The second I paid for the subscription, my requests list vanished. These weren't requests from people stagnant there for days or weeks, I subscribed in like 10 minutes of that notification. My requests list was empty and LinkedIn pretended nobody had sent me a request, even. At first, I gave them the benefit of doubt and thought it was a bug. So, I researched and found out that this is not just a bug, but a known sales tactic. Premium has many offerings, and if you don't opt in for their highest premium package (which I did) it won't show you the list. I tried downgrading/upgrading different plans and it didn't change my requests list at all.<p>Finally someone on Reddit mentioned it's the same old dating site tactic - Pretend to show you blurred faces of users that don't exist to get you to upgrade.<p>I was extremely pissed off, so I cancelled my subscription instantly as this was just fraud. What they told me, sold me was not what I got. I never got the list I was promised.<p>So, I tried to open a support ticket. No response. I tried their chat support. It's AI and refuses to escalate to a real human member. I tried to seek a refund, it threw an error and asked me to call customer service.\nFinally called my credit card company and told them to start the chargeback process for fraud and shared evidence with them.<p>Eventually LinkedIn support got back and after trying to upsell a couple more times, gave up and offered me a refund.<p>LinkedIn never used to be this scummy, just sharing as a warning for anyone who might be considering getting the premium.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50968901\">https://news.ycombinator.com/item?id=50968901</a></p>\n<p>Points: 134</p>\n<p># Comments: 21</p>",
+        "pubDate": "Sat, 19 Dec 2026 19:18:21 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50968901"
+      },
+      {
+        "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+        "link": "https://news.ycombinator.com/item?id=50968353",
+        "description": "<p>I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.<p>The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:<p>> Details: [bio]<p>There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.<p>What's surprising is that Fable 5.2 continues to work (for now).<p>There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time.<p>tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50968353\">https://news.ycombinator.com/item?id=50968353</a></p>\n<p>Points: 527</p>\n<p># Comments: 204</p>",
+        "pubDate": "Sat, 19 Dec 2026 18:29:30 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50968353"
+      },
+      {
+        "title": "SoCal cop tracked wife with Flock cameras for 2 years, prosecutors say",
+        "link": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+        "description": "<p>Article URL: <a href=\"https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege\">https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50968279\">https://news.ycombinator.com/item?id=50968279</a></p>\n<p>Points: 95</p>\n<p># Comments: 32</p>",
+        "pubDate": "Sat, 19 Dec 2026 18:23:30 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50968279"
+      },
+      {
+        "title": "Brilliant computer chip Diné weaving",
+        "link": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+        "description": "<p>Article URL: <a href=\"http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html\">http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50967977\">https://news.ycombinator.com/item?id=50967977</a></p>\n<p>Points: 84</p>\n<p># Comments: 10</p>",
+        "pubDate": "Sat, 19 Dec 2026 17:58:06 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50967977"
+      },
+      {
+        "title": "Are we over Electron yet?",
+        "link": "https://areweoverelectronyet.com/",
+        "description": "<p>Article URL: <a href=\"https://areweoverelectronyet.com/\">https://areweoverelectronyet.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50967898\">https://news.ycombinator.com/item?id=50967898</a></p>\n<p>Points: 102</p>\n<p># Comments: 64</p>",
+        "pubDate": "Sat, 19 Dec 2026 17:52:01 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50967898"
+      },
+      {
+        "title": "New antibiotic found in Canadian soil targets bacteria that causes tuberculosis",
+        "link": "https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/",
+        "description": "<p>Article URL: <a href=\"https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/\">https://www.reuters.com/business/healthcare-pharmaceuticals/new-antibiotic-found-canadian-soil-targets-bacteria-that-causes-tuberculosis-2026-12-16/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50967791\">https://news.ycombinator.com/item?id=50967791</a></p>\n<p>Points: 114</p>\n<p># Comments: 16</p>",
+        "pubDate": "Sat, 19 Dec 2026 17:41:49 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50967791"
+      },
+      {
+        "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+        "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+        "description": "<p>Article URL: <a href=\"https://www.manifold.security/blog/chicane-open-source-web-decoy\">https://www.manifold.security/blog/chicane-open-source-web-decoy</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50967788\">https://news.ycombinator.com/item?id=50967788</a></p>\n<p>Points: 41</p>\n<p># Comments: 3</p>",
+        "pubDate": "Sat, 19 Dec 2026 17:41:33 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50967788"
+      },
+      {
+        "title": "Low Tech Webring Directory",
+        "link": "https://emreed.net/LowTech_Directory",
+        "description": "<p>Article URL: <a href=\"https://emreed.net/LowTech_Directory\">https://emreed.net/LowTech_Directory</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50966622\">https://news.ycombinator.com/item?id=50966622</a></p>\n<p>Points: 73</p>\n<p># Comments: 22</p>",
+        "pubDate": "Sat, 19 Dec 2026 16:16:56 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50966622"
+      },
+      {
+        "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+        "link": "https://github.com/the-shop/mitnc",
+        "description": "<p>Article URL: <a href=\"https://github.com/the-shop/mitnc\">https://github.com/the-shop/mitnc</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50966598\">https://news.ycombinator.com/item?id=50966598</a></p>\n<p>Points: 1306</p>\n<p># Comments: 353</p>",
+        "pubDate": "Sat, 19 Dec 2026 16:14:51 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50966598"
+      },
+      {
+        "title": "Self-hosting your own media considered harmful according to YouTube (2025)",
+        "link": "https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/",
+        "description": "<p>Article URL: <a href=\"https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/\">https://www.jeffgeerling.com/blog/2025/self-hosting-your-own-media-considered-harmful-updated/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50966333\">https://news.ycombinator.com/item?id=50966333</a></p>\n<p>Points: 236</p>\n<p># Comments: 69</p>",
+        "pubDate": "Sat, 19 Dec 2026 15:58:33 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50966333"
+      },
+      {
+        "title": "1Password to stop using Linux devices after fake job interview led to breach",
+        "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+        "description": "<p>Article URL: <a href=\"https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662\">https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965782\">https://news.ycombinator.com/item?id=50965782</a></p>\n<p>Points: 148</p>\n<p># Comments: 143</p>",
+        "pubDate": "Sat, 19 Dec 2026 15:15:45 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50965782"
+      },
+      {
+        "title": "What code looks like when you're blind",
+        "link": "https://quin.fyi/posts/what-code-looks-like.html",
+        "description": "<p>Article URL: <a href=\"https://quin.fyi/posts/what-code-looks-like.html\">https://quin.fyi/posts/what-code-looks-like.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965110\">https://news.ycombinator.com/item?id=50965110</a></p>\n<p>Points: 19</p>\n<p># Comments: 3</p>",
+        "pubDate": "Sat, 19 Dec 2026 14:10:05 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50965110"
+      },
+      {
+        "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+        "link": "https://twitter.com/mark_k/status/2134189805395120497",
+        "description": "<p><a href=\"https://twitter.com/ylecun/status/2134295429923676256\" rel=\"nofollow\">https://twitter.com/ylecun/status/2134295429923676256</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965083\">https://news.ycombinator.com/item?id=50965083</a></p>\n<p>Points: 1511</p>\n<p># Comments: 592</p>",
+        "pubDate": "Sat, 19 Dec 2026 14:06:24 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50965083"
+      },
+      {
+        "title": "The wastefulness of tech",
+        "link": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+        "description": "<p>Article URL: <a href=\"https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/\">https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50964784\">https://news.ycombinator.com/item?id=50964784</a></p>\n<p>Points: 385</p>\n<p># Comments: 257</p>",
+        "pubDate": "Sat, 19 Dec 2026 13:30:02 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50964784"
+      },
+      {
+        "title": "Pwning the Wii: Contentbomb",
+        "link": "https://layle.me/posts/contentbomb/",
+        "description": "<p>See also https://layle.me/posts/contentbomb-update/</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50964485\">https://news.ycombinator.com/item?id=50964485</a></p>\n<p>Points: 20</p>\n<p># Comments: 2</p>",
+        "pubDate": "Sat, 19 Dec 2026 12:47:13 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50964485"
+      },
+      {
+        "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+        "link": "https://news.ycombinator.com/item?id=50962809",
+        "description": "<p>I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching the exact legal name of the Registered Name Holder (RNH) and domain administrator - Wix still refused to unlock the account or provide the Auth Code (EPP code).\nI filed an ICANN complaint, but responses arrive only once every two-three weeks and repeatedly request additional evidence that the Auth Code was requested from Wix.<p>_Wix is now stating that because the transaction was refunded, the domain is no longer my property and belongs to Wix._<p>Has anyone resolved a similar registrar lockout issue?</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50962809\">https://news.ycombinator.com/item?id=50962809</a></p>\n<p>Points: 957</p>\n<p># Comments: 293</p>",
+        "pubDate": "Sat, 19 Dec 2026 08:04:59 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50962809"
+      },
+      {
+        "title": "Expanding our safeguards on AI research",
+        "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "description": "<p>Article URL: <a href=\"https://www.anthropic.com/news/expanding-safeguards-ai-research\">https://www.anthropic.com/news/expanding-safeguards-ai-research</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50960304\">https://news.ycombinator.com/item?id=50960304</a></p>\n<p>Points: 710</p>\n<p># Comments: 739</p>",
+        "pubDate": "Sat, 19 Dec 2026 01:45:19 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50960304"
+      },
+      {
+        "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+        "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+        "description": "<p>Article URL: <a href=\"https://weirdware.io/aurora/cyberpunk-performance.html\">https://weirdware.io/aurora/cyberpunk-performance.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50960211\">https://news.ycombinator.com/item?id=50960211</a></p>\n<p>Points: 413</p>\n<p># Comments: 247</p>",
+        "pubDate": "Sat, 19 Dec 2026 01:31:44 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50960211"
+      },
+      {
+        "title": "Muse Glimmer 1.5",
+        "link": "https://dev.meta.ai/models/muse-glimmer",
+        "description": "<p><a href=\"https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B\" rel=\"nofollow\">https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50957517\">https://news.ycombinator.com/item?id=50957517</a></p>\n<p>Points: 731</p>\n<p># Comments: 218</p>",
+        "pubDate": "Fri, 18 Dec 2026 21:24:54 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50957517"
+      }
+    ],
     "https://simonwillison.net/atom/everything/": []
   },
-  "lastUpdated": "2026-12-19T16:54:33.434Z",
+  "lastUpdated": "2026-12-19T21:08:26.108Z",
   "stats": {
     "feeds": 2,
-    "articles": 0
+    "articles": 20
   }
 }
