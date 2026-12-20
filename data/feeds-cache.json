@@ -5,162 +5,162 @@
       "title": "Hacker News Front Page",
       "url": "https://hnrss.org/frontpage",
       "group": "科技",
-      "lastFetched": "2026-12-20T17:09:14.052Z"
+      "lastFetched": "2026-12-20T21:24:48.361Z"
     },
     {
       "id": "feed_2",
       "title": "Simon Willison's Blog",
       "url": "https://simonwillison.net/atom/everything/",
       "group": "科技",
-      "lastFetched": "2026-12-20T17:09:21.350Z"
+      "lastFetched": "2026-12-20T21:25:07.947Z"
     }
   ],
   "articles": {
     "https://hnrss.org/frontpage": [
       {
-        "title": "It's (Already) Too Late",
-        "link": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
-        "description": "<p>Article URL: <a href=\"https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html\">https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50978627\">https://news.ycombinator.com/item?id=50978627</a></p>\n<p>Points: 15</p>\n<p># Comments: 3</p>",
-        "pubDate": "Sun, 20 Dec 2026 16:41:00 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50978627"
+        "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+        "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+        "description": "<p>Article URL: <a href=\"https://paul.koeck.dev/writeups/gemini-chat-titles\">https://paul.koeck.dev/writeups/gemini-chat-titles</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50980867\">https://news.ycombinator.com/item?id=50980867</a></p>\n<p>Points: 65</p>\n<p># Comments: 16</p>",
+        "pubDate": "Sun, 20 Dec 2026 19:52:05 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50980867"
+      },
+      {
+        "title": "3FS: High Performance Distributed Filesystem",
+        "link": "https://github.com/deepseek-ai/3fs",
+        "description": "<p>Article URL: <a href=\"https://github.com/deepseek-ai/3fs\">https://github.com/deepseek-ai/3fs</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50979897\">https://news.ycombinator.com/item?id=50979897</a></p>\n<p>Points: 176</p>\n<p># Comments: 40</p>",
+        "pubDate": "Sun, 20 Dec 2026 18:22:56 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50979897"
+      },
+      {
+        "title": "A 17 year old macOS bug",
+        "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+        "description": "<p>Article URL: <a href=\"https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug\">https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50979750\">https://news.ycombinator.com/item?id=50979750</a></p>\n<p>Points: 87</p>\n<p># Comments: 12</p>",
+        "pubDate": "Sun, 20 Dec 2026 18:11:16 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50979750"
+      },
+      {
+        "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+        "link": "https://luxir.org/",
+        "description": "<p>Article URL: <a href=\"https://luxir.org/\">https://luxir.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50979538\">https://news.ycombinator.com/item?id=50979538</a></p>\n<p>Points: 60</p>\n<p># Comments: 10</p>",
+        "pubDate": "Sun, 20 Dec 2026 17:54:24 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50979538"
+      },
+      {
+        "title": "Lode Runner 2099 (now with online vs/coop play)",
+        "link": "https://loderunner2099.techpique.com",
+        "description": "<p>Article URL: <a href=\"https://loderunner2099.techpique.com\">https://loderunner2099.techpique.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50979374\">https://news.ycombinator.com/item?id=50979374</a></p>\n<p>Points: 35</p>\n<p># Comments: 11</p>",
+        "pubDate": "Sun, 20 Dec 2026 17:41:43 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50979374"
+      },
+      {
+        "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
+        "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+        "description": "<p>Article URL: <a href=\"https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html\">https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50978800\">https://news.ycombinator.com/item?id=50978800</a></p>\n<p>Points: 138</p>\n<p># Comments: 54</p>",
+        "pubDate": "Sun, 20 Dec 2026 16:57:50 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50978800"
       },
       {
         "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
         "link": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
-        "description": "<p>Article URL: <a href=\"https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf\">https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50977830\">https://news.ycombinator.com/item?id=50977830</a></p>\n<p>Points: 14</p>\n<p># Comments: 1</p>",
+        "description": "<p>Article URL: <a href=\"https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf\">https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50977830\">https://news.ycombinator.com/item?id=50977830</a></p>\n<p>Points: 69</p>\n<p># Comments: 30</p>",
         "pubDate": "Sun, 20 Dec 2026 15:23:44 +0000",
         "guid": "https://news.ycombinator.com/item?id=50977830"
       },
       {
         "title": "Ask HN: What are your predictions for 2027?",
         "link": "https://news.ycombinator.com/item?id=50977627",
-        "description": "<p>- Use lists instead of long paragraphs. - One prediction per list item.\nHistorical:<p>2026: https://news.ycombinator.com/item?id=46297348<p>2025: https://news.ycombinator.com/item?id=42490343<p>2024: https://news.ycombinator.com/item?id=38777115<p>2023: https://news.ycombinator.com/item?id=34125628<p>2022: https://news.ycombinator.com/item?id=29746236<p>2021: https://news.ycombinator.com/item?id=25594068<p>2020: https://news.ycombinator.com/item?id=21802596<p>2019: https://news.ycombinator.com/item?id=18753859<p>2018: https://news.ycombinator.com/item?id=16007988<p>2017: none?<p>2016: https://news.ycombinator.com/item?id=10809767<p>2015: https://news.ycombinator.com/item?id=8822723<p>2014: https://news.ycombinator.com/item?id=6994370<p>2013: none?<p>2012: https://news.ycombinator.com/item?id=3395201<p>2011: https://news.ycombinator.com/item?id=1970023<p>2010: https://news.ycombinator.com/item?id=1025681</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50977627\">https://news.ycombinator.com/item?id=50977627</a></p>\n<p>Points: 17</p>\n<p># Comments: 31</p>",
+        "description": "<p>- Use lists instead of long paragraphs. - One prediction per list item.\nHistorical:<p>2026: <a href=\"https://news.ycombinator.com/item?id=46297348\">https://news.ycombinator.com/item?id=46297348</a><p>2025: <a href=\"https://news.ycombinator.com/item?id=42490343\">https://news.ycombinator.com/item?id=42490343</a><p>2024: <a href=\"https://news.ycombinator.com/item?id=38777115\">https://news.ycombinator.com/item?id=38777115</a><p>2023: <a href=\"https://news.ycombinator.com/item?id=34125628\">https://news.ycombinator.com/item?id=34125628</a><p>2022: <a href=\"https://news.ycombinator.com/item?id=29746236\">https://news.ycombinator.com/item?id=29746236</a><p>2021: <a href=\"https://news.ycombinator.com/item?id=25594068\">https://news.ycombinator.com/item?id=25594068</a><p>2020: <a href=\"https://news.ycombinator.com/item?id=21802596\">https://news.ycombinator.com/item?id=21802596</a><p>2019: <a href=\"https://news.ycombinator.com/item?id=18753859\">https://news.ycombinator.com/item?id=18753859</a><p>2018: <a href=\"https://news.ycombinator.com/item?id=16007988\">https://news.ycombinator.com/item?id=16007988</a><p>2017: none?<p>2016: <a href=\"https://news.ycombinator.com/item?id=10809767\">https://news.ycombinator.com/item?id=10809767</a><p>2015: <a href=\"https://news.ycombinator.com/item?id=8822723\">https://news.ycombinator.com/item?id=8822723</a><p>2014: <a href=\"https://news.ycombinator.com/item?id=6994370\">https://news.ycombinator.com/item?id=6994370</a><p>2013: none?<p>2012: <a href=\"https://news.ycombinator.com/item?id=3395201\">https://news.ycombinator.com/item?id=3395201</a><p>2011: <a href=\"https://news.ycombinator.com/item?id=1970023\">https://news.ycombinator.com/item?id=1970023</a><p>2010: <a href=\"https://news.ycombinator.com/item?id=1025681\">https://news.ycombinator.com/item?id=1025681</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50977627\">https://news.ycombinator.com/item?id=50977627</a></p>\n<p>Points: 213</p>\n<p># Comments: 481</p>",
         "pubDate": "Sun, 20 Dec 2026 15:06:01 +0000",
         "guid": "https://news.ycombinator.com/item?id=50977627"
       },
       {
         "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
         "link": "https://github.com/hitxueliang/cancel-without-pain",
-        "description": "<p>Article URL: <a href=\"https://github.com/hitxueliang/cancel-without-pain\">https://github.com/hitxueliang/cancel-without-pain</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50977377\">https://news.ycombinator.com/item?id=50977377</a></p>\n<p>Points: 51</p>\n<p># Comments: 3</p>",
+        "description": "<p>Article URL: <a href=\"https://github.com/hitxueliang/cancel-without-pain\">https://github.com/hitxueliang/cancel-without-pain</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50977377\">https://news.ycombinator.com/item?id=50977377</a></p>\n<p>Points: 119</p>\n<p># Comments: 11</p>",
         "pubDate": "Sun, 20 Dec 2026 14:40:15 +0000",
         "guid": "https://news.ycombinator.com/item?id=50977377"
       },
       {
-        "title": "What RLHF and human in the loop mean",
-        "link": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
-        "description": "<p>Article URL: <a href=\"https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean\">https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50976694\">https://news.ycombinator.com/item?id=50976694</a></p>\n<p>Points: 27</p>\n<p># Comments: 4</p>",
-        "pubDate": "Sun, 20 Dec 2026 13:27:42 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50976694"
+        "title": "Ask HN: Future of AI?",
+        "link": "https://news.ycombinator.com/item?id=50977135",
+        "description": "<p>Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50977135\">https://news.ycombinator.com/item?id=50977135</a></p>\n<p>Points: 130</p>\n<p># Comments: 257</p>",
+        "pubDate": "Sun, 20 Dec 2026 14:12:38 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50977135"
       },
       {
         "title": "Block Anthropic traffic from your websites",
         "link": "https://github.com/LEXUGE/robotic",
-        "description": "<p>Article URL: <a href=\"https://github.com/LEXUGE/robotic\">https://github.com/LEXUGE/robotic</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50976255\">https://news.ycombinator.com/item?id=50976255</a></p>\n<p>Points: 918</p>\n<p># Comments: 393</p>",
+        "description": "<p>Article URL: <a href=\"https://github.com/LEXUGE/robotic\">https://github.com/LEXUGE/robotic</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50976255\">https://news.ycombinator.com/item?id=50976255</a></p>\n<p>Points: 1278</p>\n<p># Comments: 540</p>",
         "pubDate": "Sun, 20 Dec 2026 12:37:23 +0000",
         "guid": "https://news.ycombinator.com/item?id=50976255"
       },
       {
         "title": "Cloudflare blocks users who try to avoid being fingerprinted",
         "link": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
-        "description": "<p>Article URL: <a href=\"https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg\">https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50975635\">https://news.ycombinator.com/item?id=50975635</a></p>\n<p>Points: 388</p>\n<p># Comments: 217</p>",
+        "description": "<p>Article URL: <a href=\"https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg\">https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50975635\">https://news.ycombinator.com/item?id=50975635</a></p>\n<p>Points: 565</p>\n<p># Comments: 295</p>",
         "pubDate": "Sun, 20 Dec 2026 11:13:15 +0000",
         "guid": "https://news.ycombinator.com/item?id=50975635"
       },
       {
-        "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
-        "link": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
-        "description": "<p>Article URL: <a href=\"https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388\">https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50975457\">https://news.ycombinator.com/item?id=50975457</a></p>\n<p>Points: 243</p>\n<p># Comments: 140</p>",
-        "pubDate": "Sun, 20 Dec 2026 10:44:11 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50975457"
-      },
-      {
         "title": "40C3 – Schedule Calendar",
         "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
-        "description": "<p>Article URL: <a href=\"https://fahrplan.events.ccc.de/congress/2026/fahrplan/\">https://fahrplan.events.ccc.de/congress/2026/fahrplan/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50975293\">https://news.ycombinator.com/item?id=50975293</a></p>\n<p>Points: 127</p>\n<p># Comments: 11</p>",
+        "description": "<p>Article URL: <a href=\"https://fahrplan.events.ccc.de/congress/2026/fahrplan/\">https://fahrplan.events.ccc.de/congress/2026/fahrplan/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50975293\">https://news.ycombinator.com/item?id=50975293</a></p>\n<p>Points: 178</p>\n<p># Comments: 29</p>",
         "pubDate": "Sun, 20 Dec 2026 10:20:00 +0000",
         "guid": "https://news.ycombinator.com/item?id=50975293"
       },
       {
         "title": "Show HN: A web browser for going down rabbit holes",
         "link": "https://news.ycombinator.com/item?id=50975131",
-        "description": "<p>Hey HN! I'm John, the solo dev behind Canvas Browser.<p>I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?<p>After a few months of working on this, I'm sharing my little experiment: <a href=\"https://canvasbrowser.io\" rel=\"nofollow\">https://canvasbrowser.io</a><p>Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter \"Focus mode\" and browse normally.<p>It's free, still suuuper early and currently only available on macOS 15+ (Apple silicon). Multi-platform support is my number one priority.<p>The macOS app is built in Swift, the canvas engine is written in Rust and Chromium powers the web rendering. This side project was also an excuse to get back into Swift (so much has changed since 2014!)<p>I'm not sure this is a better UX for everyone, but I've been really enjoying it for deep research. I don't necessarily want to open fewer tabs; I just want to remember why I opened them in the first place.<p>I'd love to hear what you think, good or bad!</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50975131\">https://news.ycombinator.com/item?id=50975131</a></p>\n<p>Points: 248</p>\n<p># Comments: 126</p>",
+        "description": "<p>Hey HN! I'm John, the solo dev behind Canvas Browser.<p>I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet?<p>After a few months of working on this, I'm sharing my little experiment: <a href=\"https://canvasbrowser.io\" rel=\"nofollow\">https://canvasbrowser.io</a><p>Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter \"Focus mode\" and browse normally.<p>It's free, still suuuper early and currently only available on macOS 15+ (Apple silicon). Multi-platform support is my number one priority.<p>The macOS app is built in Swift, the canvas engine is written in Rust and Chromium powers the web rendering. This side project was also an excuse to get back into Swift (so much has changed since 2014!)<p>I'm not sure this is a better UX for everyone, but I've been really enjoying it for deep research. I don't necessarily want to open fewer tabs; I just want to remember why I opened them in the first place.<p>I'd love to hear what you think, good or bad!</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50975131\">https://news.ycombinator.com/item?id=50975131</a></p>\n<p>Points: 370</p>\n<p># Comments: 164</p>",
         "pubDate": "Sun, 20 Dec 2026 09:50:06 +0000",
         "guid": "https://news.ycombinator.com/item?id=50975131"
       },
       {
-        "title": "Can Archives Remain Open in the Age of AI?",
-        "link": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-        "description": "<p>Article URL: <a href=\"https://publicseminar.org/2026/12/archives-in-the-age-of-ai/\">https://publicseminar.org/2026/12/archives-in-the-age-of-ai/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50974465\">https://news.ycombinator.com/item?id=50974465</a></p>\n<p>Points: 47</p>\n<p># Comments: 15</p>",
-        "pubDate": "Sun, 20 Dec 2026 07:51:46 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50974465"
-      },
-      {
         "title": "TypeScript's new Content Mapper API is a big deal",
         "link": "https://colinhacks.com/essays/typescript-content-mappers",
-        "description": "<p>Article URL: <a href=\"https://colinhacks.com/essays/typescript-content-mappers\">https://colinhacks.com/essays/typescript-content-mappers</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50974454\">https://news.ycombinator.com/item?id=50974454</a></p>\n<p>Points: 392</p>\n<p># Comments: 101</p>",
+        "description": "<p>Article URL: <a href=\"https://colinhacks.com/essays/typescript-content-mappers\">https://colinhacks.com/essays/typescript-content-mappers</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50974454\">https://news.ycombinator.com/item?id=50974454</a></p>\n<p>Points: 492</p>\n<p># Comments: 122</p>",
         "pubDate": "Sun, 20 Dec 2026 07:48:49 +0000",
         "guid": "https://news.ycombinator.com/item?id=50974454"
       },
       {
         "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
         "link": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-        "description": "<p><a href=\"https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\" rel=\"nofollow\">https://github.com/openai/math/tree/82134501e62799757b9ca899...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972208\">https://news.ycombinator.com/item?id=50972208</a></p>\n<p>Points: 339</p>\n<p># Comments: 263</p>",
+        "description": "<p><a href=\"https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026\" rel=\"nofollow\">https://github.com/openai/math/tree/82134501e62799757b9ca899...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972208\">https://news.ycombinator.com/item?id=50972208</a></p>\n<p>Points: 369</p>\n<p># Comments: 274</p>",
         "pubDate": "Sun, 20 Dec 2026 00:59:15 +0000",
         "guid": "https://news.ycombinator.com/item?id=50972208"
       },
       {
-        "title": "Don't pay Claude API rates",
-        "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-        "description": "<p>Article URL: <a href=\"https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971112\">https://news.ycombinator.com/item?id=50971112</a></p>\n<p>Points: 923</p>\n<p># Comments: 410</p>",
-        "pubDate": "Sat, 19 Dec 2026 22:47:07 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50971112"
-      },
-      {
         "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
         "link": "https://news.ycombinator.com/item?id=50968353",
-        "description": "<p>I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.<p>The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:<p>> Details: [bio]<p>There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.<p>What's surprising is that Fable 5.2 continues to work (for now).<p>There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time.<p>tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50968353\">https://news.ycombinator.com/item?id=50968353</a></p>\n<p>Points: 1710</p>\n<p># Comments: 510</p>",
+        "description": "<p>I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well.<p>The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick. I only get a message saying the safeguards flagged my session and:<p>> Details: [bio]<p>There's no reason to flag the work from the biosafety perspective, of course. I'm simply analyzing steady-state data from healthy donors. I've also seen Opus 5.5 fail trying to research a grant proposal for me where I was asking for compute resources for developing a very generic bioinformatics tool.<p>What's surprising is that Fable 5.2 continues to work (for now).<p>There's no moral of the story, I've got zero loyalty to any of the AI providers and know they can stop working at any time.<p>tl;dr Opus 5.5 refuses to work on any of my \"machine learning for biology\" code.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50968353\">https://news.ycombinator.com/item?id=50968353</a></p>\n<p>Points: 1776</p>\n<p># Comments: 532</p>",
         "pubDate": "Sat, 19 Dec 2026 18:29:30 +0000",
         "guid": "https://news.ycombinator.com/item?id=50968353"
       },
       {
-        "title": "Co-Founder of Thomas Map Guides Vanished in 1928: Granddaughter Solved Mystery",
-        "link": "https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html",
-        "description": "<p>Article URL: <a href=\"https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html\">https://www.nytimes.com/2026/12/13/us/thomas-guides-mapmaker-dna.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965336\">https://news.ycombinator.com/item?id=50965336</a></p>\n<p>Points: 22</p>\n<p># Comments: 6</p>",
-        "pubDate": "Sat, 19 Dec 2026 14:32:01 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50965336"
-      },
-      {
         "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
         "link": "https://www.youtube.com/watch?v=t78lDbjub_c",
-        "description": "<p>Article URL: <a href=\"https://www.youtube.com/watch?v=t78lDbjub_c\">https://www.youtube.com/watch?v=t78lDbjub_c</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965179\">https://news.ycombinator.com/item?id=50965179</a></p>\n<p>Points: 61</p>\n<p># Comments: 6</p>",
+        "description": "<p>Article URL: <a href=\"https://www.youtube.com/watch?v=t78lDbjub_c\">https://www.youtube.com/watch?v=t78lDbjub_c</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965179\">https://news.ycombinator.com/item?id=50965179</a></p>\n<p>Points: 105</p>\n<p># Comments: 12</p>",
         "pubDate": "Sat, 19 Dec 2026 14:15:53 +0000",
         "guid": "https://news.ycombinator.com/item?id=50965179"
       },
       {
-        "title": "What code looks like when you're blind",
-        "link": "https://quin.fyi/posts/what-code-looks-like.html",
-        "description": "<p>Article URL: <a href=\"https://quin.fyi/posts/what-code-looks-like.html\">https://quin.fyi/posts/what-code-looks-like.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965110\">https://news.ycombinator.com/item?id=50965110</a></p>\n<p>Points: 466</p>\n<p># Comments: 59</p>",
-        "pubDate": "Sat, 19 Dec 2026 14:10:05 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50965110"
+        "title": "The next version of Bluetooth will stream video",
+        "link": "https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/",
+        "description": "<p>Article URL: <a href=\"https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/\">https://www.makeuseof.com/the-next-version-of-bluetooth-will-stream-video/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50960527\">https://news.ycombinator.com/item?id=50960527</a></p>\n<p>Points: 66</p>\n<p># Comments: 48</p>",
+        "pubDate": "Sat, 19 Dec 2026 02:13:35 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50960527"
       },
       {
-        "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-        "link": "https://twitter.com/mark_k/status/2134189805395120497",
-        "description": "<p>See also <a href=\"https://twitter.com/ylecun/status/2134295429923676256\" rel=\"nofollow\">https://twitter.com/ylecun/status/2134295429923676256</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50965083\">https://news.ycombinator.com/item?id=50965083</a></p>\n<p>Points: 2751</p>\n<p># Comments: 896</p>",
-        "pubDate": "Sat, 19 Dec 2026 14:06:24 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50965083"
-      },
-      {
-        "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-        "link": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
-        "description": "<p>Article URL: <a href=\"https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter\">https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50961166\">https://news.ycombinator.com/item?id=50961166</a></p>\n<p>Points: 407</p>\n<p># Comments: 217</p>",
-        "pubDate": "Sat, 19 Dec 2026 03:48:35 +0000",
-        "guid": "https://news.ycombinator.com/item?id=50961166"
+        "title": "Mistral 5 Architecture Notes",
+        "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+        "description": "<p>Article URL: <a href=\"https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html\">https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50952276\">https://news.ycombinator.com/item?id=50952276</a></p>\n<p>Points: 221</p>\n<p># Comments: 22</p>",
+        "pubDate": "Fri, 18 Dec 2026 14:51:24 +0000",
+        "guid": "https://news.ycombinator.com/item?id=50952276"
       }
     ],
     "https://simonwillison.net/atom/everything/": []
   },
-  "lastUpdated": "2026-12-20T17:09:21.350Z",
+  "lastUpdated": "2026-12-20T21:25:07.947Z",
   "stats": {
     "feeds": 2,
     "articles": 20
