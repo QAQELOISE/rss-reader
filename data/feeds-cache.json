@@ -5,162 +5,162 @@
       "title": "Hacker News Front Page",
       "url": "https://hnrss.org/frontpage",
       "group": "科技",
-      "lastFetched": "2026-12-23T05:46:24.875Z"
+      "lastFetched": "2026-12-23T13:32:28.878Z"
     },
     {
       "id": "feed_2",
       "title": "Simon Willison's Blog",
       "url": "https://simonwillison.net/atom/everything/",
       "group": "科技",
-      "lastFetched": "2026-12-23T05:46:31.682Z"
+      "lastFetched": "2026-12-23T13:32:35.525Z"
     }
   ],
   "articles": {
     "https://hnrss.org/frontpage": [
       {
-        "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
-        "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
-        "description": "<p>Article URL: <a href=\"https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/\">https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51018481\">https://news.ycombinator.com/item?id=51018481</a></p>\n<p>Points: 15</p>\n<p># Comments: 2</p>",
-        "pubDate": "Wed, 23 Dec 2026 04:46:16 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51018481"
+        "title": "Companies Race to Make Their Cochlear Implants Invisible",
+        "link": "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
+        "description": "<p>Article URL: <a href=\"https://spectrum.ieee.org/fully-implantable-cochlear-implant-device\">https://spectrum.ieee.org/fully-implantable-cochlear-implant-device</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51022222\">https://news.ycombinator.com/item?id=51022222</a></p>\n<p>Points: 5</p>\n<p># Comments: 2</p>",
+        "pubDate": "Wed, 23 Dec 2026 12:36:47 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51022222"
+      },
+      {
+        "title": "The UK Web Archive: continuing our work behind the scenes",
+        "link": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+        "description": "<p>Article URL: <a href=\"https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes\">https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51022194\">https://news.ycombinator.com/item?id=51022194</a></p>\n<p>Points: 13</p>\n<p># Comments: 1</p>",
+        "pubDate": "Wed, 23 Dec 2026 12:33:51 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51022194"
+      },
+      {
+        "title": "Building a Flying Whale",
+        "link": "https://uzupan.com/projects/flying-whale/",
+        "description": "<p>Article URL: <a href=\"https://uzupan.com/projects/flying-whale/\">https://uzupan.com/projects/flying-whale/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51021960\">https://news.ycombinator.com/item?id=51021960</a></p>\n<p>Points: 13</p>\n<p># Comments: 4</p>",
+        "pubDate": "Wed, 23 Dec 2026 12:14:13 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51021960"
+      },
+      {
+        "title": "Show HN: Cubicles",
+        "link": "https://karimmaassen.com/cubicles/",
+        "description": "<p>A little web game that I designed 15 years ago (...) but finally got to build it thanks to AI (sigh). Heavily inspired by Yoshi's Cookie, for those who remember.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51021826\">https://news.ycombinator.com/item?id=51021826</a></p>\n<p>Points: 15</p>\n<p># Comments: 10</p>",
+        "pubDate": "Wed, 23 Dec 2026 11:58:33 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51021826"
+      },
+      {
+        "title": "We found two security vulnerabilities in PewDiePie's Odysseus AI workspace",
+        "link": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+        "description": "<p>Article URL: <a href=\"https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace\">https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51021662\">https://news.ycombinator.com/item?id=51021662</a></p>\n<p>Points: 29</p>\n<p># Comments: 29</p>",
+        "pubDate": "Wed, 23 Dec 2026 11:41:05 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51021662"
+      },
+      {
+        "title": "Ask HN: What is your experience with DeepSeek harness?",
+        "link": "https://news.ycombinator.com/item?id=51021542",
+        "description": "<p>It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51021542\">https://news.ycombinator.com/item?id=51021542</a></p>\n<p>Points: 48</p>\n<p># Comments: 35</p>",
+        "pubDate": "Wed, 23 Dec 2026 11:29:39 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51021542"
+      },
+      {
+        "title": "How the Clipboard Works (2022)",
+        "link": "https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/",
+        "description": "<p>Article URL: <a href=\"https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/\">https://whynothugo.nl/journal/2022/10/21/how-the-clipboard-works/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51021098\">https://news.ycombinator.com/item?id=51021098</a></p>\n<p>Points: 30</p>\n<p># Comments: 3</p>",
+        "pubDate": "Wed, 23 Dec 2026 10:34:21 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51021098"
+      },
+      {
+        "title": "The PhD System in Mathematics",
+        "link": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+        "description": "<p>Article URL: <a href=\"https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/\">https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51020661\">https://news.ycombinator.com/item?id=51020661</a></p>\n<p>Points: 78</p>\n<p># Comments: 41</p>",
+        "pubDate": "Wed, 23 Dec 2026 09:36:47 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51020661"
+      },
+      {
+        "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+        "link": "https://news.ycombinator.com/item?id=51020354",
+        "description": "<p>I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.<p>AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side.  It'll be more than just the everything app - there will no longer be any apps at all, let alone banking apps or chat apps. All your messages with your friends and family, and all your payments and banking, will be mediated through AI-as-the-interface.<p>Pretty exciting to think of most layers of abstraction in software melting away, replaced by a single intelligent software layer operating in pure machine language - just think of the performance gains!<p>But I can also see that the good intentions of \"AI safety\" could be paving the way to a dystopian future. It's interesting how safety often leads to more centralization and control.<p>Let's imagine the industry comes up with a DMCA-style setup where only a blessed class of \"safe\" AI models get to run as the interface / OS on your devices.<p>Now only the \"safe\" AI models are allowed to mediate all of your tools and interactions by default, and you have no real choice. And why not? It'll be amazingly convenient anyway, too convenient not to go along with this in the long run.<p>But over time AI safety is sure to get more and more rigorous... the guardrails are sure to get more and more strict...<p>And suddenly you're in a world where you can't message your friend a slightly raunchy joke, or swear out loud after stubbing your toe. If you do, your AI/OS will switch to full refusal mode and you'll be locked out of your device for hours.<p>Refusals in chat will eventually become refusals of access to computers and the internet.<p>When and if AI ever becomes our primary interface with tech (and the world), what happens when AI's safety policies and guardrails become constraints on our freedom of thought and expression? What happens when AI safety shifts from governing AI behavior to governing human behavior?<p>I wonder what we can do besides supporting a future of open weights and open source models - will AI safety itself have limits? Will we eventually consider AI safety & guardrails a breach of the duty of carriage?<p>If AI is the speaker or the medium, restrictions on its speech may eventually become restrictions on our intellectual freedom.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51020354\">https://news.ycombinator.com/item?id=51020354</a></p>\n<p>Points: 216</p>\n<p># Comments: 131</p>",
+        "pubDate": "Wed, 23 Dec 2026 08:57:45 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51020354"
+      },
+      {
+        "title": "Tell HN: Claude Is Stopping My Everything",
+        "link": "https://news.ycombinator.com/item?id=51019938",
+        "description": "<p>Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier.<p>I have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.<p>There's no reason that I should have to fight with tools to do basic things in nigh 2027. Share your frustrations, I need the cathartic release.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51019938\">https://news.ycombinator.com/item?id=51019938</a></p>\n<p>Points: 700</p>\n<p># Comments: 250</p>",
+        "pubDate": "Wed, 23 Dec 2026 08:07:08 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51019938"
+      },
+      {
+        "title": "Microsoft's 1.4B Buildings",
+        "link": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+        "description": "<p>Article URL: <a href=\"https://tech.marksblogg.com/ms-buildings-2026-11.html\">https://tech.marksblogg.com/ms-buildings-2026-11.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51019777\">https://news.ycombinator.com/item?id=51019777</a></p>\n<p>Points: 115</p>\n<p># Comments: 19</p>",
+        "pubDate": "Wed, 23 Dec 2026 07:44:01 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51019777"
+      },
+      {
+        "title": "Baldur's Gate II",
+        "link": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+        "description": "<p>Article URL: <a href=\"https://www.filfre.net/2026/12/baldurs-gate-ii/\">https://www.filfre.net/2026/12/baldurs-gate-ii/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51019482\">https://news.ycombinator.com/item?id=51019482</a></p>\n<p>Points: 159</p>\n<p># Comments: 63</p>",
+        "pubDate": "Wed, 23 Dec 2026 07:10:24 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51019482"
+      },
+      {
+        "title": "Using GitHub from IPv6-only hosts",
+        "link": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+        "description": "<p>Article URL: <a href=\"https://bitblueten.de/posts/2026-01-24-github-ipv6/\">https://bitblueten.de/posts/2026-01-24-github-ipv6/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51019417\">https://news.ycombinator.com/item?id=51019417</a></p>\n<p>Points: 102</p>\n<p># Comments: 45</p>",
+        "pubDate": "Wed, 23 Dec 2026 07:02:00 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51019417"
+      },
+      {
+        "title": "Targeted model compression leads to compute multipliers",
+        "link": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+        "description": "<p>Article URL: <a href=\"https://www.doubleai.com/research/compression-and-mechanistic-intervention\">https://www.doubleai.com/research/compression-and-mechanistic-intervention</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51019239\">https://news.ycombinator.com/item?id=51019239</a></p>\n<p>Points: 73</p>\n<p># Comments: 19</p>",
+        "pubDate": "Wed, 23 Dec 2026 06:36:28 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51019239"
+      },
+      {
+        "title": "Moonshot Kimi 3.2 Flash",
+        "link": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+        "description": "<p>Article URL: <a href=\"https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart\">https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51019176\">https://news.ycombinator.com/item?id=51019176</a></p>\n<p>Points: 249</p>\n<p># Comments: 72</p>",
+        "pubDate": "Wed, 23 Dec 2026 06:27:34 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51019176"
       },
       {
         "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
         "link": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-        "description": "<p>Article URL: <a href=\"https://github.com/utmapp/UTM/releases/tag/v5.0.8\">https://github.com/utmapp/UTM/releases/tag/v5.0.8</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51018472\">https://news.ycombinator.com/item?id=51018472</a></p>\n<p>Points: 23</p>\n<p># Comments: 1</p>",
+        "description": "<p>Article URL: <a href=\"https://github.com/utmapp/UTM/releases/tag/v5.0.8\">https://github.com/utmapp/UTM/releases/tag/v5.0.8</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51018472\">https://news.ycombinator.com/item?id=51018472</a></p>\n<p>Points: 253</p>\n<p># Comments: 23</p>",
         "pubDate": "Wed, 23 Dec 2026 04:44:21 +0000",
         "guid": "https://news.ycombinator.com/item?id=51018472"
       },
       {
-        "title": "WLBR is born: help us fund GIMP",
-        "link": "https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/",
-        "description": "<p>Article URL: <a href=\"https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/\">https://www.gimp.org/news/2026/12/22/gimp-non-profit-birth-donation-drive/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51018319\">https://news.ycombinator.com/item?id=51018319</a></p>\n<p>Points: 43</p>\n<p># Comments: 2</p>",
-        "pubDate": "Wed, 23 Dec 2026 04:20:28 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51018319"
-      },
-      {
-        "title": "Can decoding dog DNA explain how genes influence personality?",
-        "link": "https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality",
-        "description": "<p>Article URL: <a href=\"https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality\">https://news.arizona.edu/news/can-decoding-doggie-dna-explain-how-genes-influence-personality</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51018215\">https://news.ycombinator.com/item?id=51018215</a></p>\n<p>Points: 17</p>\n<p># Comments: 7</p>",
-        "pubDate": "Wed, 23 Dec 2026 04:04:57 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51018215"
-      },
-      {
         "title": "The bitter lesson is still upon us",
         "link": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-        "description": "<p>Article URL: <a href=\"https://plicara.ai/essays/bitter-lesson-still-upon-us/\">https://plicara.ai/essays/bitter-lesson-still-upon-us/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51017768\">https://news.ycombinator.com/item?id=51017768</a></p>\n<p>Points: 46</p>\n<p># Comments: 10</p>",
+        "description": "<p>Article URL: <a href=\"https://plicara.ai/essays/bitter-lesson-still-upon-us/\">https://plicara.ai/essays/bitter-lesson-still-upon-us/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51017768\">https://news.ycombinator.com/item?id=51017768</a></p>\n<p>Points: 239</p>\n<p># Comments: 134</p>",
         "pubDate": "Wed, 23 Dec 2026 02:59:09 +0000",
         "guid": "https://news.ycombinator.com/item?id=51017768"
       },
       {
         "title": "Clint Eastwood has died",
         "link": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-        "description": "<p>Article URL: <a href=\"https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html\">https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51017091\">https://news.ycombinator.com/item?id=51017091</a></p>\n<p>Points: 434</p>\n<p># Comments: 114</p>",
+        "description": "<p>Article URL: <a href=\"https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html\">https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51017091\">https://news.ycombinator.com/item?id=51017091</a></p>\n<p>Points: 807</p>\n<p># Comments: 180</p>",
         "pubDate": "Wed, 23 Dec 2026 01:42:43 +0000",
         "guid": "https://news.ycombinator.com/item?id=51017091"
       },
       {
-        "title": "Tiny Hat Linux – the new distro for old computers",
-        "link": "https://github.com/xyproto/tinyhat",
-        "description": "<p>Article URL: <a href=\"https://github.com/xyproto/tinyhat\">https://github.com/xyproto/tinyhat</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51016887\">https://news.ycombinator.com/item?id=51016887</a></p>\n<p>Points: 49</p>\n<p># Comments: 18</p>",
-        "pubDate": "Wed, 23 Dec 2026 01:16:36 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51016887"
-      },
-      {
         "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
         "link": "https://news.ycombinator.com/item?id=51016411",
-        "description": "<p>On December 8, the page said:<p>> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<p><a href=\"https://web.archive.org/web/20261208220914/https://www.cloudflare.com/trust-hub/responsible-ai/\" rel=\"nofollow\">https://web.archive.org/web/20261208220914/https://www.cloud...</a><p>By December 15 (the next archive.org snapshot), that sentence had been removed.<p><a href=\"https://web.archive.org/web/20261215162727/https://www.cloudflare.com/trust-hub/responsible-ai/\" rel=\"nofollow\">https://web.archive.org/web/20261215162727/https://www.cloud...</a><p>Does anyone know what LLMs they're now training on customers' data?</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51016411\">https://news.ycombinator.com/item?id=51016411</a></p>\n<p>Points: 314</p>\n<p># Comments: 31</p>",
+        "description": "<p>On December 8, the page said:<p>> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<p><a href=\"https://web.archive.org/web/20261208220914/https://www.cloudflare.com/trust-hub/responsible-ai/\" rel=\"nofollow\">https://web.archive.org/web/20261208220914/https://www.cloud...</a><p>By December 15 (the next archive.org snapshot), that sentence had been removed.<p><a href=\"https://web.archive.org/web/20261215162727/https://www.cloudflare.com/trust-hub/responsible-ai/\" rel=\"nofollow\">https://web.archive.org/web/20261215162727/https://www.cloud...</a><p>Does anyone know what LLMs they're now training on customers' data?</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51016411\">https://news.ycombinator.com/item?id=51016411</a></p>\n<p>Points: 631</p>\n<p># Comments: 69</p>",
         "pubDate": "Wed, 23 Dec 2026 00:28:03 +0000",
         "guid": "https://news.ycombinator.com/item?id=51016411"
       },
       {
-        "title": "What made Bell Labs special? (2012) [pdf]",
-        "link": "https://sites.stat.columbia.edu/gelman/research/published/bell.pdf",
-        "description": "<p>Article URL: <a href=\"https://sites.stat.columbia.edu/gelman/research/published/bell.pdf\">https://sites.stat.columbia.edu/gelman/research/published/bell.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51016262\">https://news.ycombinator.com/item?id=51016262</a></p>\n<p>Points: 51</p>\n<p># Comments: 33</p>",
-        "pubDate": "Wed, 23 Dec 2026 00:16:32 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51016262"
-      },
-      {
         "title": "A woman who mapped the moon",
         "link": "https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/",
-        "description": "<p>Article URL: <a href=\"https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/\">https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51016173\">https://news.ycombinator.com/item?id=51016173</a></p>\n<p>Points: 86</p>\n<p># Comments: 5</p>",
+        "description": "<p>Article URL: <a href=\"https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/\">https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51016173\">https://news.ycombinator.com/item?id=51016173</a></p>\n<p>Points: 147</p>\n<p># Comments: 10</p>",
         "pubDate": "Wed, 23 Dec 2026 00:08:06 +0000",
         "guid": "https://news.ycombinator.com/item?id=51016173"
-      },
-      {
-        "title": "I love you, William Morris",
-        "link": "https://www.deadlanguagesociety.com/p/i-love-you-william-morris",
-        "description": "<p>Article URL: <a href=\"https://www.deadlanguagesociety.com/p/i-love-you-william-morris\">https://www.deadlanguagesociety.com/p/i-love-you-william-morris</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51016158\">https://news.ycombinator.com/item?id=51016158</a></p>\n<p>Points: 45</p>\n<p># Comments: 7</p>",
-        "pubDate": "Wed, 23 Dec 2026 00:06:52 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51016158"
-      },
-      {
-        "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-        "link": "https://tellviolet.com/",
-        "description": "<p>Article URL: <a href=\"https://tellviolet.com/\">https://tellviolet.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51015197\">https://news.ycombinator.com/item?id=51015197</a></p>\n<p>Points: 108</p>\n<p># Comments: 50</p>",
-        "pubDate": "Tue, 22 Dec 2026 22:48:24 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51015197"
-      },
-      {
-        "title": "Forgejo source repository compromised by disgruntled contributor",
-        "link": "https://social.anoxinon.de/@Codeberg/117831508891479730",
-        "description": "<p>Article URL: <a href=\"https://social.anoxinon.de/@Codeberg/117831508891479730\">https://social.anoxinon.de/@Codeberg/117831508891479730</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51015022\">https://news.ycombinator.com/item?id=51015022</a></p>\n<p>Points: 64</p>\n<p># Comments: 5</p>",
-        "pubDate": "Tue, 22 Dec 2026 22:36:08 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51015022"
-      },
-      {
-        "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-        "link": "https://mistral.ai/pricing/",
-        "description": "<p>Article URL: <a href=\"https://mistral.ai/pricing/\">https://mistral.ai/pricing/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51014479\">https://news.ycombinator.com/item?id=51014479</a></p>\n<p>Points: 228</p>\n<p># Comments: 51</p>",
-        "pubDate": "Tue, 22 Dec 2026 22:02:33 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51014479"
-      },
-      {
-        "title": "BOOX Picco",
-        "link": "https://shop.boox.com/products/picco",
-        "description": "<p>Article URL: <a href=\"https://shop.boox.com/products/picco\">https://shop.boox.com/products/picco</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51014069\">https://news.ycombinator.com/item?id=51014069</a></p>\n<p>Points: 105</p>\n<p># Comments: 77</p>",
-        "pubDate": "Tue, 22 Dec 2026 21:37:04 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51014069"
-      },
-      {
-        "title": "The Blood programming language",
-        "link": "https://github.com/anomalyco/blood",
-        "description": "<p>Article URL: <a href=\"https://github.com/anomalyco/blood\">https://github.com/anomalyco/blood</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51013015\">https://news.ycombinator.com/item?id=51013015</a></p>\n<p>Points: 409</p>\n<p># Comments: 204</p>",
-        "pubDate": "Tue, 22 Dec 2026 20:37:35 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51013015"
-      },
-      {
-        "title": "OpenRouter Introduces \"Verified ZDR\"",
-        "link": "https://openrouter.ai/blog/announcements/verified-zdr/",
-        "description": "<p>Article URL: <a href=\"https://openrouter.ai/blog/announcements/verified-zdr/\">https://openrouter.ai/blog/announcements/verified-zdr/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51012951\">https://news.ycombinator.com/item?id=51012951</a></p>\n<p>Points: 421</p>\n<p># Comments: 189</p>",
-        "pubDate": "Tue, 22 Dec 2026 20:33:31 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51012951"
-      },
-      {
-        "title": "My challenge to everyone making TLA+ model checkers",
-        "link": "https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/",
-        "description": "<p>Article URL: <a href=\"https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/\">https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51012902\">https://news.ycombinator.com/item?id=51012902</a></p>\n<p>Points: 112</p>\n<p># Comments: 12</p>",
-        "pubDate": "Tue, 22 Dec 2026 20:30:35 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51012902"
-      },
-      {
-        "title": "Anthropic's Crypto-Notes",
-        "link": "https://github.com/anthropics/crypto-notes",
-        "description": "<p>Article URL: <a href=\"https://github.com/anthropics/crypto-notes\">https://github.com/anthropics/crypto-notes</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51012335\">https://news.ycombinator.com/item?id=51012335</a></p>\n<p>Points: 186</p>\n<p># Comments: 72</p>",
-        "pubDate": "Tue, 22 Dec 2026 19:56:29 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51012335"
-      },
-      {
-        "title": "Google got Gemini back to the frontier",
-        "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-        "description": "<p>Article URL: <a href=\"https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/\">https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51012173\">https://news.ycombinator.com/item?id=51012173</a></p>\n<p>Points: 338</p>\n<p># Comments: 151</p>",
-        "pubDate": "Tue, 22 Dec 2026 19:47:35 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51012173"
       }
     ],
     "https://simonwillison.net/atom/everything/": []
   },
-  "lastUpdated": "2026-12-23T05:46:31.683Z",
+  "lastUpdated": "2026-12-23T13:32:35.525Z",
   "stats": {
     "feeds": 2,
     "articles": 20
