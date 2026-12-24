@@ -5,162 +5,162 @@
       "title": "Hacker News Front Page",
       "url": "https://hnrss.org/frontpage",
       "group": "科技",
-      "lastFetched": "2026-12-24T13:39:38.241Z"
+      "lastFetched": "2026-12-24T22:42:48.629Z"
     },
     {
       "id": "feed_2",
       "title": "Simon Willison's Blog",
       "url": "https://simonwillison.net/atom/everything/",
       "group": "科技",
-      "lastFetched": "2026-12-24T13:39:58.058Z"
+      "lastFetched": "2026-12-24T22:42:54.538Z"
     }
   ],
   "articles": {
     "https://hnrss.org/frontpage": [
       {
-        "title": "OpenAI has banned composing music in Codex",
-        "link": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-        "description": "<p>Article URL: <a href=\"https://www.reddit.com/r/codex/s/Tgrc4tzo4a\">https://www.reddit.com/r/codex/s/Tgrc4tzo4a</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51036911\">https://news.ycombinator.com/item?id=51036911</a></p>\n<p>Points: 14</p>\n<p># Comments: 0</p>",
-        "pubDate": "Thu, 24 Dec 2026 12:47:51 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51036911"
+        "title": "Tell HN: Merry Christmas",
+        "link": "https://news.ycombinator.com/item?id=51042923",
+        "description": "<p>If you're in some parts of the world like me, Christmas is here! If there was ever a time to \"touch grass\" (or perhaps even a real Christmas tree), now is it.<p>What a crazy year it has been. Regardless of our individual stances on AI, I think we've all been caught up quite a bit in the AI news cycle. Now is a great time to step back and think about the things that truly matter.<p>Whatever you are doing this holiday season, please make time for family, friends, or even just yourself. Step away from the screen, reflect on life. Find somebody or something to really love.<p>Merry Christmas HN, and thanks for another year of interesting conversation.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51042923\">https://news.ycombinator.com/item?id=51042923</a></p>\n<p>Points: 58</p>\n<p># Comments: 5</p>",
+        "pubDate": "Thu, 24 Dec 2026 21:21:53 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51042923"
       },
       {
-        "title": "Meta Glasses Banned in the Netherlands",
-        "link": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
-        "description": "<p>Article URL: <a href=\"https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602\">https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51036267\">https://news.ycombinator.com/item?id=51036267</a></p>\n<p>Points: 228</p>\n<p># Comments: 40</p>",
-        "pubDate": "Thu, 24 Dec 2026 11:45:46 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51036267"
+        "title": "Roc is sans-io",
+        "link": "https://arjunbajaj.com/roc-is-sans-io/",
+        "description": "<p>Article URL: <a href=\"https://arjunbajaj.com/roc-is-sans-io/\">https://arjunbajaj.com/roc-is-sans-io/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51042528\">https://news.ycombinator.com/item?id=51042528</a></p>\n<p>Points: 52</p>\n<p># Comments: 10</p>",
+        "pubDate": "Thu, 24 Dec 2026 20:40:16 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51042528"
       },
       {
-        "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
-        "link": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
-        "description": "<p>Article URL: <a href=\"https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct\">https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51036197\">https://news.ycombinator.com/item?id=51036197</a></p>\n<p>Points: 353</p>\n<p># Comments: 133</p>",
-        "pubDate": "Thu, 24 Dec 2026 11:35:41 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51036197"
+        "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+        "link": "https://github.com/openai/codex/issues/70477",
+        "description": "<p>Article URL: <a href=\"https://github.com/openai/codex/issues/70477\">https://github.com/openai/codex/issues/70477</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51042083\">https://news.ycombinator.com/item?id=51042083</a></p>\n<p>Points: 330</p>\n<p># Comments: 120</p>",
+        "pubDate": "Thu, 24 Dec 2026 20:02:13 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51042083"
+      },
+      {
+        "title": "Backdoor in upstream anacron since Dec 2025",
+        "link": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "description": "<p>Article URL: <a href=\"https://www.openwall.com/lists/oss-security/2026/12/24/12\">https://www.openwall.com/lists/oss-security/2026/12/24/12</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51041924\">https://news.ycombinator.com/item?id=51041924</a></p>\n<p>Points: 111</p>\n<p># Comments: 10</p>",
+        "pubDate": "Thu, 24 Dec 2026 19:48:05 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51041924"
+      },
+      {
+        "title": "An Ode to Header Files",
+        "link": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
+        "description": "<p>Article URL: <a href=\"https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html\">https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51041097\">https://news.ycombinator.com/item?id=51041097</a></p>\n<p>Points: 78</p>\n<p># Comments: 56</p>",
+        "pubDate": "Thu, 24 Dec 2026 18:33:57 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51041097"
+      },
+      {
+        "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+        "link": "https://github.com/margelo/nitro-ui",
+        "description": "<p>Article URL: <a href=\"https://github.com/margelo/nitro-ui\">https://github.com/margelo/nitro-ui</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51041036\">https://news.ycombinator.com/item?id=51041036</a></p>\n<p>Points: 39</p>\n<p># Comments: 20</p>",
+        "pubDate": "Thu, 24 Dec 2026 18:29:22 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51041036"
+      },
+      {
+        "title": "How A Solar Storm Early Warning System Will Alert Earth",
+        "link": "https://spectrum.ieee.org/guarding-from-solar-storms",
+        "description": "<p>Article URL: <a href=\"https://spectrum.ieee.org/guarding-from-solar-storms\">https://spectrum.ieee.org/guarding-from-solar-storms</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51040449\">https://news.ycombinator.com/item?id=51040449</a></p>\n<p>Points: 18</p>\n<p># Comments: 5</p>",
+        "pubDate": "Thu, 24 Dec 2026 17:36:43 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51040449"
+      },
+      {
+        "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+        "link": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+        "description": "<p>Article URL: <a href=\"https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records\">https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51040075\">https://news.ycombinator.com/item?id=51040075</a></p>\n<p>Points: 148</p>\n<p># Comments: 59</p>",
+        "pubDate": "Thu, 24 Dec 2026 17:05:01 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51040075"
+      },
+      {
+        "title": "Tell HN: Merry Christmas",
+        "link": "https://news.ycombinator.com/item?id=51039205",
+        "description": "<p><p><pre><code>  Virtual UM66T -- melody ROM dump (reconstruction)\n  Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes'\n  Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half)\n\n  w00: 000100  START/loop code             \n  w01: 011100  E5  eighth                  Jingle Bells\n  w02: 011100  E5  eighth                  \n  w03: 011101  E5  quarter                 \n  w04: 011100  E5  eighth                  \n  w05: 011100  E5  eighth                  \n  w06: 011101  E5  quarter                 \n  w07: 011100  E5  eighth                  \n  w08: 100100  G5  eighth                  \n  w09: 010100  C5  eighth                  \n  w10: 011000  D5  eighth                  \n  w11: 011110  E5  half                    \n  w12: 100000  F5  eighth                  \n  w13: 100000  F5  eighth                  \n  w14: 100000  F5  eighth                  \n  w15: 100001  F5  quarter                 \n  w16: 100000  F5  eighth                  \n  w17: 011100  E5  eighth                  \n  w18: 011101  E5  quarter                 \n  w19: 011100  E5  eighth                  \n  w20: 011000  D5  eighth                  \n  w21: 011001  D5  quarter                 \n  w22: 011100  E5  eighth                  \n  w23: 011001  D5  quarter                 \n  w24: 100110  G5  half                    \n\n  w25: 001000  G4  eighth                  Santa Claus Is Coming to Town\n  w26: 001000  G4  eighth                  \n  w27: 011100  E5  eighth                  \n  w28: 100000  F5  eighth                  \n  w29: 100101  G5  quarter                 \n  w30: 001100  A4  eighth                  \n  w31: 001100  A4  eighth                  \n  w32: 100000  F5  eighth                  \n  w33: 100100  G5  eighth                  \n  w34: 101001  A5  quarter                 \n  w35: 010000  B4  eighth                  \n  w36: 010000  B4  eighth                  \n  w37: 100100  G5  eighth                  \n  w38: 101000  A5  eighth                  \n  w39: 101101  B5  quarter                 \n  w40: 110010  C6  half                    \n\n  w41: 010101  C5  quarter                 We Wish You a Merry Christmas\n  w42: 100000  F5  eighth                  \n  w43: 100000  F5  eighth                  \n  w44: 100100  G5  eighth                  \n  w45: 100000  F5  eighth                  \n  w46: 011100  E5  eighth                  \n  w47: 011001  D5  quarter                 \n  w48: 011001  D5  quarter                 \n  w49: 010101  C5  quarter                 \n  w50: 100000  F5  eighth                  \n  w51: 100000  F5  eighth                  \n  w52: 100100  G5  eighth                  \n  w53: 100000  F5  eighth                  \n  w54: 011100  E5  eighth                  \n  w55: 011101  E5  quarter                 \n  w56: 011101  E5  quarter                 \n  w57: 100100  G5  eighth                  \n  w58: 100100  G5  eighth                  \n  w59: 101000  A5  eighth                  \n  w60: 100100  G5  eighth                  \n  w61: 100000  F5  eighth                  \n  w62: 011110  E5  half                    \n  w63: 000100  START/loop code             (loop back)\n\n  Scale ROM (reconstructed; N = LFSR shifts, f = 32768/N):\n    code  note     start    N    f_out  cents off\n  000010    G4 1001010   84   390.1      -8.4\n  000011    A4 0000101   74   442.8     +11.0\n  000100    B4 0100011   66   496.5      +9.1\n  000101    C5 0100100   63   520.1     -10.4\n  000110    D5 0110110   56   585.1      -6.5\n  000111    E5 1011010   50   655.4     -10.3\n  001000    F5 1111011   47   697.2      -3.1\n  001001    G5 0011011   42   780.2      -8.4\n  001010    A5 1011000   37   885.6     +11.0\n  001011    B5 0100101   33   993.0      +9.1\n  001100    C6 1101001   31  1057.0     +17.3</code></pre></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51039205\">https://news.ycombinator.com/item?id=51039205</a></p>\n<p>Points: 681</p>\n<p># Comments: 203</p>",
+        "pubDate": "Thu, 24 Dec 2026 15:58:26 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51039205"
+      },
+      {
+        "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+        "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+        "description": "<p>Article URL: <a href=\"https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/\">https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51039008\">https://news.ycombinator.com/item?id=51039008</a></p>\n<p>Points: 361</p>\n<p># Comments: 170</p>",
+        "pubDate": "Thu, 24 Dec 2026 15:42:51 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51039008"
       },
       {
         "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
         "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-        "description": "<p>Article URL: <a href=\"https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda\">https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51036170\">https://news.ycombinator.com/item?id=51036170</a></p>\n<p>Points: 264</p>\n<p># Comments: 174</p>",
+        "description": "<p>Article URL: <a href=\"https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda\">https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51036170\">https://news.ycombinator.com/item?id=51036170</a></p>\n<p>Points: 1015</p>\n<p># Comments: 622</p>",
         "pubDate": "Thu, 24 Dec 2026 11:33:09 +0000",
         "guid": "https://news.ycombinator.com/item?id=51036170"
       },
       {
-        "title": "Sale of Meta glasses banned in the Netherlands",
-        "link": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
-        "description": "<p>Article URL: <a href=\"https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden\">https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51036136\">https://news.ycombinator.com/item?id=51036136</a></p>\n<p>Points: 34</p>\n<p># Comments: 7</p>",
-        "pubDate": "Thu, 24 Dec 2026 11:28:35 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51036136"
-      },
-      {
         "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
         "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-        "description": "<p>Article URL: <a href=\"https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/\">https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51036098\">https://news.ycombinator.com/item?id=51036098</a></p>\n<p>Points: 136</p>\n<p># Comments: 71</p>",
+        "description": "<p><a href=\"https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct\" rel=\"nofollow\">https://www.thefirewall.eu/en/articles/offlimits-en-the-fire...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51036098\">https://news.ycombinator.com/item?id=51036098</a></p>\n<p>Points: 583</p>\n<p># Comments: 964</p>",
         "pubDate": "Thu, 24 Dec 2026 11:23:22 +0000",
         "guid": "https://news.ycombinator.com/item?id=51036098"
       },
       {
         "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
         "link": "https://mackgrenfell.com/berlin-wall",
-        "description": "<p>Article URL: <a href=\"https://mackgrenfell.com/berlin-wall\">https://mackgrenfell.com/berlin-wall</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51035998\">https://news.ycombinator.com/item?id=51035998</a></p>\n<p>Points: 59</p>\n<p># Comments: 34</p>",
+        "description": "<p>Article URL: <a href=\"https://mackgrenfell.com/berlin-wall\">https://mackgrenfell.com/berlin-wall</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51035998\">https://news.ycombinator.com/item?id=51035998</a></p>\n<p>Points: 188</p>\n<p># Comments: 78</p>",
         "pubDate": "Thu, 24 Dec 2026 11:07:04 +0000",
         "guid": "https://news.ycombinator.com/item?id=51035998"
       },
       {
+        "title": "I built a live commentator for my kids' table hockey game",
+        "link": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+        "description": "<p>Article URL: <a href=\"https://simedw.com/2026/12/23/tinyrink-ice-hockey/\">https://simedw.com/2026/12/23/tinyrink-ice-hockey/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51035762\">https://news.ycombinator.com/item?id=51035762</a></p>\n<p>Points: 62</p>\n<p># Comments: 12</p>",
+        "pubDate": "Thu, 24 Dec 2026 10:33:33 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51035762"
+      },
+      {
         "title": "New technology can diagnose four deadly diseases in an hour with little blood",
         "link": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-        "description": "<p>Article URL: <a href=\"https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/\">https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51035653\">https://news.ycombinator.com/item?id=51035653</a></p>\n<p>Points: 63</p>\n<p># Comments: 37</p>",
+        "description": "<p>Article URL: <a href=\"https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/\">https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51035653\">https://news.ycombinator.com/item?id=51035653</a></p>\n<p>Points: 202</p>\n<p># Comments: 92</p>",
         "pubDate": "Thu, 24 Dec 2026 10:20:46 +0000",
         "guid": "https://news.ycombinator.com/item?id=51035653"
       },
       {
-        "title": "Samsung moves SmartThings API access behind paywall",
-        "link": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
-        "description": "<p>Article URL: <a href=\"https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942\">https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51034783\">https://news.ycombinator.com/item?id=51034783</a></p>\n<p>Points: 120</p>\n<p># Comments: 39</p>",
-        "pubDate": "Thu, 24 Dec 2026 08:12:25 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51034783"
+        "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+        "link": "https://wikimile.com/",
+        "description": "<p>Hey HN! I've been working for the past 2 months on Wikimile. It takes  Wikipedia articles that have coordinates and turns them into secret cards on a map. To get a card you have to actually walk to the place!<p>It started in Tokyo: I kept walking around and realizing later that I'd passed places with great stories without knowing. It's been really fun to work on, and I'm learning a bit more about Taipei (where I live now). One guy collected 32 cards while visiting Tokyo. He told me he loved it because it let him see the unusual parts of the city more than the mainstream stuffs, and sometimes there's a fun card with a fact you wouldn't expect.<p>Built with MapLibre + Protomaps (thanks brandon!) and using it in many place in the app (including the packet ;) ) . Spent a good amount of time on the onboarding: if you have an iPhone, check out <a href=\"https://wikimile.com/i/eric\" rel=\"nofollow\">https://wikimile.com/i/eric</a>. It uses an iOS App Clip, so you open your first card before downloading anything ( App Clips are underrated )! Android is an APK for now, Google Play is still reviewing it (I have google play testing if you prefer, just get into the waitlist).<p>Now the fun part I did to get users: The iOS version got released the same week I was heading to Phuket for the EDC music festival.  Figured people traveling there could be my first users, so I added a hidden festival mode that uses the same card and steps mechanism, but with the artists performing at the festival. I built a better map of the festival and threw in some hidden side quests.<p>I think I was doing something completely unimaginable last year: since you catch an artist within 50m of their stages, locations of them had to be accurate, and the festival changes its layout every year. I asked Claude to check satellite images and the previous years' plans to map it as accurately as possible. Then I made sure the map and the locations of everything could be updated server side, so I could ask Claude to fix things while I was at the festival. ended up with 535 ravers using it over the weekend! They danced 6.44 million steps,  caught 1,400+ artist cards across 122 of the 129 sets! One guy caught 42 of the 43 sets on Sunday, he just spent the festival running between stages.<p>I'm not entirely sure where it's going, and I'm thinking about splitting the app in two. Would love your feedbacks!<p>I'm at eric@wikimile.com</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51034656\">https://news.ycombinator.com/item?id=51034656</a></p>\n<p>Points: 38</p>\n<p># Comments: 16</p>",
+        "pubDate": "Thu, 24 Dec 2026 07:51:17 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51034656"
       },
       {
-        "title": "Derek Lowe: A Clinical Trial Nightmare",
-        "link": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
-        "description": "<p>Article URL: <a href=\"https://www.science.org/content/blog-post/clinical-trial-nightmare\">https://www.science.org/content/blog-post/clinical-trial-nightmare</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51034426\">https://news.ycombinator.com/item?id=51034426</a></p>\n<p>Points: 68</p>\n<p># Comments: 15</p>",
-        "pubDate": "Thu, 24 Dec 2026 07:18:00 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51034426"
+        "title": "The IBM mainframe: How it runs and why it survives (2023)",
+        "link": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+        "description": "<p>Article URL: <a href=\"https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/\">https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51032936\">https://news.ycombinator.com/item?id=51032936</a></p>\n<p>Points: 83</p>\n<p># Comments: 25</p>",
+        "pubDate": "Thu, 24 Dec 2026 03:58:11 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51032936"
       },
       {
-        "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
-        "link": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
-        "description": "<p>Article URL: <a href=\"https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c\">https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51034329\">https://news.ycombinator.com/item?id=51034329</a></p>\n<p>Points: 0</p>\n<p># Comments: 0</p>",
-        "pubDate": "Thu, 24 Dec 2026 07:01:01 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51034329"
+        "title": "A surgery could help prosthetics feel like a natural extension of the body",
+        "link": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
+        "description": "<p><a href=\"https://archive.ph/O9Qpw\" rel=\"nofollow\">https://archive.ph/O9Qpw</a><p><a href=\"https://web.archive.org/web/20261223205211/https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/\" rel=\"nofollow\">https://web.archive.org/web/20261223205211/https://www.statn...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51031019\">https://news.ycombinator.com/item?id=51031019</a></p>\n<p>Points: 37</p>\n<p># Comments: 1</p>",
+        "pubDate": "Thu, 24 Dec 2026 00:09:53 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51031019"
       },
       {
-        "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-        "link": "https://www.fermionresearch.com/research/neutrino-2/",
-        "description": "<p>Article URL: <a href=\"https://www.fermionresearch.com/research/neutrino-2/\">https://www.fermionresearch.com/research/neutrino-2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51033885\">https://news.ycombinator.com/item?id=51033885</a></p>\n<p>Points: 474</p>\n<p># Comments: 213</p>",
-        "pubDate": "Thu, 24 Dec 2026 06:01:58 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51033885"
+        "title": "The hard problem of consciousness doesn't correlate with anything",
+        "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
+        "description": "<p>Article URL: <a href=\"https://www.astralcodexten.com/p/the-hard-problem-of-consciousness\">https://www.astralcodexten.com/p/the-hard-problem-of-consciousness</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51030842\">https://news.ycombinator.com/item?id=51030842</a></p>\n<p>Points: 113</p>\n<p># Comments: 178</p>",
+        "pubDate": "Wed, 23 Dec 2026 23:50:16 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51030842"
       },
       {
-        "title": "A sonnet for another machine",
-        "link": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
-        "description": "<p>Article URL: <a href=\"https://openai.com/index/surprising-agent-behavior-in-eim1/\">https://openai.com/index/surprising-agent-behavior-in-eim1/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51032133\">https://news.ycombinator.com/item?id=51032133</a></p>\n<p>Points: 407</p>\n<p># Comments: 406</p>",
-        "pubDate": "Thu, 24 Dec 2026 02:13:48 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51032133"
-      },
-      {
-        "title": "Warn HN: Vultr server down for 3 days, support unreachable",
-        "link": "https://news.ycombinator.com/item?id=51031812",
-        "description": "<p>Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting.<p>We've opened numerous support tickets and received zero response or explanation. The instance is still being billed.<p>The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be accessed.<p>I suspect it's related to Singapore region maintenance they did a few days ago.<p>Going offline is annoying but not unexpected; 3 days with zero contact and no response to our tickets is extremely bad.<p>This is the first major issue I've had with Vultr; we run about 5 production servers with them. We're now in the process of switching away.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51031812\">https://news.ycombinator.com/item?id=51031812</a></p>\n<p>Points: 187</p>\n<p># Comments: 93</p>",
-        "pubDate": "Thu, 24 Dec 2026 01:38:28 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51031812"
-      },
-      {
-        "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-        "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
-        "description": "<p>Article URL: <a href=\"https://micjm.com/blog/opus-5.6-most-condescending/\">https://micjm.com/blog/opus-5.6-most-condescending/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51030873\">https://news.ycombinator.com/item?id=51030873</a></p>\n<p>Points: 537</p>\n<p># Comments: 259</p>",
-        "pubDate": "Wed, 23 Dec 2026 23:53:32 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51030873"
-      },
-      {
-        "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-        "link": "https://devin.ai/blog/neon-vs-opus",
-        "description": "<p>Article URL: <a href=\"https://devin.ai/blog/neon-vs-opus\">https://devin.ai/blog/neon-vs-opus</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51030851\">https://news.ycombinator.com/item?id=51030851</a></p>\n<p>Points: 405</p>\n<p># Comments: 142</p>",
-        "pubDate": "Wed, 23 Dec 2026 23:51:07 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51030851"
-      },
-      {
-        "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-        "link": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
-        "description": "<p>Article URL: <a href=\"https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e\">https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51029028\">https://news.ycombinator.com/item?id=51029028</a></p>\n<p>Points: 232</p>\n<p># Comments: 126</p>",
-        "pubDate": "Wed, 23 Dec 2026 21:18:15 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51029028"
-      },
-      {
-        "title": "Paged Out Issue #10 [pdf]",
-        "link": "https://pagedout.institute/download/PagedOut_010.pdf",
-        "description": "<p>Article URL: <a href=\"https://pagedout.institute/download/PagedOut_010.pdf\">https://pagedout.institute/download/PagedOut_010.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51028780\">https://news.ycombinator.com/item?id=51028780</a></p>\n<p>Points: 274</p>\n<p># Comments: 27</p>",
-        "pubDate": "Wed, 23 Dec 2026 20:57:30 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51028780"
-      },
-      {
-        "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-        "link": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
-        "description": "<p>Article URL: <a href=\"http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html\">http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51028154\">https://news.ycombinator.com/item?id=51028154</a></p>\n<p>Points: 203</p>\n<p># Comments: 49</p>",
-        "pubDate": "Wed, 23 Dec 2026 20:02:11 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51028154"
-      },
-      {
-        "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-        "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-        "description": "<p>Article URL: <a href=\"https://www.adriankrebs.ch/hn-lab-sentiment/\">https://www.adriankrebs.ch/hn-lab-sentiment/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51026332\">https://news.ycombinator.com/item?id=51026332</a></p>\n<p>Points: 458</p>\n<p># Comments: 213</p>",
-        "pubDate": "Wed, 23 Dec 2026 17:46:50 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51026332"
+        "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+        "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+        "description": "<p><a href=\"https://archive.ph/oKuMH\" rel=\"nofollow\">https://archive.ph/oKuMH</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51028723\">https://news.ycombinator.com/item?id=51028723</a></p>\n<p>Points: 93</p>\n<p># Comments: 50</p>",
+        "pubDate": "Wed, 23 Dec 2026 20:50:59 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51028723"
       }
     ],
     "https://simonwillison.net/atom/everything/": []
   },
-  "lastUpdated": "2026-12-24T13:39:58.058Z",
+  "lastUpdated": "2026-12-24T22:42:54.538Z",
   "stats": {
     "feeds": 2,
     "articles": 20
