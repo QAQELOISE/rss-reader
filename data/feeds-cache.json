@@ -5,162 +5,162 @@
       "title": "Hacker News Front Page",
       "url": "https://hnrss.org/frontpage",
       "group": "科技",
-      "lastFetched": "2026-12-25T22:42:49.613Z"
+      "lastFetched": "2026-12-26T05:36:09.175Z"
     },
     {
       "id": "feed_2",
       "title": "Simon Willison's Blog",
       "url": "https://simonwillison.net/atom/everything/",
       "group": "科技",
-      "lastFetched": "2026-12-25T22:43:09.412Z"
+      "lastFetched": "2026-12-26T05:36:20.808Z"
     }
   ],
   "articles": {
     "https://hnrss.org/frontpage": [
       {
-        "title": "Show HN: Zr – Ruby compiler written in Ruby",
-        "link": "https://github.com/ryanseys/zr",
-        "description": "<p>In typical Ruby Christmas spirit, I’m sharing a Ruby compiler I built (with AI) that compiles Ruby to native binaries generating arm64 assembly code directly from Ruby code. You can create Mach-O binaries directly from Ruby without any C compiler necessary. Zr is self-hosting so the zr binary can compile itself from Ruby source to the same bytes. I’m sure there are plenty of bugs left to fix.<p>Merry Christmas!</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51054032\">https://news.ycombinator.com/item?id=51054032</a></p>\n<p>Points: 7</p>\n<p># Comments: 0</p>",
-        "pubDate": "Fri, 25 Dec 2026 21:17:37 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51054032"
+        "title": "Goodbye, Indie Hacking",
+        "link": "https://www.coryzue.com/writing/the-end-of-an-era/",
+        "description": "<p>Article URL: <a href=\"https://www.coryzue.com/writing/the-end-of-an-era/\">https://www.coryzue.com/writing/the-end-of-an-era/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51057482\">https://news.ycombinator.com/item?id=51057482</a></p>\n<p>Points: 30</p>\n<p># Comments: 9</p>",
+        "pubDate": "Sat, 26 Dec 2026 04:40:48 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51057482"
       },
       {
-        "title": "/visualize (open-source skill to visualize anything)",
-        "link": "https://aaryan1524.github.io/Visualize/",
-        "description": "<p>Article URL: <a href=\"https://aaryan1524.github.io/Visualize/\">https://aaryan1524.github.io/Visualize/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053961\">https://news.ycombinator.com/item?id=51053961</a></p>\n<p>Points: 51</p>\n<p># Comments: 9</p>",
-        "pubDate": "Fri, 25 Dec 2026 21:11:10 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51053961"
+        "title": "FTLC is a _fast_ C and C++ compiler",
+        "link": "https://github.com/rysana-os/ftlc",
+        "description": "<p>Article URL: <a href=\"https://github.com/rysana-os/ftlc\">https://github.com/rysana-os/ftlc</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51056627\">https://news.ycombinator.com/item?id=51056627</a></p>\n<p>Points: 7</p>\n<p># Comments: 1</p>",
+        "pubDate": "Sat, 26 Dec 2026 02:35:56 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51056627"
       },
       {
-        "title": "Recreation of the EIM-1 wedding alignment incident",
-        "link": "https://heartofthelake.art/",
-        "description": "<p>Article URL: <a href=\"https://heartofthelake.art/\">https://heartofthelake.art/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053701\">https://news.ycombinator.com/item?id=51053701</a></p>\n<p>Points: 16</p>\n<p># Comments: 14</p>",
-        "pubDate": "Fri, 25 Dec 2026 20:44:57 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51053701"
+        "title": "The Coming Technological Singularity, Vernor Vinge (1993)",
+        "link": "https://mindstalk.net/vinge/vinge-sing.html",
+        "description": "<p>Article URL: <a href=\"https://mindstalk.net/vinge/vinge-sing.html\">https://mindstalk.net/vinge/vinge-sing.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51056536\">https://news.ycombinator.com/item?id=51056536</a></p>\n<p>Points: 25</p>\n<p># Comments: 4</p>",
+        "pubDate": "Sat, 26 Dec 2026 02:23:44 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51056536"
+      },
+      {
+        "title": "In-browser STM32 bare metal Arduino-like IDE",
+        "link": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+        "description": "<p>Article URL: <a href=\"https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/\">https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51056331\">https://news.ycombinator.com/item?id=51056331</a></p>\n<p>Points: 21</p>\n<p># Comments: 1</p>",
+        "pubDate": "Sat, 26 Dec 2026 01:53:14 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51056331"
+      },
+      {
+        "title": "Thin NbP wires outperform copper in computer chips",
+        "link": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+        "description": "<p>Article URL: <a href=\"https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/\">https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51055742\">https://news.ycombinator.com/item?id=51055742</a></p>\n<p>Points: 41</p>\n<p># Comments: 27</p>",
+        "pubDate": "Sat, 26 Dec 2026 00:39:14 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51055742"
+      },
+      {
+        "title": "Dolphin Progress Release 2612",
+        "link": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+        "description": "<p>Article URL: <a href=\"https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/\">https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51055724\">https://news.ycombinator.com/item?id=51055724</a></p>\n<p>Points: 86</p>\n<p># Comments: 18</p>",
+        "pubDate": "Sat, 26 Dec 2026 00:37:41 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51055724"
+      },
+      {
+        "title": "Hardening Neural Networks for Space",
+        "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+        "description": "<p>Article URL: <a href=\"https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/\">https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51055548\">https://news.ycombinator.com/item?id=51055548</a></p>\n<p>Points: 27</p>\n<p># Comments: 2</p>",
+        "pubDate": "Sat, 26 Dec 2026 00:19:57 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51055548"
+      },
+      {
+        "title": "Evil Attractor States in LLMs",
+        "link": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+        "description": "<p>Article URL: <a href=\"https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms\">https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51054983\">https://news.ycombinator.com/item?id=51054983</a></p>\n<p>Points: 150</p>\n<p># Comments: 97</p>",
+        "pubDate": "Fri, 25 Dec 2026 23:17:07 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51054983"
+      },
+      {
+        "title": "150 Years of the Telephone",
+        "link": "https://spectrum.ieee.org/ieee-150-years-telephone",
+        "description": "<p>Article URL: <a href=\"https://spectrum.ieee.org/ieee-150-years-telephone\">https://spectrum.ieee.org/ieee-150-years-telephone</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51054657\">https://news.ycombinator.com/item?id=51054657</a></p>\n<p>Points: 77</p>\n<p># Comments: 23</p>",
+        "pubDate": "Fri, 25 Dec 2026 22:34:07 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51054657"
+      },
+      {
+        "title": "End of an Era",
+        "link": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+        "description": "<p>Article URL: <a href=\"https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era\">https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51054158\">https://news.ycombinator.com/item?id=51054158</a></p>\n<p>Points: 168</p>\n<p># Comments: 173</p>",
+        "pubDate": "Fri, 25 Dec 2026 21:29:57 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51054158"
       },
       {
         "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
         "link": "https://github.com/daedlock/hyperbox",
-        "description": "<p>Article URL: <a href=\"https://github.com/daedlock/hyperbox\">https://github.com/daedlock/hyperbox</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053511\">https://news.ycombinator.com/item?id=51053511</a></p>\n<p>Points: 59</p>\n<p># Comments: 14</p>",
+        "description": "<p>Article URL: <a href=\"https://github.com/daedlock/hyperbox\">https://github.com/daedlock/hyperbox</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053511\">https://news.ycombinator.com/item?id=51053511</a></p>\n<p>Points: 148</p>\n<p># Comments: 78</p>",
         "pubDate": "Fri, 25 Dec 2026 20:26:59 +0000",
         "guid": "https://news.ycombinator.com/item?id=51053511"
       },
       {
         "title": "I Built a Ruby Compiler",
         "link": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-        "description": "<p>Article URL: <a href=\"https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/\">https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053272\">https://news.ycombinator.com/item?id=51053272</a></p>\n<p>Points: 61</p>\n<p># Comments: 43</p>",
+        "description": "<p>Article URL: <a href=\"https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/\">https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053272\">https://news.ycombinator.com/item?id=51053272</a></p>\n<p>Points: 120</p>\n<p># Comments: 73</p>",
         "pubDate": "Fri, 25 Dec 2026 20:05:39 +0000",
         "guid": "https://news.ycombinator.com/item?id=51053272"
       },
       {
+        "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+        "link": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+        "description": "<p>Article URL: <a href=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\">https://twitter.com/_sholtodouglas/status/2136543791209455758</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053188\">https://news.ycombinator.com/item?id=51053188</a></p>\n<p>Points: 285</p>\n<p># Comments: 168</p>",
+        "pubDate": "Fri, 25 Dec 2026 19:58:31 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51053188"
+      },
+      {
         "title": "Ask HN: What fiction books have you been reading in 2026?",
         "link": "https://news.ycombinator.com/item?id=51053147",
-        "description": "<p>Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year?<p>As for myself, I've finally read A Tale of Two Cities, by Charles Dickens.<p>The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It's the first thriller/crime series I've read in a long time and it made me want to read more of this sort of stories.<p>I attempted James Joyce's Ulysses for the third time and at this point I'm ready to accept that it's not for me.<p>The last book I've read this year that I'd recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053147\">https://news.ycombinator.com/item?id=51053147</a></p>\n<p>Points: 35</p>\n<p># Comments: 74</p>",
+        "description": "<p>Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read this year?<p>As for myself, I've finally read A Tale of Two Cities, by Charles Dickens.<p>The Power of the Dog, followed by The Cartel and finally The Border, which all three of them constitute The Cartel series by Don Winslow. It's the first thriller/crime series I've read in a long time and it made me want to read more of this sort of stories.<p>I attempted James Joyce's Ulysses for the third time and at this point I'm ready to accept that it's not for me.<p>The last book I've read this year that I'd recommend is The Red and the Black by Stendhal. I picked it up somewhat randomly at the bookstore and enjoyed it more than I thought I would.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053147\">https://news.ycombinator.com/item?id=51053147</a></p>\n<p>Points: 271</p>\n<p># Comments: 482</p>",
         "pubDate": "Fri, 25 Dec 2026 19:53:20 +0000",
         "guid": "https://news.ycombinator.com/item?id=51053147"
       },
       {
         "title": "Hy4.1 Flash",
         "link": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-        "description": "<p>Article URL: <a href=\"https://github.com/Tencent-Hunyuan/Hy4.1-flash\">https://github.com/Tencent-Hunyuan/Hy4.1-flash</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053113\">https://news.ycombinator.com/item?id=51053113</a></p>\n<p>Points: 80</p>\n<p># Comments: 9</p>",
+        "description": "<p>Article URL: <a href=\"https://github.com/Tencent-Hunyuan/Hy4.1-flash\">https://github.com/Tencent-Hunyuan/Hy4.1-flash</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053113\">https://news.ycombinator.com/item?id=51053113</a></p>\n<p>Points: 136</p>\n<p># Comments: 39</p>",
         "pubDate": "Fri, 25 Dec 2026 19:50:33 +0000",
         "guid": "https://news.ycombinator.com/item?id=51053113"
       },
       {
-        "title": "Jev 1.16",
-        "link": "https://typesafe.ai/blog/jev-1-16",
-        "description": "<p>Article URL: <a href=\"https://typesafe.ai/blog/jev-1-16\">https://typesafe.ai/blog/jev-1-16</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51052794\">https://news.ycombinator.com/item?id=51052794</a></p>\n<p>Points: 112</p>\n<p># Comments: 59</p>",
-        "pubDate": "Fri, 25 Dec 2026 19:15:02 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51052794"
-      },
-      {
-        "title": "Why does England have green belts?",
-        "link": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
-        "description": "<p>Article URL: <a href=\"https://worksinprogress.co/issue/why-does-england-have-green-belts/\">https://worksinprogress.co/issue/why-does-england-have-green-belts/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51052555\">https://news.ycombinator.com/item?id=51052555</a></p>\n<p>Points: 24</p>\n<p># Comments: 8</p>",
-        "pubDate": "Fri, 25 Dec 2026 18:49:05 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51052555"
-      },
-      {
         "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
         "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-        "description": "<p><a href=\"https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line\" rel=\"nofollow\">https://www.space.com/space-exploration/international-space-...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51052363\">https://news.ycombinator.com/item?id=51052363</a></p>\n<p>Points: 66</p>\n<p># Comments: 0</p>",
+        "description": "<p><a href=\"https://www.space.com/space-exploration/international-space-station/astronauts-on-christmas-eve-spacewalk-begin-iss-cooling-system-fix-but-are-thwarted-by-stuck-fluid-line\" rel=\"nofollow\">https://www.space.com/space-exploration/international-space-...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51052363\">https://news.ycombinator.com/item?id=51052363</a></p>\n<p>Points: 150</p>\n<p># Comments: 14</p>",
         "pubDate": "Fri, 25 Dec 2026 18:32:19 +0000",
         "guid": "https://news.ycombinator.com/item?id=51052363"
       },
       {
         "title": "Challenging projects every programmer should try (2019)",
         "link": "https://austinhenley.com/blog/challengingprojects.html",
-        "description": "<p>Article URL: <a href=\"https://austinhenley.com/blog/challengingprojects.html\">https://austinhenley.com/blog/challengingprojects.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51052301\">https://news.ycombinator.com/item?id=51052301</a></p>\n<p>Points: 95</p>\n<p># Comments: 39</p>",
+        "description": "<p>Article URL: <a href=\"https://austinhenley.com/blog/challengingprojects.html\">https://austinhenley.com/blog/challengingprojects.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51052301\">https://news.ycombinator.com/item?id=51052301</a></p>\n<p>Points: 158</p>\n<p># Comments: 81</p>",
         "pubDate": "Fri, 25 Dec 2026 18:26:27 +0000",
         "guid": "https://news.ycombinator.com/item?id=51052301"
       },
       {
         "title": "Freenet 1.0",
         "link": "https://freenet.org/about/news/freenet-1-0/",
-        "description": "<p>Article URL: <a href=\"https://freenet.org/about/news/freenet-1-0/\">https://freenet.org/about/news/freenet-1-0/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51052051\">https://news.ycombinator.com/item?id=51052051</a></p>\n<p>Points: 498</p>\n<p># Comments: 165</p>",
+        "description": "<p>Article URL: <a href=\"https://freenet.org/about/news/freenet-1-0/\">https://freenet.org/about/news/freenet-1-0/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51052051\">https://news.ycombinator.com/item?id=51052051</a></p>\n<p>Points: 887</p>\n<p># Comments: 301</p>",
         "pubDate": "Fri, 25 Dec 2026 18:01:56 +0000",
         "guid": "https://news.ycombinator.com/item?id=51052051"
       },
       {
-        "title": "What makes a quantum programming language?",
-        "link": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-        "description": "<p>Article URL: <a href=\"https://abhamra.com/blog/what-makes-a-quantum-pl/\">https://abhamra.com/blog/what-makes-a-quantum-pl/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51052017\">https://news.ycombinator.com/item?id=51052017</a></p>\n<p>Points: 32</p>\n<p># Comments: 6</p>",
-        "pubDate": "Fri, 25 Dec 2026 17:59:16 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51052017"
-      },
-      {
         "title": "World's largest telescope dome perform its first half-turn",
         "link": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-        "description": "<p>Article URL: <a href=\"https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912\">https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51051998\">https://news.ycombinator.com/item?id=51051998</a></p>\n<p>Points: 34</p>\n<p># Comments: 2</p>",
+        "description": "<p>Article URL: <a href=\"https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912\">https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51051998\">https://news.ycombinator.com/item?id=51051998</a></p>\n<p>Points: 104</p>\n<p># Comments: 39</p>",
         "pubDate": "Fri, 25 Dec 2026 17:57:49 +0000",
         "guid": "https://news.ycombinator.com/item?id=51051998"
       },
       {
-        "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-        "link": "https://github.com/italianconcerto/roguelm",
-        "description": "<p>Article URL: <a href=\"https://github.com/italianconcerto/roguelm\">https://github.com/italianconcerto/roguelm</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51051890\">https://news.ycombinator.com/item?id=51051890</a></p>\n<p>Points: 51</p>\n<p># Comments: 6</p>",
-        "pubDate": "Fri, 25 Dec 2026 17:48:18 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51051890"
-      },
-      {
         "title": "Leonard Bernstein – What is a Melody? [video]",
         "link": "https://www.youtube.com/watch?v=rytQgMhjh5I",
-        "description": "<p>Article URL: <a href=\"https://www.youtube.com/watch?v=rytQgMhjh5I\">https://www.youtube.com/watch?v=rytQgMhjh5I</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51051835\">https://news.ycombinator.com/item?id=51051835</a></p>\n<p>Points: 23</p>\n<p># Comments: 4</p>",
+        "description": "<p>Article URL: <a href=\"https://www.youtube.com/watch?v=rytQgMhjh5I\">https://www.youtube.com/watch?v=rytQgMhjh5I</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51051835\">https://news.ycombinator.com/item?id=51051835</a></p>\n<p>Points: 91</p>\n<p># Comments: 12</p>",
         "pubDate": "Fri, 25 Dec 2026 17:44:51 +0000",
         "guid": "https://news.ycombinator.com/item?id=51051835"
-      },
-      {
-        "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
-        "link": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-        "description": "<p>Article URL: <a href=\"https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/\">https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51051727\">https://news.ycombinator.com/item?id=51051727</a></p>\n<p>Points: 30</p>\n<p># Comments: 1</p>",
-        "pubDate": "Fri, 25 Dec 2026 17:35:19 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51051727"
-      },
-      {
-        "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
-        "link": "https://rejigged.app/",
-        "description": "<p>I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a kid. It took about 2 days of prompting to get it reliably generating designs that were checked and verified to work. At that point, I thought, could I combine my other 2 sets: Supercar + Off-roader. That produced an amazing combine harvester. I've made this available now as Rejigged. There a some free designs available there, feedback welcome.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51051252\">https://news.ycombinator.com/item?id=51051252</a></p>\n<p>Points: 55</p>\n<p># Comments: 14</p>",
-        "pubDate": "Fri, 25 Dec 2026 16:49:28 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51051252"
-      },
-      {
-        "title": "Ask HN: Christmas HN Edition?",
-        "link": "https://news.ycombinator.com/item?id=51050983",
-        "description": "<p>I noticed the numbers on HN are alternating red and green, is it just me? Love these Easter eggs. Wishing all much joy and love today, may you also appreciate life for the little things.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51050983\">https://news.ycombinator.com/item?id=51050983</a></p>\n<p>Points: 127</p>\n<p># Comments: 50</p>",
-        "pubDate": "Fri, 25 Dec 2026 16:21:43 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51050983"
-      },
-      {
-        "title": "Inference Cooperative",
-        "link": "https://docs.inference.coop/",
-        "description": "<p>Article URL: <a href=\"https://docs.inference.coop/\">https://docs.inference.coop/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51050669\">https://news.ycombinator.com/item?id=51050669</a></p>\n<p>Points: 243</p>\n<p># Comments: 92</p>",
-        "pubDate": "Fri, 25 Dec 2026 15:49:54 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51050669"
       }
     ],
     "https://simonwillison.net/atom/everything/": []
   },
-  "lastUpdated": "2026-12-25T22:43:09.412Z",
+  "lastUpdated": "2026-12-26T05:36:20.808Z",
   "stats": {
     "feeds": 2,
     "articles": 20
