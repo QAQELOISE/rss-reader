@@ -5,162 +5,162 @@
       "title": "Hacker News Front Page",
       "url": "https://hnrss.org/frontpage",
       "group": "科技",
-      "lastFetched": "2026-12-27T05:26:53.837Z"
+      "lastFetched": "2026-12-27T12:59:29.055Z"
     },
     {
       "id": "feed_2",
       "title": "Simon Willison's Blog",
       "url": "https://simonwillison.net/atom/everything/",
       "group": "科技",
-      "lastFetched": "2026-12-27T05:26:58.715Z"
+      "lastFetched": "2026-12-27T12:59:49.249Z"
     }
   ],
   "articles": {
     "https://hnrss.org/frontpage": [
       {
+        "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+        "link": "https://eprint.iacr.org/2026/3595",
+        "description": "<p>Article URL: <a href=\"https://eprint.iacr.org/2026/3595\">https://eprint.iacr.org/2026/3595</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51072633\">https://news.ycombinator.com/item?id=51072633</a></p>\n<p>Points: 95</p>\n<p># Comments: 23</p>",
+        "pubDate": "Sun, 27 Dec 2026 11:10:56 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51072633"
+      },
+      {
+        "title": "He was one of the World's most wanted men. So he bought a west African country",
+        "link": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+        "description": "<p>Article URL: <a href=\"https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone\">https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51072509\">https://news.ycombinator.com/item?id=51072509</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+        "pubDate": "Sun, 27 Dec 2026 10:48:46 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51072509"
+      },
+      {
+        "title": "Asahi Linux Progress Linux 7.4",
+        "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
+        "description": "<p>Article URL: <a href=\"https://asahilinux.org/2026/12/progress-report-7-4/\">https://asahilinux.org/2026/12/progress-report-7-4/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51072336\">https://news.ycombinator.com/item?id=51072336</a></p>\n<p>Points: 94</p>\n<p># Comments: 45</p>",
+        "pubDate": "Sun, 27 Dec 2026 10:13:54 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51072336"
+      },
+      {
+        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "link": "https://www.nippon.com/en/articles/-/58275",
+        "description": "<p>Article URL: <a href=\"https://www.nippon.com/en/articles/-/58275\">https://www.nippon.com/en/articles/-/58275</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51072023\">https://news.ycombinator.com/item?id=51072023</a></p>\n<p>Points: 158</p>\n<p># Comments: 107</p>",
+        "pubDate": "Sun, 27 Dec 2026 09:16:39 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51072023"
+      },
+      {
+        "title": "Dav1d 1.6.0 Concorde",
+        "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+        "description": "<p>Article URL: <a href=\"https://jbkempf.com/blog/2026/dav1d-1.6.0/\">https://jbkempf.com/blog/2026/dav1d-1.6.0/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51071146\">https://news.ycombinator.com/item?id=51071146</a></p>\n<p>Points: 166</p>\n<p># Comments: 34</p>",
+        "pubDate": "Sun, 27 Dec 2026 06:48:48 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51071146"
+      },
+      {
+        "title": "Stryker – What is mutation testing?",
+        "link": "https://stryker-mutator.io/docs/",
+        "description": "<p>Article URL: <a href=\"https://stryker-mutator.io/docs/\">https://stryker-mutator.io/docs/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51071138\">https://news.ycombinator.com/item?id=51071138</a></p>\n<p>Points: 60</p>\n<p># Comments: 32</p>",
+        "pubDate": "Sun, 27 Dec 2026 06:47:44 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51071138"
+      },
+      {
+        "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+        "link": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "description": "<p>Article URL: <a href=\"https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html\">https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070459\">https://news.ycombinator.com/item?id=51070459</a></p>\n<p>Points: 69</p>\n<p># Comments: 30</p>",
+        "pubDate": "Sun, 27 Dec 2026 04:46:00 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51070459"
+      },
+      {
         "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
         "link": "https://tianxingwu.github.io/pages/WorldFlow/",
-        "description": "<p>Article URL: <a href=\"https://tianxingwu.github.io/pages/WorldFlow/\">https://tianxingwu.github.io/pages/WorldFlow/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070392\">https://news.ycombinator.com/item?id=51070392</a></p>\n<p>Points: 3</p>\n<p># Comments: 0</p>",
+        "description": "<p>Article URL: <a href=\"https://tianxingwu.github.io/pages/WorldFlow/\">https://tianxingwu.github.io/pages/WorldFlow/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070392\">https://news.ycombinator.com/item?id=51070392</a></p>\n<p>Points: 84</p>\n<p># Comments: 7</p>",
         "pubDate": "Sun, 27 Dec 2026 04:36:46 +0000",
         "guid": "https://news.ycombinator.com/item?id=51070392"
       },
       {
-        "title": "New Model Decay",
-        "link": "https://jeremycai.com/writing/new-model-decay",
-        "description": "<p>Article URL: <a href=\"https://jeremycai.com/writing/new-model-decay\">https://jeremycai.com/writing/new-model-decay</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070318\">https://news.ycombinator.com/item?id=51070318</a></p>\n<p>Points: 9</p>\n<p># Comments: 3</p>",
-        "pubDate": "Sun, 27 Dec 2026 04:25:33 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51070318"
-      },
-      {
-        "title": "OSAI Defense: AI You Control, Not AI That Controls You",
-        "link": "https://osaidefense.org/",
-        "description": "<p>Article URL: <a href=\"https://osaidefense.org/\">https://osaidefense.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070257\">https://news.ycombinator.com/item?id=51070257</a></p>\n<p>Points: 8</p>\n<p># Comments: 0</p>",
-        "pubDate": "Sun, 27 Dec 2026 04:16:32 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51070257"
-      },
-      {
-        "title": "Parrot – Find tests that pass without testing anything",
-        "link": "https://github.com/ghassan-gaidi/parrot",
-        "description": "<p>Article URL: <a href=\"https://github.com/ghassan-gaidi/parrot\">https://github.com/ghassan-gaidi/parrot</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070233\">https://news.ycombinator.com/item?id=51070233</a></p>\n<p>Points: 6</p>\n<p># Comments: 0</p>",
-        "pubDate": "Sun, 27 Dec 2026 04:11:48 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51070233"
-      },
-      {
         "title": "Dither is a programming language for creative coding",
         "link": "https://dither-lang.netlify.app/",
-        "description": "<p>Article URL: <a href=\"https://dither-lang.netlify.app/\">https://dither-lang.netlify.app/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070142\">https://news.ycombinator.com/item?id=51070142</a></p>\n<p>Points: 14</p>\n<p># Comments: 2</p>",
+        "description": "<p>Article URL: <a href=\"https://dither-lang.netlify.app/\">https://dither-lang.netlify.app/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070142\">https://news.ycombinator.com/item?id=51070142</a></p>\n<p>Points: 110</p>\n<p># Comments: 24</p>",
         "pubDate": "Sun, 27 Dec 2026 03:57:34 +0000",
         "guid": "https://news.ycombinator.com/item?id=51070142"
       },
       {
-        "title": "Meta-Review Identifies What Works and What Doesn't, to Reduce Crime and Violence",
+        "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
         "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-        "description": "<p>Article URL: <a href=\"https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and\">https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070087\">https://news.ycombinator.com/item?id=51070087</a></p>\n<p>Points: 8</p>\n<p># Comments: 5</p>",
+        "description": "<p>Article URL: <a href=\"https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and\">https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51070087\">https://news.ycombinator.com/item?id=51070087</a></p>\n<p>Points: 119</p>\n<p># Comments: 155</p>",
         "pubDate": "Sun, 27 Dec 2026 03:47:52 +0000",
         "guid": "https://news.ycombinator.com/item?id=51070087"
       },
       {
-        "title": "Ask HN: How Would AI Smell?",
-        "link": "https://news.ycombinator.com/item?id=51069669",
-        "description": "<p>If we're trying to achieve omnimodal ASI, how would it know what smells are in a room?<p>Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology?</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51069669\">https://news.ycombinator.com/item?id=51069669</a></p>\n<p>Points: 41</p>\n<p># Comments: 49</p>",
-        "pubDate": "Sun, 27 Dec 2026 02:48:26 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51069669"
-      },
-      {
-        "title": "Show HN: An ESP32 Car Gauge",
-        "link": "https://github.com/zhengnanli/round-gauge",
-        "description": "<p>Article URL: <a href=\"https://github.com/zhengnanli/round-gauge\">https://github.com/zhengnanli/round-gauge</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51069573\">https://news.ycombinator.com/item?id=51069573</a></p>\n<p>Points: 33</p>\n<p># Comments: 8</p>",
-        "pubDate": "Sun, 27 Dec 2026 02:35:48 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51069573"
-      },
-      {
         "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
         "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
-        "description": "<p>Article URL: <a href=\"https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer\">https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51069516\">https://news.ycombinator.com/item?id=51069516</a></p>\n<p>Points: 35</p>\n<p># Comments: 8</p>",
+        "description": "<p>Article URL: <a href=\"https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer\">https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51069516\">https://news.ycombinator.com/item?id=51069516</a></p>\n<p>Points: 68</p>\n<p># Comments: 15</p>",
         "pubDate": "Sun, 27 Dec 2026 02:28:47 +0000",
         "guid": "https://news.ycombinator.com/item?id=51069516"
       },
       {
-        "title": "The Art of the Holzhausen",
-        "link": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
-        "description": "<p>Article URL: <a href=\"https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html\">https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51068052\">https://news.ycombinator.com/item?id=51068052</a></p>\n<p>Points: 48</p>\n<p># Comments: 10</p>",
-        "pubDate": "Sat, 26 Dec 2026 23:19:56 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51068052"
-      },
-      {
-        "title": "Reflections on Gandhi (1949)",
-        "link": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
-        "description": "<p>Article URL: <a href=\"https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/\">https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51067022\">https://news.ycombinator.com/item?id=51067022</a></p>\n<p>Points: 53</p>\n<p># Comments: 38</p>",
-        "pubDate": "Sat, 26 Dec 2026 21:38:21 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51067022"
+        "title": "State of Obsidian 2026",
+        "link": "https://obsidian.md/2026/",
+        "description": "<p>Article URL: <a href=\"https://obsidian.md/2026/\">https://obsidian.md/2026/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51067212\">https://news.ycombinator.com/item?id=51067212</a></p>\n<p>Points: 177</p>\n<p># Comments: 97</p>",
+        "pubDate": "Sat, 26 Dec 2026 21:54:54 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51067212"
       },
       {
         "title": "Is buffer overflow detection already clean in Qwen3-32B?",
         "link": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-        "description": "<p>Article URL: <a href=\"https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b\">https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51066798\">https://news.ycombinator.com/item?id=51066798</a></p>\n<p>Points: 141</p>\n<p># Comments: 33</p>",
+        "description": "<p>Article URL: <a href=\"https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b\">https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51066798\">https://news.ycombinator.com/item?id=51066798</a></p>\n<p>Points: 179</p>\n<p># Comments: 42</p>",
         "pubDate": "Sat, 26 Dec 2026 21:18:28 +0000",
         "guid": "https://news.ycombinator.com/item?id=51066798"
       },
       {
         "title": "UK Pirate Radio – Archive of British pirate radio stations",
         "link": "https://ukpirateradio.co.uk/",
-        "description": "<p>Article URL: <a href=\"https://ukpirateradio.co.uk/\">https://ukpirateradio.co.uk/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51066416\">https://news.ycombinator.com/item?id=51066416</a></p>\n<p>Points: 160</p>\n<p># Comments: 42</p>",
+        "description": "<p>Article URL: <a href=\"https://ukpirateradio.co.uk/\">https://ukpirateradio.co.uk/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51066416\">https://news.ycombinator.com/item?id=51066416</a></p>\n<p>Points: 204</p>\n<p># Comments: 62</p>",
         "pubDate": "Sat, 26 Dec 2026 20:44:20 +0000",
         "guid": "https://news.ycombinator.com/item?id=51066416"
       },
       {
         "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
         "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-        "description": "<p>Article URL: <a href=\"https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/\">https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51065904\">https://news.ycombinator.com/item?id=51065904</a></p>\n<p>Points: 114</p>\n<p># Comments: 5</p>",
+        "description": "<p>Article URL: <a href=\"https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/\">https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51065904\">https://news.ycombinator.com/item?id=51065904</a></p>\n<p>Points: 380</p>\n<p># Comments: 30</p>",
         "pubDate": "Sat, 26 Dec 2026 20:01:22 +0000",
         "guid": "https://news.ycombinator.com/item?id=51065904"
       },
       {
         "title": "Proxmox VE flaw lets container console users run commands as root on the host",
         "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-        "description": "<p>Article URL: <a href=\"https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063954\">https://news.ycombinator.com/item?id=51063954</a></p>\n<p>Points: 167</p>\n<p># Comments: 78</p>",
+        "description": "<p>Article URL: <a href=\"https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063954\">https://news.ycombinator.com/item?id=51063954</a></p>\n<p>Points: 207</p>\n<p># Comments: 86</p>",
         "pubDate": "Sat, 26 Dec 2026 17:35:31 +0000",
         "guid": "https://news.ycombinator.com/item?id=51063954"
       },
       {
         "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
         "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-        "description": "<p>Article URL: <a href=\"https://epoch.ai/data-insights/laptop-open-models-eci-gap\">https://epoch.ai/data-insights/laptop-open-models-eci-gap</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51062875\">https://news.ycombinator.com/item?id=51062875</a></p>\n<p>Points: 895</p>\n<p># Comments: 368</p>",
+        "description": "<p>Article URL: <a href=\"https://epoch.ai/data-insights/laptop-open-models-eci-gap\">https://epoch.ai/data-insights/laptop-open-models-eci-gap</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51062875\">https://news.ycombinator.com/item?id=51062875</a></p>\n<p>Points: 1076</p>\n<p># Comments: 421</p>",
         "pubDate": "Sat, 26 Dec 2026 16:19:19 +0000",
         "guid": "https://news.ycombinator.com/item?id=51062875"
       },
       {
-        "title": "How BART Works",
-        "link": "https://gaissmai.github.io/bart/",
-        "description": "<p>Article URL: <a href=\"https://gaissmai.github.io/bart/\">https://gaissmai.github.io/bart/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51062572\">https://news.ycombinator.com/item?id=51062572</a></p>\n<p>Points: 28</p>\n<p># Comments: 18</p>",
-        "pubDate": "Sat, 26 Dec 2026 16:00:24 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51062572"
-      },
-      {
-        "title": "Tell HN: Everyone is building something and no one is using anything",
-        "link": "https://news.ycombinator.com/item?id=51061881",
-        "description": "<p>We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it.<p>Every person that is part of a niche community or used to be the audience is now spending all their time building their own thing for their community of users to also not try because they are all building their own things.<p>All this code needs direction we are drowning in it and no one is acting as any kind of ringleader, many of these agents would be better off giving people a multiple choice list of things they want their tokens going to and letting larger scale orgs define the tasks so we could at least get something of value out on the other side.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51061881\">https://news.ycombinator.com/item?id=51061881</a></p>\n<p>Points: 1508</p>\n<p># Comments: 1072</p>",
-        "pubDate": "Sat, 26 Dec 2026 15:10:46 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51061881"
-      },
-      {
         "title": "The bitter lesson of biology: Compute doesn’t always win",
         "link": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-        "description": "<p>Article URL: <a href=\"https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology\">https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51061657\">https://news.ycombinator.com/item?id=51061657</a></p>\n<p>Points: 325</p>\n<p># Comments: 352</p>",
+        "description": "<p>Article URL: <a href=\"https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology\">https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51061657\">https://news.ycombinator.com/item?id=51061657</a></p>\n<p>Points: 414</p>\n<p># Comments: 419</p>",
         "pubDate": "Sat, 26 Dec 2026 14:51:39 +0000",
         "guid": "https://news.ycombinator.com/item?id=51061657"
       },
       {
-        "title": "London's facial recognition cameras blur the lines between security and privacy",
-        "link": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-        "description": "<p>Article URL: <a href=\"https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr\">https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51059804\">https://news.ycombinator.com/item?id=51059804</a></p>\n<p>Points: 153</p>\n<p># Comments: 168</p>",
-        "pubDate": "Sat, 26 Dec 2026 11:10:31 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51059804"
+        "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+        "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+        "description": "<p>Article URL: <a href=\"https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/\">https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51057952\">https://news.ycombinator.com/item?id=51057952</a></p>\n<p>Points: 240</p>\n<p># Comments: 71</p>",
+        "pubDate": "Sat, 26 Dec 2026 06:07:48 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51057952"
+      },
+      {
+        "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+        "link": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+        "description": "<p>Article URL: <a href=\"https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial\">https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51055663\">https://news.ycombinator.com/item?id=51055663</a></p>\n<p>Points: 330</p>\n<p># Comments: 77</p>",
+        "pubDate": "Sat, 26 Dec 2026 00:31:37 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51055663"
       }
     ],
     "https://simonwillison.net/atom/everything/": []
   },
-  "lastUpdated": "2026-12-27T05:26:58.715Z",
+  "lastUpdated": "2026-12-27T12:59:49.249Z",
   "stats": {
     "feeds": 2,
     "articles": 20
