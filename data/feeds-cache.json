@@ -5,162 +5,162 @@
       "title": "Hacker News Front Page",
       "url": "https://hnrss.org/frontpage",
       "group": "科技",
-      "lastFetched": "2026-12-28T05:55:50.025Z"
+      "lastFetched": "2026-12-28T16:14:54.273Z"
     },
     {
       "id": "feed_2",
       "title": "Simon Willison's Blog",
       "url": "https://simonwillison.net/atom/everything/",
       "group": "科技",
-      "lastFetched": "2026-12-28T05:56:09.910Z"
+      "lastFetched": "2026-12-28T16:15:07.118Z"
     }
   ],
   "articles": {
     "https://hnrss.org/frontpage": [
       {
-        "title": "Ask HN: What does AI 2.0 look like?",
-        "link": "https://news.ycombinator.com/item?id=51082303",
-        "description": "<p>Let's say that this AI bubble pops and the big players either shutdown or pivot drastically, what does the next round of AI look like (software, tools, harnesses, usage, etc..)?<p>I think about the Dot Com bubble. It had a big impact, but it's not like the web faded away, it actually got better. AI isn't going anywhere, but it might take a new shape.<p>Thoughts?</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51082303\">https://news.ycombinator.com/item?id=51082303</a></p>\n<p>Points: 4</p>\n<p># Comments: 1</p>",
-        "pubDate": "Mon, 28 Dec 2026 05:26:04 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51082303"
+        "title": "Magic the Gathering and D&D staff have unionized",
+        "link": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+        "description": "<p>Article URL: <a href=\"https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory\">https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51089303\">https://news.ycombinator.com/item?id=51089303</a></p>\n<p>Points: 19</p>\n<p># Comments: 1</p>",
+        "pubDate": "Mon, 28 Dec 2026 15:43:25 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51089303"
       },
       {
-        "title": "FM Radio Cartridge for Game Boy",
-        "link": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
-        "description": "<p>Article URL: <a href=\"https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html\">https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51081936\">https://news.ycombinator.com/item?id=51081936</a></p>\n<p>Points: 12</p>\n<p># Comments: 1</p>",
-        "pubDate": "Mon, 28 Dec 2026 04:39:26 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51081936"
+        "title": "QBasically",
+        "link": "https://www.qbasically.com/",
+        "description": "<p>Article URL: <a href=\"https://www.qbasically.com/\">https://www.qbasically.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51089265\">https://news.ycombinator.com/item?id=51089265</a></p>\n<p>Points: 14</p>\n<p># Comments: 1</p>",
+        "pubDate": "Mon, 28 Dec 2026 15:40:59 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51089265"
+      },
+      {
+        "title": "OpenSSH 10.7 Released",
+        "link": "https://www.openssh.org/releasenotes.html",
+        "description": "<p>Article URL: <a href=\"https://www.openssh.org/releasenotes.html\">https://www.openssh.org/releasenotes.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51087429\">https://news.ycombinator.com/item?id=51087429</a></p>\n<p>Points: 240</p>\n<p># Comments: 42</p>",
+        "pubDate": "Mon, 28 Dec 2026 13:41:43 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51087429"
+      },
+      {
+        "title": "Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account",
+        "link": "https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g",
+        "description": "<p>Article URL: <a href=\"https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g\">https://github.com/Cacti/cacti/security/advisories/GHSA-qpc4-4j9q-wc9g</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51087392\">https://news.ycombinator.com/item?id=51087392</a></p>\n<p>Points: 15</p>\n<p># Comments: 1</p>",
+        "pubDate": "Mon, 28 Dec 2026 13:38:58 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51087392"
+      },
+      {
+        "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+        "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+        "description": "<p>Article URL: <a href=\"https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/\">https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51086990\">https://news.ycombinator.com/item?id=51086990</a></p>\n<p>Points: 100</p>\n<p># Comments: 11</p>",
+        "pubDate": "Mon, 28 Dec 2026 13:07:00 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51086990"
+      },
+      {
+        "title": "FastAPI now supports MCP (powered by FastMCP)",
+        "link": "https://fastapi.tiangolo.com/tutorial/mcp/",
+        "description": "<p>Article URL: <a href=\"https://fastapi.tiangolo.com/tutorial/mcp/\">https://fastapi.tiangolo.com/tutorial/mcp/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51086720\">https://news.ycombinator.com/item?id=51086720</a></p>\n<p>Points: 79</p>\n<p># Comments: 21</p>",
+        "pubDate": "Mon, 28 Dec 2026 12:43:26 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51086720"
+      },
+      {
+        "title": "SomebodyGPT – Humans Replace AI",
+        "link": "https://somebodygpt.com/",
+        "description": "<p>Article URL: <a href=\"https://somebodygpt.com/\">https://somebodygpt.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51086663\">https://news.ycombinator.com/item?id=51086663</a></p>\n<p>Points: 240</p>\n<p># Comments: 122</p>",
+        "pubDate": "Mon, 28 Dec 2026 12:39:41 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51086663"
+      },
+      {
+        "title": "Anthropic is stealing researchers' work worldwide–and banning their accounts",
+        "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+        "description": "<p>Article URL: <a href=\"https://twitter.com/centendwiz/status/2137249654743941211\">https://twitter.com/centendwiz/status/2137249654743941211</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51086611\">https://news.ycombinator.com/item?id=51086611</a></p>\n<p>Points: 596</p>\n<p># Comments: 167</p>",
+        "pubDate": "Mon, 28 Dec 2026 12:36:17 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51086611"
+      },
+      {
+        "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+        "link": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+        "description": "<p>Article URL: <a href=\"https://www.sciencedaily.com/releases/2026/12/261220203223.htm\">https://www.sciencedaily.com/releases/2026/12/261220203223.htm</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51085572\">https://news.ycombinator.com/item?id=51085572</a></p>\n<p>Points: 212</p>\n<p># Comments: 65</p>",
+        "pubDate": "Mon, 28 Dec 2026 11:09:37 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51085572"
+      },
+      {
+        "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+        "link": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+        "description": "<p>Article URL: <a href=\"https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html\">https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51085553\">https://news.ycombinator.com/item?id=51085553</a></p>\n<p>Points: 136</p>\n<p># Comments: 13</p>",
+        "pubDate": "Mon, 28 Dec 2026 11:07:42 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51085553"
+      },
+      {
+        "title": "I Give Up on Games",
+        "link": "https://ivysly.com/blog/i-give-up-on-games",
+        "description": "<p>Article URL: <a href=\"https://ivysly.com/blog/i-give-up-on-games\">https://ivysly.com/blog/i-give-up-on-games</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51085372\">https://news.ycombinator.com/item?id=51085372</a></p>\n<p>Points: 345</p>\n<p># Comments: 320</p>",
+        "pubDate": "Mon, 28 Dec 2026 10:49:57 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51085372"
+      },
+      {
+        "title": "Exploring CPU Caches",
+        "link": "https://david.alvarezrosa.com/posts/exploring-cpu-caches/",
+        "description": "<p>Article URL: <a href=\"https://david.alvarezrosa.com/posts/exploring-cpu-caches/\">https://david.alvarezrosa.com/posts/exploring-cpu-caches/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51085152\">https://news.ycombinator.com/item?id=51085152</a></p>\n<p>Points: 40</p>\n<p># Comments: 7</p>",
+        "pubDate": "Mon, 28 Dec 2026 10:30:31 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51085152"
+      },
+      {
+        "title": "NetHack 5.0.1",
+        "link": "https://www.nethack.org/common/index.html",
+        "description": "<p>Article URL: <a href=\"https://www.nethack.org/common/index.html\">https://www.nethack.org/common/index.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51084462\">https://news.ycombinator.com/item?id=51084462</a></p>\n<p>Points: 134</p>\n<p># Comments: 37</p>",
+        "pubDate": "Mon, 28 Dec 2026 09:21:31 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51084462"
+      },
+      {
+        "title": "Joining Thinking Machines",
+        "link": "https://www.andyrdt.com/posts/joining-thinking-machines",
+        "description": "<p>Article URL: <a href=\"https://www.andyrdt.com/posts/joining-thinking-machines\">https://www.andyrdt.com/posts/joining-thinking-machines</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51084032\">https://news.ycombinator.com/item?id=51084032</a></p>\n<p>Points: 133</p>\n<p># Comments: 49</p>",
+        "pubDate": "Mon, 28 Dec 2026 08:42:48 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51084032"
+      },
+      {
+        "title": "I'm Exhausted",
+        "link": "https://news.ycombinator.com/item?id=51083345",
+        "description": "<p>I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this change is happening blindly. There are no rules, no order, nothing. Nobody knows who is doing what.<p>It's not just software. Life is changing too. We now talk to AI about everything and ask it for advice. If the baby runs a fever at night, we ask it what to do. We consult it for recipes. We tell it about the problems we have with our friends and get its opinion.<p>But all of this is very tiring, because it isn't natural.<p>I'll have a post on 2026 next week. I don't want to talk about AI and 2026 here, but if I can give a mini spoiler: it completely threw me off.<p>As if the loneliness of remote work wasn't enough, now AI has been added to the mix. We used to ask a coworker, and maybe spend hours looking at the problem together, trying to understand it, racking our brains. Now it's done in seconds. That's perfect, but it isn't natural. It ends relationships. At least I think so.<p>On top of all this, because of the dopamine we release in this speed, we've started working more. And not just me. I see it, I read it, everyone is worn out and bent out of shape. The industry wants this, what can we do. Everyone is shipping apps. Everyone is building something. In this environment, I can't close the computer, take a novel and a coffee, and just sit down. Even while watching a movie, I have app ideas in my head. Even while reading a book, I think maybe I should build a competitor to Goodreads. While eating, a diet app idea; while working out, a fitness app idea.<p>Ugh!<p>I'm very tired. Maybe this chaos and speed make me look productive from the outside. I have projects, ideas, products, but I'm tired. And the absurd part is that this isn't a well-earned kind of tiredness. You know, the kind where you feel satisfied and the fatigue feels sweet? It's not like that. It's plain exhaustion. Really strange. All I can say is that I'm tired. I pointed to AI as the cause, but I don't think it is. The cause is people. Our hunger, and the way we accept everything right away and rush at it as a herd. No creature other than humans is in a hurry. They have no concern other than living. We have plenty of concerns. While AI tries to soothe our troubles, it keeps producing new ones. In short, I'm very tired.<p>How are you?</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51083345\">https://news.ycombinator.com/item?id=51083345</a></p>\n<p>Points: 1740</p>\n<p># Comments: 702</p>",
+        "pubDate": "Mon, 28 Dec 2026 07:38:47 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51083345"
       },
       {
         "title": "University of Arizona Systems Down After Cybersecurity Incident",
         "link": "https://it.arizona.edu/incident",
-        "description": "<p>Article URL: <a href=\"https://it.arizona.edu/incident\">https://it.arizona.edu/incident</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51081476\">https://news.ycombinator.com/item?id=51081476</a></p>\n<p>Points: 31</p>\n<p># Comments: 3</p>",
+        "description": "<p>Article URL: <a href=\"https://it.arizona.edu/incident\">https://it.arizona.edu/incident</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51081476\">https://news.ycombinator.com/item?id=51081476</a></p>\n<p>Points: 184</p>\n<p># Comments: 17</p>",
         "pubDate": "Mon, 28 Dec 2026 03:45:35 +0000",
         "guid": "https://news.ycombinator.com/item?id=51081476"
       },
       {
-        "title": "Show HN: Multiplayer ADE for Teams Alignment",
-        "link": "https://chord.xerus.ai",
-        "description": "<p>I recently built Chord [<a href=\"https://chord.xerus.ai/\" rel=\"nofollow\">https://chord.xerus.ai/</a>], its a multiplayer ADE for teams to get first aligned before agent builds. I built this as a hobby project to help my team collaborate in agent session and parallelise work.<p>I am done with the MVP which I think I can start piloting to customers. But coming from an engineering background its difficult for me to do sales , marketing , GTM etc.<p>Founders coming from tech background how you handled sales and marketing without getting a co-founder. Or I also don't mind a co-founder but I wasn't able to find a suitable match in my circle.<p>I want tips on how to get my first customer and possible feedback on the app.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51081274\">https://news.ycombinator.com/item?id=51081274</a></p>\n<p>Points: 9</p>\n<p># Comments: 1</p>",
-        "pubDate": "Mon, 28 Dec 2026 03:23:34 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51081274"
-      },
-      {
         "title": "Writing Leads to Thinking",
         "link": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-        "description": "<p>Article URL: <a href=\"https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/\">https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51081074\">https://news.ycombinator.com/item?id=51081074</a></p>\n<p>Points: 113</p>\n<p># Comments: 17</p>",
+        "description": "<p>Article URL: <a href=\"https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/\">https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51081074\">https://news.ycombinator.com/item?id=51081074</a></p>\n<p>Points: 648</p>\n<p># Comments: 149</p>",
         "pubDate": "Mon, 28 Dec 2026 02:59:06 +0000",
         "guid": "https://news.ycombinator.com/item?id=51081074"
       },
       {
-        "title": "My Little Software Factory",
-        "link": "https://obryant.dev/p/little-software-factory/",
-        "description": "<p>Article URL: <a href=\"https://obryant.dev/p/little-software-factory/\">https://obryant.dev/p/little-software-factory/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080911\">https://news.ycombinator.com/item?id=51080911</a></p>\n<p>Points: 30</p>\n<p># Comments: 13</p>",
-        "pubDate": "Mon, 28 Dec 2026 02:42:00 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51080911"
-      },
-      {
         "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
         "link": "https://twitter.com/addyosmani/status/2137276318526148657",
-        "description": "<p>Article URL: <a href=\"https://twitter.com/addyosmani/status/2137276318526148657\">https://twitter.com/addyosmani/status/2137276318526148657</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080837\">https://news.ycombinator.com/item?id=51080837</a></p>\n<p>Points: 717</p>\n<p># Comments: 192</p>",
+        "description": "<p>Article URL: <a href=\"https://twitter.com/addyosmani/status/2137276318526148657\">https://twitter.com/addyosmani/status/2137276318526148657</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080837\">https://news.ycombinator.com/item?id=51080837</a></p>\n<p>Points: 2131</p>\n<p># Comments: 600</p>",
         "pubDate": "Mon, 28 Dec 2026 02:32:15 +0000",
         "guid": "https://news.ycombinator.com/item?id=51080837"
       },
       {
-        "title": "How to make atomically precise materials",
-        "link": "https://playground.thrice.me/mbe/",
-        "description": "<p>Article URL: <a href=\"https://playground.thrice.me/mbe/\">https://playground.thrice.me/mbe/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080516\">https://news.ycombinator.com/item?id=51080516</a></p>\n<p>Points: 10</p>\n<p># Comments: 1</p>",
-        "pubDate": "Mon, 28 Dec 2026 01:53:02 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51080516"
-      },
-      {
-        "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
-        "link": "https://arxiv.org/abs/2612.32252",
-        "description": "<p>Article URL: <a href=\"https://arxiv.org/abs/2612.32252\">https://arxiv.org/abs/2612.32252</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080492\">https://news.ycombinator.com/item?id=51080492</a></p>\n<p>Points: 62</p>\n<p># Comments: 29</p>",
-        "pubDate": "Mon, 28 Dec 2026 01:49:16 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51080492"
-      },
-      {
         "title": "Ask HN: What are you building in your Christmas holidays?",
         "link": "https://news.ycombinator.com/item?id=51080177",
-        "description": "<p>I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on!<p>Still early stage, lots of bugs included, but that's what we're building things like this for, right?<p>Video: <a href=\"https://www.youtube.com/watch?v=cS_yhG3PGwI\" rel=\"nofollow\">https://www.youtube.com/watch?v=cS_yhG3PGwI</a><p>PS: Also, belated Merry Christmas everyone!</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080177\">https://news.ycombinator.com/item?id=51080177</a></p>\n<p>Points: 61</p>\n<p># Comments: 131</p>",
+        "description": "<p>I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on!<p>Still early stage, lots of bugs included, but that's what we're building things like this for, right?<p>Video: <a href=\"https://www.youtube.com/watch?v=cS_yhG3PGwI\" rel=\"nofollow\">https://www.youtube.com/watch?v=cS_yhG3PGwI</a><p>PS: Also, belated Merry Christmas everyone!</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080177\">https://news.ycombinator.com/item?id=51080177</a></p>\n<p>Points: 192</p>\n<p># Comments: 513</p>",
         "pubDate": "Mon, 28 Dec 2026 01:14:56 +0000",
         "guid": "https://news.ycombinator.com/item?id=51080177"
       },
       {
-        "title": "Why people don't use RSS readers",
-        "link": "https://dynomight.net/feed-readers/",
-        "description": "<p>Article URL: <a href=\"https://dynomight.net/feed-readers/\">https://dynomight.net/feed-readers/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080118\">https://news.ycombinator.com/item?id=51080118</a></p>\n<p>Points: 82</p>\n<p># Comments: 40</p>",
-        "pubDate": "Mon, 28 Dec 2026 01:08:01 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51080118"
-      },
-      {
         "title": "M4 Max on Linux: up to 2.8× the battery life",
         "link": "https://axxzywastaken.github.io/aurora-feed/",
-        "description": "<p>Article URL: <a href=\"https://axxzywastaken.github.io/aurora-feed/\">https://axxzywastaken.github.io/aurora-feed/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080048\">https://news.ycombinator.com/item?id=51080048</a></p>\n<p>Points: 331</p>\n<p># Comments: 173</p>",
+        "description": "<p>Article URL: <a href=\"https://axxzywastaken.github.io/aurora-feed/\">https://axxzywastaken.github.io/aurora-feed/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51080048\">https://news.ycombinator.com/item?id=51080048</a></p>\n<p>Points: 663</p>\n<p># Comments: 331</p>",
         "pubDate": "Mon, 28 Dec 2026 00:56:44 +0000",
         "guid": "https://news.ycombinator.com/item?id=51080048"
-      },
-      {
-        "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-        "link": "https://status.ansible.community",
-        "description": "<p>Article URL: <a href=\"https://status.ansible.community\">https://status.ansible.community</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51079983\">https://news.ycombinator.com/item?id=51079983</a></p>\n<p>Points: 113</p>\n<p># Comments: 43</p>",
-        "pubDate": "Mon, 28 Dec 2026 00:46:43 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51079983"
-      },
-      {
-        "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-        "link": "https://echo.ls/smb1-ace/",
-        "description": "<p>Article URL: <a href=\"https://echo.ls/smb1-ace/\">https://echo.ls/smb1-ace/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51079811\">https://news.ycombinator.com/item?id=51079811</a></p>\n<p>Points: 63</p>\n<p># Comments: 15</p>",
-        "pubDate": "Mon, 28 Dec 2026 00:21:13 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51079811"
-      },
-      {
-        "title": "AI in 2050: Three obsessions and a utopia",
-        "link": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-        "description": "<p>Article URL: <a href=\"https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/\">https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51079804\">https://news.ycombinator.com/item?id=51079804</a></p>\n<p>Points: 83</p>\n<p># Comments: 50</p>",
-        "pubDate": "Mon, 28 Dec 2026 00:19:36 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51079804"
-      },
-      {
-        "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-        "link": "https://twitter.com/nicodalporto/status/2137242152950452287",
-        "description": "<p>Article URL: <a href=\"https://twitter.com/nicodalporto/status/2137242152950452287\">https://twitter.com/nicodalporto/status/2137242152950452287</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51079241\">https://news.ycombinator.com/item?id=51079241</a></p>\n<p>Points: 201</p>\n<p># Comments: 200</p>",
-        "pubDate": "Sun, 27 Dec 2026 23:05:55 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51079241"
-      },
-      {
-        "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
-        "link": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
-        "description": "<p>Article URL: <a href=\"https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/\">https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51079145\">https://news.ycombinator.com/item?id=51079145</a></p>\n<p>Points: 47</p>\n<p># Comments: 1</p>",
-        "pubDate": "Sun, 27 Dec 2026 22:55:25 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51079145"
-      },
-      {
-        "title": "New stool test detects 90% of colorectal cancer cases",
-        "link": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-        "description": "<p>Article URL: <a href=\"https://www.sciencedaily.com/releases/2026/12/261220230524.htm\">https://www.sciencedaily.com/releases/2026/12/261220230524.htm</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51076855\">https://news.ycombinator.com/item?id=51076855</a></p>\n<p>Points: 351</p>\n<p># Comments: 132</p>",
-        "pubDate": "Sun, 27 Dec 2026 18:46:34 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51076855"
-      },
-      {
-        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-        "link": "http://chunkofcoal.com/posts/gpu-json/",
-        "description": "<p>Article URL: <a href=\"http://chunkofcoal.com/posts/gpu-json/\">http://chunkofcoal.com/posts/gpu-json/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51075712\">https://news.ycombinator.com/item?id=51075712</a></p>\n<p>Points: 529</p>\n<p># Comments: 94</p>",
-        "pubDate": "Sun, 27 Dec 2026 16:51:00 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51075712"
-      },
-      {
-        "title": "Model_Citizens: 40th Chaos Communication Congress",
-        "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
-        "description": "<p>Article URL: <a href=\"https://events.ccc.de/congress/2026/infos/startpage.html\">https://events.ccc.de/congress/2026/infos/startpage.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51074580\">https://news.ycombinator.com/item?id=51074580</a></p>\n<p>Points: 244</p>\n<p># Comments: 112</p>",
-        "pubDate": "Sun, 27 Dec 2026 15:05:27 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51074580"
       }
     ],
     "https://simonwillison.net/atom/everything/": []
   },
-  "lastUpdated": "2026-12-28T05:56:09.910Z",
+  "lastUpdated": "2026-12-28T16:15:07.118Z",
   "stats": {
     "feeds": 2,
     "articles": 20
