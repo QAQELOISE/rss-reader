@@ -5,162 +5,162 @@
       "title": "Hacker News Front Page",
       "url": "https://hnrss.org/frontpage",
       "group": "科技",
-      "lastFetched": "2026-12-31T14:18:57.104Z"
+      "lastFetched": "2026-12-31T23:24:27.967Z"
     },
     {
       "id": "feed_2",
       "title": "Simon Willison's Blog",
       "url": "https://simonwillison.net/atom/everything/",
       "group": "科技",
-      "lastFetched": "2026-12-31T14:19:17.268Z"
+      "lastFetched": "2026-12-31T23:24:34.110Z"
     }
   ],
   "articles": {
     "https://hnrss.org/frontpage": [
       {
-        "title": "9,502 programming languages in one self-reproducing loop",
-        "link": "https://ghuntley.com/quine/",
-        "description": "<p>Article URL: <a href=\"https://ghuntley.com/quine/\">https://ghuntley.com/quine/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51132740\">https://news.ycombinator.com/item?id=51132740</a></p>\n<p>Points: 23</p>\n<p># Comments: 7</p>",
-        "pubDate": "Thu, 31 Dec 2026 13:55:13 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51132740"
+        "title": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+        "link": "https://news.ycombinator.com/item?id=51139671",
+        "description": "<p>Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA.<p>I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this.<p>I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT opus-5.6<p>Pretty much untrustable now... Maybe I'll switch to codex.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51139671\">https://news.ycombinator.com/item?id=51139671</a></p>\n<p>Points: 45</p>\n<p># Comments: 16</p>",
+        "pubDate": "Thu, 31 Dec 2026 22:33:02 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51139671"
       },
       {
-        "title": "Kimi 3.2 Flash (332B)",
-        "link": "https://twitter.com/casper_hansen_/status/2138353458055131327",
-        "description": "<p>Article URL: <a href=\"https://twitter.com/casper_hansen_/status/2138353458055131327\">https://twitter.com/casper_hansen_/status/2138353458055131327</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51132311\">https://news.ycombinator.com/item?id=51132311</a></p>\n<p>Points: 12</p>\n<p># Comments: 2</p>",
-        "pubDate": "Thu, 31 Dec 2026 13:13:51 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51132311"
+        "title": "Open Problems in History",
+        "link": "https://historyproblems.com/about",
+        "description": "<p>The list is at <a href=\"https://historyproblems.com/\" rel=\"nofollow\">https://historyproblems.com/</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51139625\">https://news.ycombinator.com/item?id=51139625</a></p>\n<p>Points: 26</p>\n<p># Comments: 5</p>",
+        "pubDate": "Thu, 31 Dec 2026 22:28:34 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51139625"
       },
       {
-        "title": "4chan has now banned real pornography site-wide",
-        "link": "https://news.ycombinator.com/item?id=51131916",
-        "description": "<p>Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan. This includes computer generated content of an identifiable person (i.e., \"deepfakes\").\n2D images, i.e., hentai and western-style illustrations are unaffected. You can still post 2D content on the appropriate NSFW boards.\nWe will be removing all \"real\" sexually explicit content from the site. You can help by reporting such content.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51131916\">https://news.ycombinator.com/item?id=51131916</a></p>\n<p>Points: 107</p>\n<p># Comments: 89</p>",
-        "pubDate": "Thu, 31 Dec 2026 12:31:39 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51131916"
+        "title": "Satoshi's miner, the PS3, and a 17-year-old memory leak",
+        "link": "https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/",
+        "description": "<p>Article URL: <a href=\"https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/\">https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51139488\">https://news.ycombinator.com/item?id=51139488</a></p>\n<p>Points: 6</p>\n<p># Comments: 0</p>",
+        "pubDate": "Thu, 31 Dec 2026 22:13:04 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51139488"
       },
       {
-        "title": "Please Do Not Install Code Generated by LLMs into GNU Packages",
-        "link": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
-        "description": "<p>Article URL: <a href=\"https://www.gnu.org/philosophy/tentative-no-llm-code.html\">https://www.gnu.org/philosophy/tentative-no-llm-code.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51131794\">https://news.ycombinator.com/item?id=51131794</a></p>\n<p>Points: 47</p>\n<p># Comments: 29</p>",
-        "pubDate": "Thu, 31 Dec 2026 12:16:33 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51131794"
+        "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+        "link": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+        "description": "<p>Article URL: <a href=\"https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions\">https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51139415\">https://news.ycombinator.com/item?id=51139415</a></p>\n<p>Points: 50</p>\n<p># Comments: 22</p>",
+        "pubDate": "Thu, 31 Dec 2026 22:05:10 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51139415"
       },
       {
-        "title": "Performance Prompts",
-        "link": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
-        "description": "<p>Article URL: <a href=\"https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html\">https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51131787\">https://news.ycombinator.com/item?id=51131787</a></p>\n<p>Points: 65</p>\n<p># Comments: 9</p>",
-        "pubDate": "Thu, 31 Dec 2026 12:15:39 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51131787"
+        "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+        "link": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+        "description": "<p>Article URL: <a href=\"https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf\">https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51139410\">https://news.ycombinator.com/item?id=51139410</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+        "pubDate": "Thu, 31 Dec 2026 22:05:00 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51139410"
       },
       {
-        "title": "I just stole $960 from the lemmy.1095.me spambots",
-        "link": "https://fedia.io/m/fediverse@lemmy.world/t/4716636",
-        "description": "<p>Article URL: <a href=\"https://fedia.io/m/fediverse@lemmy.world/t/4716636\">https://fedia.io/m/fediverse@lemmy.world/t/4716636</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51131263\">https://news.ycombinator.com/item?id=51131263</a></p>\n<p>Points: 121</p>\n<p># Comments: 14</p>",
-        "pubDate": "Thu, 31 Dec 2026 11:11:00 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51131263"
+        "title": "Ask HN: Good Alternatives to Claude?",
+        "link": "https://news.ycombinator.com/item?id=51139409",
+        "description": "<p>OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I <i>really</i> liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches.<p>Astra is currently ... <i>OK</i>, but not as good as Opus 5.5, I guess. Neon seems to be the best alternative, right? What else is there, Grok 5?</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51139409\">https://news.ycombinator.com/item?id=51139409</a></p>\n<p>Points: 25</p>\n<p># Comments: 10</p>",
+        "pubDate": "Thu, 31 Dec 2026 22:05:00 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51139409"
       },
       {
-        "title": "Tell HN: Happy New Year",
-        "link": "https://news.ycombinator.com/item?id=51130763",
-        "description": "<p>from sympy import nextprime<p>print(nextprime(2017))</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51130763\">https://news.ycombinator.com/item?id=51130763</a></p>\n<p>Points: 312</p>\n<p># Comments: 116</p>",
-        "pubDate": "Thu, 31 Dec 2026 10:11:24 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51130763"
+        "title": "Fil-C Forks",
+        "link": "https://fil-c.org/forks",
+        "description": "<p>Article URL: <a href=\"https://fil-c.org/forks\">https://fil-c.org/forks</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51139180\">https://news.ycombinator.com/item?id=51139180</a></p>\n<p>Points: 20</p>\n<p># Comments: 0</p>",
+        "pubDate": "Thu, 31 Dec 2026 21:41:33 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51139180"
       },
       {
-        "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
-        "link": "https://news.ycombinator.com/item?id=51130664",
-        "description": "<p>Inflation is coming early in 2027, at least if you pay Google for tokens. On January 1 the paid API prices for Gemini 3.8 Flash and 3.6 Flash go up by a modest 100%: input from $0.75 to $1.50 and output from $3.75 to $7.50 per 1M tokens. Caching, Batch and Priority double too, as do the Gemini 3.8 TTS models.<p>Yes, the date has been sitting on the pricing page for months, so technically we were warned. Same model, same code, same answers, twice the bill. Gemini 4 Carbon and Argon got the same treatment on December 1, so at least it's consistent.<p>Flash-Lite is spared, for now.<p>https://ai.google.dev/gemini-api/docs/pricing<p>Happy New Year.</p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51130664\">https://news.ycombinator.com/item?id=51130664</a></p>\n<p>Points: 45</p>\n<p># Comments: 15</p>",
-        "pubDate": "Thu, 31 Dec 2026 09:58:59 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51130664"
+        "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+        "link": "https://twitter.com/thdxr/status/2138493207973376212",
+        "description": "<p>Article URL: <a href=\"https://twitter.com/thdxr/status/2138493207973376212\">https://twitter.com/thdxr/status/2138493207973376212</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51138850\">https://news.ycombinator.com/item?id=51138850</a></p>\n<p>Points: 230</p>\n<p># Comments: 99</p>",
+        "pubDate": "Thu, 31 Dec 2026 21:12:35 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51138850"
       },
       {
-        "title": "ARTEX attacks and how to stop them",
-        "link": "https://stopartex.com/ttps",
-        "description": "<p>Article URL: <a href=\"https://stopartex.com/ttps\">https://stopartex.com/ttps</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51130541\">https://news.ycombinator.com/item?id=51130541</a></p>\n<p>Points: 83</p>\n<p># Comments: 55</p>",
-        "pubDate": "Thu, 31 Dec 2026 09:42:04 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51130541"
+        "title": "No One Knows What's Coming",
+        "link": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
+        "description": "<p>Article URL: <a href=\"https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/\">https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51138678\">https://news.ycombinator.com/item?id=51138678</a></p>\n<p>Points: 10</p>\n<p># Comments: 1</p>",
+        "pubDate": "Thu, 31 Dec 2026 21:00:27 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51138678"
       },
       {
-        "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-        "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-        "description": "<p>Article URL: <a href=\"https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite\">https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51130327\">https://news.ycombinator.com/item?id=51130327</a></p>\n<p>Points: 303</p>\n<p># Comments: 319</p>",
-        "pubDate": "Thu, 31 Dec 2026 09:16:33 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51130327"
+        "title": "Grok 5",
+        "link": "https://spacexsi.com/news/grok-5",
+        "description": "<p>Article URL: <a href=\"https://spacexsi.com/news/grok-5\">https://spacexsi.com/news/grok-5</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51138528\">https://news.ycombinator.com/item?id=51138528</a></p>\n<p>Points: 500</p>\n<p># Comments: 353</p>",
+        "pubDate": "Thu, 31 Dec 2026 20:43:39 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51138528"
+      },
+      {
+        "title": "Explosions, Fires, and Toxic Ethylene Oxide Release at Dow Louisiana [pdf] (2023)",
+        "link": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+        "description": "<p>Article URL: <a href=\"https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf\">https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51138194\">https://news.ycombinator.com/item?id=51138194</a></p>\n<p>Points: 43</p>\n<p># Comments: 9</p>",
+        "pubDate": "Thu, 31 Dec 2026 20:11:10 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51138194"
+      },
+      {
+        "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+        "link": "https://orlp.net/blog/anchorsort/",
+        "description": "<p>Article URL: <a href=\"https://orlp.net/blog/anchorsort/\">https://orlp.net/blog/anchorsort/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51137522\">https://news.ycombinator.com/item?id=51137522</a></p>\n<p>Points: 79</p>\n<p># Comments: 13</p>",
+        "pubDate": "Thu, 31 Dec 2026 19:20:25 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51137522"
+      },
+      {
+        "title": "River-1-Base: 2.66T-parameter open-weight model",
+        "link": "https://river.ai/river-1-base",
+        "description": "<p>Article URL: <a href=\"https://river.ai/river-1-base\">https://river.ai/river-1-base</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51136885\">https://news.ycombinator.com/item?id=51136885</a></p>\n<p>Points: 424</p>\n<p># Comments: 92</p>",
+        "pubDate": "Thu, 31 Dec 2026 18:35:42 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51136885"
+      },
+      {
+        "title": "Nimony 6.0.0 – The final evolution of Nim",
+        "link": "https://nimony.org/version_6_0_0.html",
+        "description": "<p>Article URL: <a href=\"https://nimony.org/version_6_0_0.html\">https://nimony.org/version_6_0_0.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51135159\">https://news.ycombinator.com/item?id=51135159</a></p>\n<p>Points: 136</p>\n<p># Comments: 37</p>",
+        "pubDate": "Thu, 31 Dec 2026 16:39:45 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51135159"
       },
       {
         "title": "Claude Sift Beacon Evidence",
         "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-        "description": "<p>Article URL: <a href=\"https://github.com/DavidBellamy/claude-sift-beacon-evidence\">https://github.com/DavidBellamy/claude-sift-beacon-evidence</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51130170\">https://news.ycombinator.com/item?id=51130170</a></p>\n<p>Points: 736</p>\n<p># Comments: 284</p>",
-        "pubDate": "Thu, 31 Dec 2026 08:50:46 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51130170"
+        "description": "<p><a href=\"https://x.com/DavidRBellamy/status/2138458339247833340\" rel=\"nofollow\">https://x.com/DavidRBellamy/status/2138458339247833340</a><p><i>Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain</i>:<p><a href=\"https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers\" rel=\"nofollow\">https://www.tomshardware.com/tech-industry/cyber-security/cl...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51134890\">https://news.ycombinator.com/item?id=51134890</a></p>\n<p>Points: 555</p>\n<p># Comments: 520</p>",
+        "pubDate": "Thu, 31 Dec 2026 16:22:24 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51134890"
       },
       {
-        "title": "California outlaws free AI tools that won't tag your pictures",
-        "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-        "description": "<p>Article URL: <a href=\"https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging\">https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51129875\">https://news.ycombinator.com/item?id=51129875</a></p>\n<p>Points: 153</p>\n<p># Comments: 54</p>",
-        "pubDate": "Thu, 31 Dec 2026 08:00:01 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51129875"
+        "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+        "link": "https://alexalejandre.com/interviews/doug-moen/",
+        "description": "<p>Article URL: <a href=\"https://alexalejandre.com/interviews/doug-moen/\">https://alexalejandre.com/interviews/doug-moen/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51134572\">https://news.ycombinator.com/item?id=51134572</a></p>\n<p>Points: 16</p>\n<p># Comments: 0</p>",
+        "pubDate": "Thu, 31 Dec 2026 16:03:25 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51134572"
       },
       {
-        "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
-        "link": "https://github.com/sunmodza/picgrep",
-        "description": "<p>Article URL: <a href=\"https://github.com/sunmodza/picgrep\">https://github.com/sunmodza/picgrep</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51129845\">https://news.ycombinator.com/item?id=51129845</a></p>\n<p>Points: 105</p>\n<p># Comments: 22</p>",
-        "pubDate": "Thu, 31 Dec 2026 07:55:34 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51129845"
+        "title": "ChatGPT Desktop uploads local code with training and analytics off",
+        "link": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "description": "<p><a href=\"https://github.com/openai/codex/issues/71902\" rel=\"nofollow\">https://github.com/openai/codex/issues/71902</a><p><a href=\"https://x.com/thsottiaux/status/2138705110570336332\" rel=\"nofollow\">https://x.com/thsottiaux/status/2138705110570336332</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51133672\">https://news.ycombinator.com/item?id=51133672</a></p>\n<p>Points: 1240</p>\n<p># Comments: 443</p>",
+        "pubDate": "Thu, 31 Dec 2026 15:01:25 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51133672"
       },
       {
-        "title": "Chromium, The open-source web browser Google Chrome is built from, is in F-Droid",
-        "link": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
-        "description": "<p>Article URL: <a href=\"https://f-droid.org/packages/org.chromium.chrome.fdroid/\">https://f-droid.org/packages/org.chromium.chrome.fdroid/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51129807\">https://news.ycombinator.com/item?id=51129807</a></p>\n<p>Points: 134</p>\n<p># Comments: 43</p>",
-        "pubDate": "Thu, 31 Dec 2026 07:49:12 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51129807"
+        "title": "Niri 26.12 Released",
+        "link": "https://lwn.net/Articles/1117144/",
+        "description": "<p>Article URL: <a href=\"https://lwn.net/Articles/1117144/\">https://lwn.net/Articles/1117144/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51133629\">https://news.ycombinator.com/item?id=51133629</a></p>\n<p>Points: 166</p>\n<p># Comments: 77</p>",
+        "pubDate": "Thu, 31 Dec 2026 14:58:42 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51133629"
       },
       {
-        "title": "WhatsApp's metadata collection undermines end-to-end encryption",
-        "link": "https://symbolic.software/blog/2026-12-30-whatsapp/",
-        "description": "<p>Article URL: <a href=\"https://symbolic.software/blog/2026-12-30-whatsapp/\">https://symbolic.software/blog/2026-12-30-whatsapp/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51129195\">https://news.ycombinator.com/item?id=51129195</a></p>\n<p>Points: 349</p>\n<p># Comments: 122</p>",
-        "pubDate": "Thu, 31 Dec 2026 06:05:35 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51129195"
+        "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+        "link": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+        "description": "<p>Article URL: <a href=\"https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html\">https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51133483\">https://news.ycombinator.com/item?id=51133483</a></p>\n<p>Points: 392</p>\n<p># Comments: 248</p>",
+        "pubDate": "Thu, 31 Dec 2026 14:48:13 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51133483"
       },
       {
-        "title": "Computer, Please",
-        "link": "https://computerplease.dev/",
-        "description": "<p>Article URL: <a href=\"https://computerplease.dev/\">https://computerplease.dev/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51127216\">https://news.ycombinator.com/item?id=51127216</a></p>\n<p>Points: 280</p>\n<p># Comments: 84</p>",
-        "pubDate": "Thu, 31 Dec 2026 01:19:32 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51127216"
-      },
-      {
-        "title": "Cryptographic Algorithm Transitions",
-        "link": "https://csrc.nist.gov/projects/crypto-transitions",
-        "description": "<p><a href=\"https://www.reuters.com/business/finance/after-weeks-speculation-nsa-identifies-vulnerable-cryptographic-algorithms-2026-12-30/\" rel=\"nofollow\">https://www.reuters.com/business/finance/after-weeks-specula...</a></p>\n<hr>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125724\">https://news.ycombinator.com/item?id=51125724</a></p>\n<p>Points: 639</p>\n<p># Comments: 390</p>",
-        "pubDate": "Wed, 30 Dec 2026 22:47:32 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51125724"
-      },
-      {
-        "title": "BBB(3, 3) > 10 ↑↑↑ 3",
-        "link": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
-        "description": "<p>Article URL: <a href=\"https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html\">https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51125212\">https://news.ycombinator.com/item?id=51125212</a></p>\n<p>Points: 189</p>\n<p># Comments: 58</p>",
-        "pubDate": "Wed, 30 Dec 2026 22:09:49 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51125212"
-      },
-      {
-        "title": "Down the USB-C rabbit hole",
-        "link": "https://chuck.is/usb-c/",
-        "description": "<p>Article URL: <a href=\"https://chuck.is/usb-c/\">https://chuck.is/usb-c/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51121362\">https://news.ycombinator.com/item?id=51121362</a></p>\n<p>Points: 475</p>\n<p># Comments: 275</p>",
-        "pubDate": "Wed, 30 Dec 2026 17:21:28 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51121362"
-      },
-      {
-        "title": "Ladybird is now available for Windows",
-        "link": "https://ladybird.org/posts/windows-alpha/",
-        "description": "<p>Article URL: <a href=\"https://ladybird.org/posts/windows-alpha/\">https://ladybird.org/posts/windows-alpha/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51120999\">https://news.ycombinator.com/item?id=51120999</a></p>\n<p>Points: 1224</p>\n<p># Comments: 560</p>",
-        "pubDate": "Wed, 30 Dec 2026 16:50:14 +0000",
-        "guid": "https://news.ycombinator.com/item?id=51120999"
+        "title": "\"Good Enough\" Local Inference on Mac",
+        "link": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+        "description": "<p>Article URL: <a href=\"https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/\">https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51132881\">https://news.ycombinator.com/item?id=51132881</a></p>\n<p>Points: 235</p>\n<p># Comments: 143</p>",
+        "pubDate": "Thu, 31 Dec 2026 14:04:36 +0000",
+        "guid": "https://news.ycombinator.com/item?id=51132881"
       }
     ],
     "https://simonwillison.net/atom/everything/": []
   },
-  "lastUpdated": "2026-12-31T14:19:17.268Z",
+  "lastUpdated": "2026-12-31T23:24:34.111Z",
   "stats": {
     "feeds": 2,
     "articles": 20
